@@ -51,7 +51,7 @@ Not every breakdown needs a tow. Our crew also does mobile diesel repair, so som
 
 ## What customers say
 
-**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+**4.6 stars from 450+ Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
 
 > My driver Nate showed up early and was polite, friendly, and thorough. He showed attention to detail while hooking up to my RV - which is also my home - explaining what he was doing and answering questions all along.
 >

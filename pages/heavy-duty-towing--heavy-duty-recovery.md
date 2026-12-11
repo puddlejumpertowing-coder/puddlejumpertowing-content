@@ -37,7 +37,7 @@ A botched recovery can do more damage than the original wreck — to the vehicle
 
 ## What customers say
 
-**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+**4.6 stars from 450+ Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
 
 > Came back from a 2 week trip to find we were sunk to the axles. Puddle Jumpers came within 30 minutes with a full team and got us out safely and efficiently with no damage to our RV.
 >

@@ -34,14 +34,14 @@ Your location (cross streets, or the highway mile marker and direction of travel
 
 - Family-run in Eugene since 2001
 - WreckMaster 8/9R certified operators
-- Rated 4.6 stars across 455 Google reviews
+- Rated 4.6 stars across 450+ Google reviews
 - We tow to any shop you choose
 - Riders welcome: one of our flatbeds seats about four people
 - Cash, business checks, credit card, EFS and Comcheck accepted
 
 ## What customers say
 
-**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+**4.6 stars from 450+ Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
 
 > The lady on the phone was super nice and professional. The quoted price ended up being legitimate and was by far better than the other two places we called.
 >

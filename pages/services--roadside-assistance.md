@@ -29,7 +29,7 @@ The same crew handles it, and we will tell you the price before we hook up. One 
 
 ## What customers say
 
-**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+**4.6 stars from 450+ Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
 
 > Quick response and very helpful. Gave estimate before arriving. I slipped into some mud and was not able to get out of it.
 >

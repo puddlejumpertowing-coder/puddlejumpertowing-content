@@ -2,7 +2,7 @@
 title: "About Puddle Jumper Towing: Family-Run Since 2001"
 description: "Family-run since 2001: owners Michael and Micky Clement, WreckMaster 8/9R certified, and a fleet with a 50-ton rotator, heavy wreckers and lowboys."
 url: "https://puddlejumpertowing.com/about/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-11"
 ---
 
 # About Puddle Jumper
@@ -31,6 +31,6 @@ The crew that lifted a submerged Jeep from the face of Lookout Point Dam, a job 
 - WreckMaster 8/9R certified, ODOT-trained operators
 - Up to 150,000 lb of recovery capacity and a 50-ton mobile rotator
 - Local roadside partner for State Farm and Farmers Insurance, working with all insurance companies on accidents
-- Rated 4.6 across 455 Google reviews
+- Rated 4.6 across 450+ Google reviews
 
 Whatever you are driving and wherever you are, we quote you a price before we roll.

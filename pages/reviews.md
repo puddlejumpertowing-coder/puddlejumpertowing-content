@@ -2,14 +2,14 @@
 title: "Customer Reviews | Puddle Jumper Towing, Eugene OR"
 description: "Read what customers say about Puddle Jumper Towing & Recovery in Eugene: real Google reviews from tows, winch-outs, RV and equipment recoveries."
 url: "https://puddlejumpertowing.com/reviews/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-11"
 ---
 
 # Reviews
 
-Puddle Jumper is rated 4.6 stars across 455 Google reviews.
+Puddle Jumper is rated 4.6 stars across 450+ Google reviews.
 
-Puddle Jumper Towing & Recovery is rated **4.6 stars across 455 Google reviews**. Drivers across Eugene, Springfield and Lane County know us for answering the phone in person 24/7, quoting a price before we roll, and handling the heavy jobs other companies turn down.
+Puddle Jumper Towing & Recovery is rated **4.6 stars across 450+ Google reviews**. Drivers across Eugene, Springfield and Lane County know us for answering the phone in person 24/7, quoting a price before we roll, and handling the heavy jobs other companies turn down.
 
 ## What customers say
 

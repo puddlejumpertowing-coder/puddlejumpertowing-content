@@ -26,7 +26,7 @@ Call or use the form below with the make, model and locations, and we will quote
 
 ## What customers say
 
-**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+**4.6 stars from 450+ Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
 
 > I found myself with a stuck piece of equipment and they were there within 30 minutes getting me back on solid ground.
 >
