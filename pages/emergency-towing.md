@@ -39,6 +39,20 @@ Your location (cross streets, or the highway mile marker and direction of travel
 - Riders welcome: one of our flatbeds seats about four people
 - Cash, business checks, credit card, EFS and Comcheck accepted
 
+## What customers say
+
+**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+
+> The lady on the phone was super nice and professional. The quoted price ended up being legitimate and was by far better than the other two places we called.
+>
+> — **Joshua L.**, Vehicle tow · Google review
+
+> He explained what he was going to do and what we could expect. He took our insurance information and got right to work making it as easy as possible for us.
+>
+> — **Doug B.**, Accident tow · Google review
+
+[More customer reviews](https://puddlejumpertowing.com/reviews/)
+
 ## Frequently asked questions
 
 ### How fast can you get to me?

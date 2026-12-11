@@ -2,7 +2,7 @@
 title: "50-Ton Rotator Service in Eugene, OR | Puddle Jumper"
 description: "A 50-ton mobile rotator for the heaviest lifts and recoveries in Lane County."
 url: "https://puddlejumpertowing.com/mobile-crane-service/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-11"
 ---
 
 # Mobile Rotator Service
@@ -31,6 +31,20 @@ The NRC SR40/50 went into service in July 2025. Its LiftIQ load-management syste
 ## Not sure a rotator is what you need?
 
 Describe the scene when you call — the vehicle, whether it is loaded, and how it is sitting — and we will tell you whether it is a standard recovery or a rotator job. Either way, one crew handles it from the first call to the final drop.
+
+## What customers say
+
+**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+
+> Came back from a 2 week trip to find we were sunk to the axles. Puddle Jumpers came within 30 minutes with a full team and got us out safely and efficiently with no damage to our RV.
+>
+> — **Laura K.**, RV recovery · Google review
+
+> I found myself with a stuck piece of equipment and they were there within 30 minutes getting me back on solid ground.
+>
+> — **Philip P.**, Equipment recovery · Google review
+
+[More customer reviews](https://puddlejumpertowing.com/reviews/)
 
 ## Frequently asked questions
 

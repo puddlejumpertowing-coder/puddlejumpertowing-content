@@ -2,7 +2,7 @@
 title: "Heavy Equipment Transport in Eugene, OR | Puddle Jumper"
 description: "Excavators, dozers and machinery moved on lowboys across Oregon, between job sites or to the repair shop. Dispatched 24/7 from Eugene."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/heavy-equipment-transport/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-11"
 ---
 
 # Heavy Equipment Transport
@@ -23,6 +23,20 @@ Puddle Jumper moves heavy machinery between job sites and to the repair shop on 
 Call or use the form below with the make, model and locations, and we will quote the move. Our crews chain and bind every load to DOT standards, so your equipment gets there safely and on schedule.
 
 ## Request a transport quote
+
+## What customers say
+
+**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+
+> I found myself with a stuck piece of equipment and they were there within 30 minutes getting me back on solid ground.
+>
+> — **Philip P.**, Equipment recovery · Google review
+
+> Puddle Jumpers helped me move a 20’ shipping container for a long haul and they were great! They were informative and helped come up with the best solution for a tricky cargo load.
+>
+> — **Alex L.**, Container move · Google review
+
+[More customer reviews](https://puddlejumpertowing.com/reviews/)
 
 ## Frequently asked questions
 

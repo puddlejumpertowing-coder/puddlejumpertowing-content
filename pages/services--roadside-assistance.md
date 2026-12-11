@@ -2,7 +2,7 @@
 title: "24/7 Roadside Assistance in Eugene, OR | Puddle Jumper"
 description: "Jump starts, lockouts and fuel delivery across Eugene, Springfield and Lane County, 24/7."
 url: "https://puddlejumpertowing.com/services/roadside-assistance/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-11"
 ---
 
 # Roadside Assistance
@@ -26,6 +26,20 @@ Puddle Jumper is a local roadside partner for State Farm and Farmers Insurance. 
 ## If it turns out you need a tow
 
 The same crew handles it, and we will tell you the price before we hook up. One call, 24/7, and a real person picks up.
+
+## What customers say
+
+**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+
+> Quick response and very helpful. Gave estimate before arriving. I slipped into some mud and was not able to get out of it.
+>
+> — **Shaw**, Mud winch-out · Google review
+
+> Kevin was super punctual, helpful, and courteous throughout the process…
+>
+> — **Theresa B.**, Vehicle tow · Google review
+
+[More customer reviews](https://puddlejumpertowing.com/reviews/)
 
 ## Frequently asked questions
 

@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Winch-Outs, Lane County | Puddle Jumper"
 description: "Rollovers, jackknifes and off-road recovery by WreckMaster-certified operators, 24/7."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-11"
 ---
 
 # Heavy Recovery & Winch-Outs
@@ -34,6 +34,20 @@ Recovery is the hard part of this trade, and it is the work Puddle Jumper was bu
 ## Why it pays to call a recovery specialist
 
 A botched recovery can do more damage than the original wreck — to the vehicle, the cargo and everyone on scene. We read the angle, the weight and the ground before anything moves, rig it properly, and bring the load back under control. Not sure whether you need a standard tow or a full recovery? Call and describe the scene, and we will tell you straight.
+
+## What customers say
+
+**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+
+> Came back from a 2 week trip to find we were sunk to the axles. Puddle Jumpers came within 30 minutes with a full team and got us out safely and efficiently with no damage to our RV.
+>
+> — **Laura K.**, RV recovery · Google review
+
+> Quick response and very helpful. Gave estimate before arriving. I slipped into some mud and was not able to get out of it.
+>
+> — **Shaw**, Mud winch-out · Google review
+
+[More customer reviews](https://puddlejumpertowing.com/reviews/)
 
 ## Frequently asked questions
 

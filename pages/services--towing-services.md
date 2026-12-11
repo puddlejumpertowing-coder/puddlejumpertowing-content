@@ -2,7 +2,7 @@
 title: "Flatbed & Light-Duty Towing in Eugene, OR | Puddle Jumper"
 description: "Flatbed and light-duty towing for cars, trucks, motorcycles and AWD vehicles in Eugene, OR."
 url: "https://puddlejumpertowing.com/services/towing-services/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-11"
 ---
 
 # Light & Flatbed Towing
@@ -30,6 +30,20 @@ All-wheel-drive, low-clearance and specialty vehicles can be damaged by a tradit
 ## Accident tows and insurance
 
 We work with all insurance companies on accident tows, and we are a local roadside partner for State Farm and Farmers Insurance. Have your policy details handy when you call.
+
+## What customers say
+
+**4.6 stars from 455 Google reviews** · Family-run since 2001 · WreckMaster 8/9R certified · USDOT 2455215
+
+> The lady on the phone was super nice and professional. The quoted price ended up being legitimate and was by far better than the other two places we called.
+>
+> — **Joshua L.**, Vehicle tow · Google review
+
+> Kevin was super punctual, helpful, and courteous throughout the process…
+>
+> — **Theresa B.**, Vehicle tow · Google review
+
+[More customer reviews](https://puddlejumpertowing.com/reviews/)
 
 ## Frequently asked questions
 
