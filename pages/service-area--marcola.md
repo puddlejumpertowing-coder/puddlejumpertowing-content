@@ -1,13 +1,13 @@
 ---
 title: "Towing & Recovery in Marcola, OR | Puddle Jumper"
-description: "24/7 towing and heavy recovery for Marcola and the Mohawk Valley."
+description: "Towing, roadside help and heavy recovery in Marcola and the Mohawk Valley, dispatched 24/7 from our Eugene yard."
 url: "https://puddlejumpertowing.com/service-area/marcola/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-10"
 ---
 
 # Towing & Recovery in Marcola, OR
 
-24/7 towing and heavy recovery for Marcola and the Mohawk Valley.
+Towing, roadside help and heavy recovery in Marcola and the Mohawk Valley, dispatched 24/7 from our Eugene yard.
 
 Marcola sits northeast of Springfield up Marcola Road in the Mohawk Valley, logging country with narrow rural roads. Out here a recovery can mean soft shoulders and tight access, and Puddle Jumper brings the winching and heavy equipment to get it done, 24/7.
 
