@@ -15,11 +15,7 @@ On a very cold November morning, we got the call about an Oakridge semi recovery
 
 The truck had been there for nearly a week before we could bring it out. Operators spent about 18 hours over two days unloading pet supplies from the trailer just to make the recovery possible. Ten hours on Friday. Eight more on Saturday. If we had tried to pull the load out with all that cargo still inside, the trailer could have rolled or torn apart before we ever got it close to the road. That’s why we needed a little prep work before starting the heavy lifting.
 
-Picture Courtesy of KVAL 13 / ODOT
-
-Picture Courtesy of KVAL 13 / ODOT
-
-Picture Courtesy of KVAL 13 / ODOT
+*Picture Courtesy of KVAL 13 / ODOT*
 
 ### Four Hours of Road Closure Gave Us a Chance to Work
 
@@ -56,9 +52,7 @@ The plan was simple on paper. First, pull the semi up onto the shoulder while it
 
 The first days we worked the scene, temperatures were around 12 degrees. Cables got stiff, the ground stayed frozen, and every patch of shade still held ice. By Tuesday morning the weather finally cleared up, which helped the Oakridge semi recovery move faster and kept the hillside from breaking apart under the trucks.
 
-Picture Courtesy of KVAL 13 / ODOT
-
-Picture Courtesy of KVAL 13 / ODOT
+*Picture Courtesy of KVAL 13 / ODOT*
 
 ## How Puddle Jumper Handled This Oakridge Semi Recovery
 

@@ -1,5 +1,5 @@
 ---
-title: "Springfield Heavy Equipment Moving for Asphalt Yard"
+title: "Springfield Heavy Equipment Moving  for Asphalt Yard"
 description: "Everyone can use a helping hand at times. This is particularly true when it comes to re-situating heavy equipment and machinery. Puddle Jumper Towing was…"
 url: "https://puddlejumpertowing.com/springfield-heavy-equipment-moving-services/"
 last_updated: "2026-12-10"

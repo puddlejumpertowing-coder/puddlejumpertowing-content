@@ -22,7 +22,6 @@ We were called to recover a 2009 Jeep that had rested in deep water and mud sinc
 - 2017 NRC 40/50 CSR heavy wrecker.
 - 2023 Mack MD flatbed.
 - Sonetics wireless headsets for crew communication.
-
 - [Bio Synergy Environmental](https://biosynergyenvironmental.com/) Ford F‑350 pickup with a 24 foot emergency spill‑response trailer.
 
 ### Teamwork (and Steady Rigging) Made this Recovery Dream Work

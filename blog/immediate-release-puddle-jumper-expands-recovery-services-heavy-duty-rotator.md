@@ -29,7 +29,7 @@ The launch of the NRC SR40/50 Rotator brings direct benefits to a range of indus
 
 “We’re thrilled to bring the 2017 NRC SR40/50 Rotator to our community,” said Michael Clement, Co-Owner of Puddle Jumper Towing. “This investment reflects our commitment to innovation and delivering top-tier service to our clients, from local trucking companies to construction firms. We’re here to lift the load—literally and figuratively—24/7.”
 
-Earlier this year, Puddle Jumper successfully recovered an overturned semi-truck on OR-58 near Dexter Lake. The highway was cleared in under two hours, cutting typical recovery times in half.
+Earlier this year, Puddle Jumper successfully recovered an overturned semi-truck on OR-58 near Dexter Lake. The highway was cleared in under two hours, cutting typical recovery times in half.  
 “Puddle Jumper’s rotator team turned a chaotic situation into a quick, safe resolution. Their equipment and expertise are unmatched,” said John M., Logistics Manager.
 
 ### Visual Assets
@@ -38,10 +38,10 @@ High-resolution images and videos of the NRC SR40/50 Rotator in action, along wi
 
 ### Contact Information
 
-**Puddle Jumper Towing**
-Phone: (541) 746-5566
-Email: pjtdispatch@puddlejumpertowing.com
-Website: [www.puddlejumpertowing.com](https://puddlejumpertowing.com/)
+**Puddle Jumper Towing**  
+Phone: (541) 746-5566  
+Email: pjtdispatch@puddlejumpertowing.com  
+Website: [www.puddlejumpertowing.com](https://puddlejumpertowing.com/)  
 Follow us on social media: @PuddleJumperTowing; https://www.facebook.com/PuddleJumperTowing/
 
 ## About Puddle Jumper Towing

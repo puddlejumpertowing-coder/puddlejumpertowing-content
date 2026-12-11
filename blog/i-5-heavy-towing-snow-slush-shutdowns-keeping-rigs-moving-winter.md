@@ -39,26 +39,26 @@ At Puddle Jumper, we go the extra mile because winter problems do not wait for a
 
 ## FAQ
 
-### **What should I do first if my semi loses traction or slides off the road in winter weather?**
+### What should I do first if my semi loses traction or slides off the road in winter weather?
 
 Move to a safe spot if you can. Turn on hazard lights, and stay in the cab with your seatbelt on if conditions are dangerous outside. Call for professional recovery early because continued spinning or repeated pull attempts can worsen the position and increase damage.
 
-### **When is a winch out the right solution instead of a standard tow?**
+### When is a winch out the right solution instead of a standard tow?
 
 A winch out is often the best option when a tractor, trailer, or combination unit is off the travel lane but not fully disabled, such as in a ditch, on a soft shoulder, or hung up in snow. It focuses on controlled repositioning back onto stable pavement before any towing happens.
 
-### **Why can winter recoveries take longer than a normal tow?**
+### Why can winter recoveries take longer than a normal tow?
 
 Ice, low visibility, and limited safe staging space force slower, more controlled steps. Crews may need traffic control, extra rigging, or multiple trucks to keep the recovery stable and reduce the risk of secondary incidents.
 
-### **How do recovery teams prevent additional damage during an uprighting or heavy pull?**
+### How do recovery teams prevent additional damage during an uprighting or heavy pull?
 
 They use planned anchor points, proper rigging angles, and slow tensioning to keep loads balanced. The goal is to support and guide the vehicle, not drag it, which helps protect the drivetrain, frame, and trailer structure.
 
-### **Do I need to have chains on board, and when should I put them on?**
+### Do I need to have chains on board, and when should I put them on?
 
 If you run routes that cross higher elevations or areas with frequent chain requirements, carrying chains is a smart baseline. Install them before you lose momentum or get forced onto a narrow shoulder, because waiting until you are stuck is when injuries and traffic risk go up.
 
-### **Can towing and recovery be billed to insurance after a winter crash?**
+### Can towing and recovery be billed to insurance after a winter crash?
 
 Often yes, especially when the recovery is tied to a covered accident, but it depends on your policy and the circumstances. The fastest path is to document the scene, keep your claim details handy, and ask what information the provider needs for reimbursement or direct billing.

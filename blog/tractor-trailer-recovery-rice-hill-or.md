@@ -9,7 +9,7 @@ last_updated: "2026-12-10"
 
 November 1, 2023 · Puddle Jumper Towing
 
-## **Tractor Trailer Recovery: Puddle Jumper Towing’s Heroic Effort in Rice Hill, OR**
+## Tractor Trailer Recovery: Puddle Jumper Towing’s Heroic Effort in Rice Hill, OR
 
 In [Rice Hill, Oregon](https://www.southernoregon.org/cities/rice-hill/), a routine drive took a dramatic turn when a driver’s attempt to avoid a deer led to a perilous situation. Their truck, hauling two fully loaded belly dump trailers filled with corn, ended up off the southbound lanes of Interstate 5, near mile marker 148. It was a crisis that demanded immediate attention and expertise.
 
@@ -23,7 +23,7 @@ The second trailer, though battered, was deemed salvageable and was hauled by th
 
 After an astounding 19-hour effort, the units were successfully retrieved. However, the extent of damage rendered them beyond repair, resulting in a bittersweet conclusion.
 
-## **Tractor Trailer Recovery by Puddle Jumper Towing**
+## Tractor Trailer Recovery by Puddle Jumper Towing
 
 Tractor-trailer recovery is a demanding and challenging task. Puddle Jumper Towing, known for its expertise in tractor-trailer recovery, tackled an urgent call in Rice Hill, Oregon. A truck, towing two fully loaded belly dump trailers brimming with corn, had veered off the southbound lanes of Interstate 5, near mile marker 148.
 

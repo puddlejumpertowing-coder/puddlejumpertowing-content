@@ -64,8 +64,14 @@ It’s also a matter of efficiency. Light-duty calls can be resolved quicker wit
 
 #### Here’s a Quick Guide:
 
-- **Light-Duty Towing** :  Cars, motorcycles, small SUVs Flatbeds or wheel-lift trucks Common roadside calls Easier access and transport
-- **Heavy-Duty Recovery** :  Semis, buses, RVs, equipment Wreckers with booms and winches Rolled, stuck, or off-road vehicles Complex or high-risk extractions
+- Light-Duty Towing : - Cars, motorcycles, small SUVs
+- Flatbeds or wheel-lift trucks
+- Common roadside calls
+- Easier access and transport
+- Heavy-Duty Recovery : - Semis, buses, RVs, equipment
+- Wreckers with booms and winches
+- Rolled, stuck, or off-road vehicles
+- Complex or high-risk extractions
 
 ## Puddle Jumper: Your Springfield Heavy Recovery & Light-Towing Experts
 

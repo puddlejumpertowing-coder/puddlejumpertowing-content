@@ -37,20 +37,20 @@ Even a small bend in the road can become dangerous if you’re going too fast fo
 
 After helping with countless I-5 semi recovery situations, we’ve picked up patterns. Certain habits make all the difference. Here are the ones we trust:
 
-- **Slow Down Before the Curve** : Don’t wait until you’re in it to brake. Downshift or ease off early and coast in with control.
-- **Avoid Sudden Movements** : Steering, braking, and accelerating should be smooth. Jerky inputs unsettle the trailer.
-- **Mind Your Load** : Know what’s in your trailer and how it shifts. An uneven or light load requires more caution.
-- **Keep Following Distance** : The space ahead is your best friend. More distance means more reaction time.
-- **Check Your Brakes Regularly** : Uneven brake wear can pull the trailer in unpredictable ways.
-- **Adjust for Weather** : If it’s wet, slow down. If it’s icy, get off the road. No freight is worth losing control over.
+- **Slow Down Before the Curve**: Don’t wait until you’re in it to brake. Downshift or ease off early and coast in with control.
+- **Avoid Sudden Movements**: Steering, braking, and accelerating should be smooth. Jerky inputs unsettle the trailer.
+- **Mind Your Load**: Know what’s in your trailer and how it shifts. An uneven or light load requires more caution.
+- **Keep Following Distance**: The space ahead is your best friend. More distance means more reaction time.
+- **Check Your Brakes Regularly**: Uneven brake wear can pull the trailer in unpredictable ways.
+- **Adjust for Weather**: If it’s wet, slow down. If it’s icy, get off the road. No freight is worth losing control over.
 
 ### How to Handle It If It Starts
 
 If you feel your trailer sliding, resist the urge to panic. Here’s what we tell drivers during debriefs after an I-5 semi recovery:
 
-- **Don’t Slam the Brakes** : Easing off is better than locking up.
-- **Try to Straighten** : Steer into the skid gently if you can.
-- **Downshift** : If your RPMs allow, a downshift can slow you more predictably than the brake pedal.
+- **Don’t Slam the Brakes**: Easing off is better than locking up.
+- **Try to Straighten**: Steer into the skid gently if you can.
+- **Downshift**: If your RPMs allow, a downshift can slow you more predictably than the brake pedal.
 
 Jackknifing usually gives a split-second warning. Learning to recognize that moment — the feeling of the trailer getting “light” or pulling — is key to reacting in time.
 

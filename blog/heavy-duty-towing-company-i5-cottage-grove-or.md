@@ -50,3 +50,5 @@ Slowly and carefully, the vac truck made its way back to the road, pulling copio
 Before the heavy duty towing company could consider the job complete, hazmat control and cleanup solutions were required. As approximately 20 to 30 gallons of diesel fuel spilled, as well as about 12 gallons of motor oil, the ground was treated to alleviate the harmful effects.
 
 Finally, the heavy duty towing team completed the job around 3 AM. With the help of the Oregon Department of Transportation and the crew of 5 heavy duty towing and recovery technicians, the job went off without a hitch.
+
+CALL NOW FOR A TOW TRUCK NEAR YOU!

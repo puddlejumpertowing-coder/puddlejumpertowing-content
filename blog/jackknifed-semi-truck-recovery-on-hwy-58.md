@@ -2,7 +2,7 @@
 title: "Jackknifed Semi-Truck Recovery on Hwy 58 | Puddle Jumper"
 description: "Early Monday morning, Puddle Jumper Towing service received an emergency call about a jackknifed semi-truck that needed recovery on Hwy 58 near Dexter…"
 url: "https://puddlejumpertowing.com/jackknifed-semi-truck-recovery-on-hwy-58/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Jackknifed Semi-Truck Recovery on Hwy 58

@@ -2,7 +2,7 @@
 title: "Heavy Recovery in the Mountains | Puddle Jumper"
 description: "A loaded log truck ran into trouble on a narrow, twisting road deep in the mountains outside of Oakridge. The driver misjudged one of the sharp curves on…"
 url: "https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Heavy Recovery in the Mountains

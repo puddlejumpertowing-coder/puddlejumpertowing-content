@@ -2,7 +2,7 @@
 title: "Multi-Team I-5 Traffic Incident Response | Puddle Jumper"
 description: "Early in the morning, under cover of darkness, a red sedan lay overturned on the muddy ground between two busy lanes of Oregon’s Interstate 5 northbound…"
 url: "https://puddlejumpertowing.com/every-second-counts-multi-team-i-5-traffic-incident-management-response/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Every Second Counts: A Multi-Team I-5 Traffic Incident Response

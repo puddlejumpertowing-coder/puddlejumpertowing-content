@@ -49,26 +49,26 @@ We come in, set up the rotator, rig the load, and get the vehicle placed where i
 
 ## FAQs
 
-### **What is salvage loading for a damaged semi truck?**
+### What is salvage loading for a damaged semi truck?
 
 Salvage loading is the process of lifting or moving a wrecked truck onto a trailer after it has been purchased for parts, repair, resale, or transport. The truck may not roll, steer, or brake correctly, so it often needs more than a basic winch line.
 
-### **Why would a rotator be used instead of a regular tow truck?**
+### Why would a rotator be used instead of a regular tow truck?
 
 A rotator can lift a heavy vehicle from different angles and place it onto a trailer with more control. This helps when the truck has frame damage, locked wheels, missing parts, or limited room around it.
 
-### **Can a wrecked semi be loaded if it will not roll?**
+### Can a wrecked semi be loaded if it will not roll?
 
 Yes, but the crew has to plan for that before the lift starts. They may need to rig from stronger points, raise one end first, or move the vehicle in small stages.
 
-### **Who usually calls for salvage loading service?**
+### Who usually calls for salvage loading service?
 
 Salvage companies, insurance yards, repair shops, fleet owners, and transport carriers often request this kind of help. The goal is usually to get the damaged unit ready for shipment.
 
-### **How long does it take to load a damaged tractor onto a trailer?**
+### How long does it take to load a damaged tractor onto a trailer?
 
 A straightforward lift may take under an hour once the equipment is set. More damaged trucks can take longer, especially if the crew has to work around broken suspension, stuck brakes, or uneven ground.
 
-### **What should be ready before the towing crew arrives?**
+### What should be ready before the towing crew arrives?
 
 The trailer should be positioned with enough room for the lift, and loose parts should be secured if possible. It also helps to know the vehicle weight, damage points, and where the unit is being shipped.

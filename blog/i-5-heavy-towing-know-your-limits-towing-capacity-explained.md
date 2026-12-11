@@ -29,11 +29,11 @@ There’s more than one number on the spec sheet, and knowing which ones matter 
 
 Towing capacity isn’t just gross vehicle weight rating (GVWR). It also depends on:
 
-- **Gross combined weight rating (GCWR)** : Your vehicle, trailer, and everything in both.
-- **Axle weight ratings** : Each axle has a limit—go over, and things break.
-- **Brake system strength** : Bigger loads need better stopping power.
-- **Hitch class and setup** : Your tow setup is only as strong as its weakest point.
-- **Suspension and frame strength** : These take the hit when the weight shifts suddenly.
+- **Gross combined weight rating (GCWR)**: Your vehicle, trailer, and everything in both.
+- **Axle weight ratings**: Each axle has a limit—go over, and things break.
+- **Brake system strength**: Bigger loads need better stopping power.
+- **Hitch class and setup**: Your tow setup is only as strong as its weakest point.
+- **Suspension and frame strength**: These take the hit when the weight shifts suddenly.
 
 We consider all of these when responding to an I-5 heavy towing call. One missed detail can turn a roadside tow into a full recovery.
 

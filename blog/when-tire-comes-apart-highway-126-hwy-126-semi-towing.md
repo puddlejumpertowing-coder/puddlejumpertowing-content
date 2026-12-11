@@ -19,7 +19,7 @@ Blowouts can happen very fast and very unexpected. One second the road feels nor
 
 Heat, low pressure, worn tread, sharp debris, and overloading can all lead to a blowout. An underinflated tire flexes too much, builds heat inside the casing, and may let go under a heavy load. Steer tires can pull the front end hard, while outside drive tires can tear mudflaps, airlines, or rubber around the axle.
 
-## **What to Do Right After the Tire Blows**
+## What to Do Right After the Tire Blows
 
 The goal is control. Grip the wheel, ease off the throttle, and let the truck slow down on its own. Hard braking can make the trailer push or sway, especially if the shoulder is soft or uneven. Keep the rig straight, use the flashers, and wait for a safe spot to pull over.
 
