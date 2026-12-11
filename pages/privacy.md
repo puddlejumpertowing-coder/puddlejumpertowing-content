@@ -2,7 +2,7 @@
 title: "Privacy Policy | Puddle Jumper"
 description: "How Puddle Jumper Towing & Recovery collects, uses and protects your information."
 url: "https://puddlejumpertowing.com/privacy/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-11"
 ---
 
 # Privacy Policy
@@ -23,10 +23,10 @@ This policy explains what information Puddle Jumper Towing & Recovery collects t
 
 ## Who we are
 
-Puddle Jumper Towing Recovery & Auto Transport LLC, doing business as Puddle Jumper Towing & Recovery
- 34007 Old Willamette Hwy S, Eugene, OR 97405
- Phone: (541) 746-5566 (24/7)
- Email: [pjtdispatch@puddlejumpertowing.com](mailto:pjtdispatch@puddlejumpertowing.com)
+Puddle Jumper Towing Recovery & Auto Transport LLC, doing business as Puddle Jumper Towing & Recovery  
+ 34007 Old Willamette Hwy S, Eugene, OR 97405  
+ Phone: (541) 746-5566 (24/7)  
+ Email: pjtdispatch@puddlejumpertowing.com
 
 ## What we collect
 
@@ -74,8 +74,8 @@ If you give us your phone number, we may call or text you about your request or 
 
 This website uses the Google tag to run:
 
-- **Google Analytics** , which counts visits and shows which pages people use
-- **Google Ads conversion measurement** , which tells us whether an ad led to a call, email or request
+- **Google Analytics**, which counts visits and shows which pages people use
+- **Google Ads conversion measurement**, which tells us whether an ad led to a call, email or request. If you send a request after clicking one of our ads, your phone number and email are sent to Google in hashed (scrambled) form so Google can match the request to the ad. We skip this if your browser sends a Global Privacy Control signal.
 
 Google may also use this data to show our ads to people who visited the site before. Google’s handling of this data is described in [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 
@@ -85,12 +85,12 @@ One blog post includes an embedded Google map. Loading that page lets Google kno
 
 ## Who we share it with
 
-- **Insurance companies and roadside programs** , when you use your coverage or a claim is involved
-- **Police agencies and ODOT** , on police-ordered tows and highway incidents, or when the law requires it
-- **Whoever you direct us to** : a repair shop, a dealer, a lienholder, an auction or the person picking up the vehicle
-- **BioSynergy Environmental** , when a crash or spill scene needs cleanup
+- **Insurance companies and roadside programs**, when you use your coverage or a claim is involved
+- **Police agencies and ODOT**, on police-ordered tows and highway incidents, or when the law requires it
+- **Whoever you direct us to**: a repair shop, a dealer, a lienholder, an auction or the person picking up the vehicle
+- **BioSynergy Environmental**, when a crash or spill scene needs cleanup
 - **Service providers** that run our business for us: website hosting, email, payment processing, accounting, and Google’s analytics and advertising tools. They may use the information only to provide their service.
-- **A buyer or successor** , if the business is ever sold or merged
+- **A buyer or successor**, if the business is ever sold or merged
 
 We do not sell personal information, and we don’t trade or rent contact lists.
 
@@ -117,7 +117,7 @@ You can ask us to:
 
 Oregon, California, Washington and many other states give their residents these rights by law. We honor these requests from anyone, wherever you live, except where we must keep a record by law (for example, tow and storage records) or to finish a job or collect payment you owe.
 
-**How to ask:** email [pjtdispatch@puddlejumpertowing.com](mailto:pjtdispatch@puddlejumpertowing.com) or call (541) 746-5566. We’ll confirm who you are before we act on a request, and we’ll respond within 45 days. If we turn down a request, we’ll explain why, and you can ask us to reconsider by replying to our answer. You won’t be treated differently for using these rights.
+**How to ask:** email pjtdispatch@puddlejumpertowing.com or call (541) 746-5566. We’ll confirm who you are before we act on a request, and we’ll respond within 45 days. If we turn down a request, we’ll explain why, and you can ask us to reconsider by replying to our answer. You won’t be treated differently for using these rights.
 
 ## Children
 
@@ -133,4 +133,4 @@ We’ll update this page when our practices change and change the effective date
 
 ## Contact us
 
-Questions about this policy or your information: email [pjtdispatch@puddlejumpertowing.com](mailto:pjtdispatch@puddlejumpertowing.com), call (541) 746-5566, or write to Puddle Jumper Towing & Recovery, 34007 Old Willamette Hwy S, Eugene, OR 97405.
+Questions about this policy or your information: email pjtdispatch@puddlejumpertowing.com, call (541) 746-5566, or write to Puddle Jumper Towing & Recovery, 34007 Old Willamette Hwy S, Eugene, OR 97405.

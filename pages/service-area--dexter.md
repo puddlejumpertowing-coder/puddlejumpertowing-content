@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Dexter, OR | Puddle Jumper"
 description: "24/7 towing and roadside help for Dexter, Dexter Reservoir and Highway 58."
 url: "https://puddlejumpertowing.com/service-area/dexter/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Towing & Roadside Assistance in Dexter, OR
@@ -14,13 +14,9 @@ Dexter sits on Highway 58 at Dexter Reservoir, a popular spot for boating and re
 ## What we do here
 
 - [Light & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
-
 - [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
-
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
-
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
-
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
 
 ## Frequently asked questions

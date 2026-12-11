@@ -2,7 +2,7 @@
 title: "Heavy-Duty Towing in Eugene, OR | Puddle Jumper Towing"
 description: "Semis, buses, RVs and commercial vehicles towed by WreckMaster-certified operators, 24/7."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Heavy-Duty Towing
@@ -11,10 +11,10 @@ Semis, buses, RVs and commercial vehicles towed by WreckMaster-certified operato
 
 When the vehicle is too big for a standard wrecker, Puddle Jumper is the crew Lane County calls. Our WreckMaster-certified operators run heavy wreckers, lowboys and a 50-ton rotator, with up to 150,000 lb of recovery capacity — enough for a fully loaded semi, a motorcoach or a motorhome.
 
-- **150,000 lb** Towing capacity
-- **8/9R** WreckMaster certified
-- **50-ton** Mobile rotator
-- **24/7** Dispatch
+- **150,000 lb**: Towing capacity
+- **8/9R**: WreckMaster certified
+- **50-ton**: Mobile rotator
+- **24/7**: Dispatch
 
 ## What we tow
 
@@ -46,9 +46,7 @@ Not every breakdown needs a tow. Our crew also does mobile diesel repair, so som
 ## Related heavy services
 
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
-
 - [Heavy equipment transport](https://puddlejumpertowing.com/heavy-duty-towing/heavy-equipment-transport/)
-
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 
 ## Frequently asked questions

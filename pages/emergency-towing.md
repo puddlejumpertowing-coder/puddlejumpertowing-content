@@ -1,0 +1,58 @@
+---
+title: "24/7 Emergency Towing in Eugene, OR | Puddle Jumper"
+description: "Call (541) 746-5566 for emergency towing in Eugene and Springfield, any hour. A real person answers, and we quote the price before we hook up."
+url: "https://puddlejumpertowing.com/emergency-towing/"
+last_updated: "2026-12-11"
+---
+
+# 24/7 Emergency Towing in Eugene, OR
+
+Call (541) 746-5566 for emergency towing in Eugene and Springfield, any hour. A real person answers, and we quote the price before we hook up.
+
+**Call (541) 746-5566.** A real person answers 24 hours a day, 7 days a week, including nights, weekends and holidays. Tell us where you are and what you’re driving, and we’ll give you the price before we hook up.
+
+## What we tow
+
+- Cars, pickups, SUVs and vans
+- Motorcycles
+- All-wheel-drive and low-clearance vehicles, on a flatbed with all four wheels off the road
+- Electric vehicles
+- Semis, buses, motorhomes and equipment: see [heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
+
+## When to call us
+
+- **Breakdowns** on I-5, Highway 126, Highway 58 or city streets in Eugene and Springfield
+- **Accidents:** we work with all insurance companies on accident tows
+- **Stuck** in a ditch, mud or snow: we winch you out
+- **Dead battery, lockout, out of fuel or a flat:** see [roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## What to have ready
+
+Your location (cross streets, or the highway mile marker and direction of travel), the vehicle, whether it’s drivable, and a callback number. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be with the vehicle, you can text or email those to us. Tell dispatch where the keys are.
+
+## Why drivers call Puddle Jumper
+
+- Family-run in Eugene since 2001
+- WreckMaster 8/9R certified operators
+- Rated 4.6 stars across 455 Google reviews
+- We tow to any shop you choose
+- Riders welcome: one of our flatbeds seats about four people
+- Cash, business checks, credit card, EFS and Comcheck accepted
+
+## Frequently asked questions
+
+### How fast can you get to me?
+
+It depends on where you are and which trucks are out. Dispatch gives you an ETA when you call and keeps you posted until we arrive.
+
+### Is someone really there at night?
+
+Yes. Dispatch is open 24 hours a day, 7 days a week, including nights, weekends and holidays, and a real person answers (541) 746-5566.
+
+### How much will the tow cost?
+
+It depends on distance, the size of the vehicle and any winching. We give you the price before we hook up, so there are no surprises.
+
+### Can I ride in the tow truck?
+
+Yes. One of our flatbeds seats about four people. Tell dispatch how many are riding when you call.

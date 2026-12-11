@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Towing in Oakridge, OR | Puddle Jumper"
 description: "24/7 heavy recovery and towing for Oakridge and the Highway 58 mountain corridor."
 url: "https://puddlejumpertowing.com/service-area/oakridge/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Heavy Recovery & Towing in Oakridge, OR
@@ -16,13 +16,9 @@ We run the Highway 58 corridor 24/7 with heavy wreckers and a 50-ton rotator, an
 ## What we do here
 
 - [Light & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
-
 - [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
-
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
-
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
-
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
 
 ## Frequently asked questions

@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Sweet Home, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery for Sweet Home and the Highway 20 corridor."
 url: "https://puddlejumpertowing.com/service-area/sweet-home/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Towing & Heavy Recovery in Sweet Home, OR
@@ -14,13 +14,9 @@ Sweet Home sits east of I-5 on Highway 20 in Linn County, gateway to Foster and 
 ## What we do here
 
 - [Light & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
-
 - [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
-
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
-
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
-
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
 
 ## Frequently asked questions

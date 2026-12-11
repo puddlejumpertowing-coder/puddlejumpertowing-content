@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Winch-Outs, Lane County | Puddle Jumper"
 description: "Rollovers, jackknifes and off-road recovery by WreckMaster-certified operators, 24/7."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Heavy Recovery & Winch-Outs
@@ -11,10 +11,10 @@ Rollovers, jackknifes and off-road recovery by WreckMaster-certified operators, 
 
 Recovery is the hard part of this trade, and it is the work Puddle Jumper was built around. When a rig is on its side, in a ditch, down an embankment or buried in mud and snow, getting it out safely takes the right equipment, certified operators and a plan — not just a bigger truck. Our WreckMaster 8/9R certified crew works these scenes day and night across Eugene, Springfield and all of Lane County.
 
-- **150,000 lb** Recovery capacity
-- **50-ton** Mobile rotator
-- **8/9R** WreckMaster certified
-- **24/7** Dispatch, every day
+- **150,000 lb**: Recovery capacity
+- **50-ton**: Mobile rotator
+- **8/9R**: WreckMaster certified
+- **24/7**: Dispatch, every day
 
 ## Recovery work we handle
 

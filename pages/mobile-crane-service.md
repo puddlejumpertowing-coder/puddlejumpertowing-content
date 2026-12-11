@@ -2,7 +2,7 @@
 title: "50-Ton Rotator Service in Eugene, OR | Puddle Jumper"
 description: "A 50-ton mobile rotator for the heaviest lifts and recoveries in Lane County."
 url: "https://puddlejumpertowing.com/mobile-crane-service/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Mobile Rotator Service
@@ -11,10 +11,10 @@ A 50-ton mobile rotator for the heaviest lifts and recoveries in Lane County.
 
 A rotator is a crane and a heavy wrecker in one machine, and it handles the jobs most companies turn down. Puddle Jumper runs a 2017 NRC SR40/50, a 50-ton mobile rotator, across Eugene and Lane County, with the reach and lifting power to recover overturned semis, lift loads in tight spots, and work scenes where a conventional wrecker cannot get the angle.
 
-- **50-ton** Rotating boom
-- **360°** Working radius
-- **150,000 lb** Recovery capacity
-- **24/7** Dispatch
+- **50-ton**: Rotating boom
+- **360°**: Working radius
+- **150,000 lb**: Recovery capacity
+- **24/7**: Dispatch
 
 ## What a rotator is for
 

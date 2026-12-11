@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Florence, OR | Puddle Jumper"
 description: "24/7 towing and long-distance recovery along the Highway 126 corridor to Florence."
 url: "https://puddlejumpertowing.com/service-area/florence/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Towing & Recovery in Florence, OR
@@ -16,13 +16,9 @@ Whether you need a flatbed from the dunes area or a heavy recovery on the coast 
 ## What we do here
 
 - [Light & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
-
 - [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
-
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
-
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
-
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
 
 ## Frequently asked questions

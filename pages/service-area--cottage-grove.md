@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Cottage Grove, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery for Cottage Grove and the I-5 south corridor."
 url: "https://puddlejumpertowing.com/service-area/cottage-grove/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Towing & Heavy Recovery in Cottage Grove, OR
@@ -16,13 +16,9 @@ Whether it is a car that quit on I-5 or a loaded semi that needs a heavy wrecker
 ## What we do here
 
 - [Light & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
-
 - [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
-
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
-
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
-
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
 
 ## Frequently asked questions

@@ -2,7 +2,7 @@
 title: "About Puddle Jumper Towing: Family-Run Since 2001"
 description: "Family-run since 2001: owners Michael and Micky Clement, WreckMaster 8/9R certified, and a fleet with a 50-ton rotator, heavy wreckers and lowboys."
 url: "https://puddlejumpertowing.com/about/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # About Puddle Jumper

@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Corvallis, OR | Puddle Jumper"
 description: "24/7 towing and recovery serving Corvallis and the Highway 99W / Highway 34 corridor."
 url: "https://puddlejumpertowing.com/service-area/corvallis/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Towing & Recovery in Corvallis, OR
@@ -14,13 +14,9 @@ Corvallis sits west of I-5 in Benton County, home to Oregon State University and
 ## What we do here
 
 - [Light & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
-
 - [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
-
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
-
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
-
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
 
 ## Frequently asked questions

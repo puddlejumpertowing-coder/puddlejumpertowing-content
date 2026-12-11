@@ -2,7 +2,7 @@
 title: "24/7 Roadside Assistance in Eugene, OR | Puddle Jumper"
 description: "Jump starts, lockouts and fuel delivery across Eugene, Springfield and Lane County, 24/7."
 url: "https://puddlejumpertowing.com/services/roadside-assistance/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Roadside Assistance

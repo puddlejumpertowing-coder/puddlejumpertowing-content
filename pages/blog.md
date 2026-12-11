@@ -2,7 +2,7 @@
 title: "Towing & Recovery Blog | Puddle Jumper Towing, Eugene"
 description: "Towing and heavy recovery stories, guides and Lane County road advice from Puddle Jumper Towing & Recovery in Eugene, Oregon."
 url: "https://puddlejumpertowing.com/blog/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # From the blog
@@ -19,5 +19,3 @@ Towing and recovery tips, pricing and local know-how for drivers across Eugene a
 - [Mud, Rain, and a Loaded Kenworth on I-5](https://puddlejumpertowing.com/mud-rain-loaded-kenworth-i5-winch-out/): A Ditch, a Flatbed, and a Lot of Wet Oregon Ground Rain changes the whole mood of a highway. On I-5, it…
 - [Inside a Mountain Recovery on Highway 58 Near Oakridge](https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/): Black Ice, Guardrail Damage, and a Week of Waiting On a very cold November morning, we got the call about an Oakridge…
 - [Top 5 Reasons Trucks Break Down](https://puddlejumpertowing.com/i-5-semi-towing-top-5-reasons-trucks-break-down/): The Trouble Spots That Shut Trucks Down Fast We spend a lot of time out on the road helping drivers deal with…
-
-Older posts are on [page 2 of the blog](https://puddlejumpertowing.com/blog/page/2/) and after; every post is also mirrored in this repo's `blog/` folder.

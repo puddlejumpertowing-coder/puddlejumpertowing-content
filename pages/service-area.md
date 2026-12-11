@@ -2,7 +2,7 @@
 title: "Towing Service Area: Lane County, OR | Puddle Jumper"
 description: "Eugene, Springfield and all of Lane County, along I-5, Highway 58, Highway 126 and Highway 99."
 url: "https://puddlejumpertowing.com/service-area/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-09"
 ---
 
 # Service Area
