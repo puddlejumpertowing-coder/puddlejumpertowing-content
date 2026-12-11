@@ -1,6 +1,6 @@
 ---
 title: "The First Moves After a Semi Tire Failure | Puddle Jumper"
-description: "During our 15 years in business, we’ve seen our fair share of tire damage. Some incidents start like this: Freightliner runs off the shoulder after the…"
+description: "In our 25 years in business, we’ve seen our fair share of tire damage. Some incidents start like this: Freightliner runs off the shoulder after the…"
 url: "https://puddlejumpertowing.com/when-tire-comes-apart-highway-126-hwy-126-semi-towing/"
 last_updated: "2026-12-10"
 ---
@@ -11,7 +11,7 @@ July 23, 2026 · Puddle Jumper Towing
 
 ## When One Tire Takes Down the Entire Trip
 
-During our 15 years in business, we’ve seen our fair share of [tire damage](https://puddlejumpertowing.com/services/roadside-assistance/). Some incidents start like this: Freightliner runs off the shoulder after the driver rode a blown steer tire for almost a mile. The rim is gouged, the fender torn open, and the brake line had started to leak. What starts as a tire problem now turned into a Hwy 126 semi towing call because the driver kept rolling after the blowout. That extra mile will cost him an extra day and probably thousands in parts.
+In our 25 years in business, we’ve seen our fair share of [tire damage](https://puddlejumpertowing.com/services/roadside-assistance/). Some incidents start like this: Freightliner runs off the shoulder after the driver rode a blown steer tire for almost a mile. The rim is gouged, the fender torn open, and the brake line had started to leak. What starts as a tire problem now turned into a Hwy 126 semi towing call because the driver kept rolling after the blowout. That extra mile will cost him an extra day and probably thousands in parts.
 
 Blowouts can happen very fast and very unexpected. One second the road feels normal, the next second there is a loud crack and the whole cab jerks to one side. Traffic does not slow down. The shoulder may be gravel or dirt. The trailer is still pushing from behind. What a driver does in the next ten seconds usually decides whether we bring a service truck or a heavy wrecker.
 
