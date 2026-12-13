@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Florence, OR | Puddle Jumper"
 description: "24/7 towing and long-distance recovery along the Highway 126 corridor to Florence."
 url: "https://puddlejumpertowing.com/service-area/florence/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Recovery in Florence, OR
@@ -33,7 +33,7 @@ Yes, we handle breakdowns, accidents and recovery along the winding 126 corridor
 
 ### How much is a tow from Florence to Eugene?
 
-Longer coastal tows are priced on distance and vehicle class, and we quote the full price before we start. Call (541) 746-5566.
+Florence is past our 40-mile flat-rate zone, so dispatch quotes the tow on distance and vehicle class before we start. Call [(541) 746-5566](tel:+15417465566) or [request a quote online](https://puddlejumpertowing.com/contact/#quote).
 
 ### What should I have ready when I call for a tow in Florence?
 

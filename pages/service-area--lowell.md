@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Lowell, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery for Lowell, Lookout Point Lake and Highway 58."
 url: "https://puddlejumpertowing.com/service-area/lowell/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Heavy Recovery in Lowell, OR
@@ -24,6 +24,10 @@ Lowell sits above Lookout Point Lake just off Highway 58, known for its covered 
 ### Do you cover Lowell and Highway 58?
 
 Yes — we run the Highway 58 corridor through Lowell and Lookout Point 24/7 for towing and heavy recovery.
+
+### How much is a standard tow from Lowell to Eugene?
+
+$195 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Lowell and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### Can you do a recovery near the lake or the grades?
 

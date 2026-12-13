@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Springfield, OR | Puddle Jumper"
 description: "24/7 towing, heavy recovery and roadside assistance in Springfield, OR."
 url: "https://puddlejumpertowing.com/service-area/springfield/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Heavy Recovery in Springfield, OR
@@ -26,6 +26,10 @@ Springfield sees a real mix of calls: fleet and commercial traffic off I-5, flat
 ### Do you tow in Springfield?
 
 Yes — Springfield is one of our core service areas, covered 24/7 from our Eugene base just across the river.
+
+### How much is a standard tow in Springfield?
+
+A standard tow for a car, SUV, van or pickup up to 1-ton that starts and ends around Eugene, Springfield or Coburg is a $150 flat rate. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the price before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### Can you handle both small cars and big rigs in Springfield?
 

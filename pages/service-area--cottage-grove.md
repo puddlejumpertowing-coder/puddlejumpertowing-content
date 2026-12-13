@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Cottage Grove, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery for Cottage Grove and the I-5 south corridor."
 url: "https://puddlejumpertowing.com/service-area/cottage-grove/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Heavy Recovery in Cottage Grove, OR
@@ -26,6 +26,10 @@ Whether it is a car that quit on I-5 or a loaded semi that needs a heavy wrecker
 ### Do you cover I-5 around Cottage Grove?
 
 Yes — we run the I-5 corridor through Cottage Grove (exits 174 and 176) 24/7 for breakdowns, accidents and heavy recovery.
+
+### How much is a standard tow from Cottage Grove to Eugene?
+
+$315 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Cottage Grove and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### Do you do heavy towing in Cottage Grove?
 

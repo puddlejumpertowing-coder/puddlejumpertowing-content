@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Eugene, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery in Eugene, OR — the only local crew running a 50-ton rotator."
 url: "https://puddlejumpertowing.com/service-area/eugene/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Heavy Recovery in Eugene, OR
@@ -37,7 +37,7 @@ Yes — we are the local crew running a 50-ton rotator, with up to 150,000 lb of
 
 ### How much does a tow cost in Eugene?
 
-It depends on distance, vehicle class and any winching, and we quote the price before we hook up. Call (541) 746-5566 for a quote.
+A standard tow for a car, SUV, van or pickup up to 1-ton that starts and ends around Eugene, Springfield or Coburg is a $150 flat rate. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the price before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### What should I have ready when I call for a tow in Eugene?
 

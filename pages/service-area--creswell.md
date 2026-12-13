@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Creswell, OR | Puddle Jumper"
 description: "24/7 towing and roadside assistance for Creswell and the I-5 corridor."
 url: "https://puddlejumpertowing.com/service-area/creswell/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Roadside Assistance in Creswell, OR
@@ -26,6 +26,10 @@ A real person answers dispatch 24/7, and whether you need a quick roadside fix o
 ### Do you offer roadside assistance in Creswell?
 
 Yes — jump starts, lockouts, fuel delivery and tire changes, 24/7, along the I-5 corridor at Creswell (exit 182).
+
+### How much is a standard tow from Creswell to Eugene?
+
+$195 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Creswell and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### Do you tow on I-5 near Creswell?
 

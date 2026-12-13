@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Albany, OR | Puddle Jumper"
 description: "24/7 heavy towing and recovery serving Albany and the north I-5 / Highway 99E corridor."
 url: "https://puddlejumpertowing.com/service-area/albany/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Heavy Recovery in Albany, OR
@@ -24,6 +24,10 @@ Albany sits north of Eugene where I-5 and Highway 99E run through Linn County, a
 ### Do you serve Albany?
 
 Yes — we cover Albany and the north I-5 / Highway 99E corridor for heavy towing and recovery.
+
+### How much is a standard tow from Albany to Eugene?
+
+$545 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Albany and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### Can you handle commercial and industrial towing in Albany?
 

@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Marcola, OR | Puddle Jumper"
 description: "Towing, roadside help and heavy recovery in Marcola and the Mohawk Valley, dispatched 24/7 from our Eugene yard."
 url: "https://puddlejumpertowing.com/service-area/marcola/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Recovery in Marcola, OR
@@ -24,6 +24,10 @@ Marcola sits northeast of Springfield up Marcola Road in the Mohawk Valley, logg
 ### Do you tow in Marcola and the Mohawk Valley?
 
 Yes — we cover Marcola and the Mohawk Valley northeast of Springfield, 24/7.
+
+### How much is a standard tow from Marcola to Eugene?
+
+$195 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Marcola and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### Can you recover equipment on rural logging roads?
 

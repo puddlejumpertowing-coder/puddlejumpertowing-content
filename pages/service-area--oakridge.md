@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Towing in Oakridge, OR | Puddle Jumper"
 description: "24/7 heavy recovery and towing for Oakridge and the Highway 58 mountain corridor."
 url: "https://puddlejumpertowing.com/service-area/oakridge/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Heavy Recovery & Towing in Oakridge, OR
@@ -26,6 +26,10 @@ We run the Highway 58 corridor 24/7 with heavy wreckers and a 50-ton rotator, an
 ### Do you do heavy recovery on Highway 58 near Oakridge?
 
 Yes — the Highway 58 corridor is one of our specialties. We have recovered semis off the grade and worked log-truck rollovers in the hills above Oakridge.
+
+### How much is a standard tow from Oakridge to Eugene?
+
+$435 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Oakridge and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### Can you handle winter and mountain recoveries?
 

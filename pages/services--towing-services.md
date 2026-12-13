@@ -2,7 +2,7 @@
 title: "Flatbed & Light-Duty Towing in Eugene, OR | Puddle Jumper"
 description: "Flatbed and light-duty towing for cars, trucks, motorcycles and AWD vehicles in Eugene, OR."
 url: "https://puddlejumpertowing.com/services/towing-services/"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 ---
 
 # Light & Flatbed Towing
@@ -47,6 +47,10 @@ We work with all insurance companies on accident tows, and we are a local roadsi
 
 ## Frequently asked questions
 
+### Can I book a tow online?
+
+Yes. Standard tows for cars, SUVs, vans and pickups up to 1-ton, picked up within about 40 miles of Eugene, can be booked and paid for online at [Book a tow](https://puddlejumpertowing.com/book-a-tow/). You see the flat rate before you pay, and dispatch calls you to confirm timing.
+
 ### Do you use flatbeds?
 
 Yes — flatbeds are our default for cars, AWD and low-clearance vehicles because they keep all four wheels off the road and add no miles or drivetrain strain.
@@ -61,7 +65,7 @@ Not on a flatbed. The whole vehicle is carried, which is the safe method for AWD
 
 ### How much does a local tow cost?
 
-It depends on distance and vehicle class, and we quote the price before we load. Call (541) 746-5566 for a quote.
+A standard tow around Eugene, Springfield and Coburg is a $150 flat rate, with flat rates up to $545 out to about 40 miles. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price before you pay, or call [(541) 746-5566](tel:+15417465566).
 
 ### Do you tow from private property?
 

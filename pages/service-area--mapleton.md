@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Mapleton, OR | Puddle Jumper"
 description: "24/7 towing and long-distance recovery for Mapleton on the Highway 126 coast route."
 url: "https://puddlejumpertowing.com/service-area/mapleton/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Recovery in Mapleton, OR
@@ -24,6 +24,10 @@ Mapleton sits on Highway 126 along the Siuslaw River, the midpoint between Eugen
 ### Do you serve Mapleton?
 
 Yes — we cover Mapleton and the full Highway 126 corridor between Eugene and Florence, 24/7.
+
+### How much is a standard tow from Mapleton to Eugene?
+
+$545 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Mapleton and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### Can you tow back to Eugene from Mapleton?
 

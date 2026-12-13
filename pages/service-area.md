@@ -2,7 +2,7 @@
 title: "Towing Service Area: Lane County, OR | Puddle Jumper"
 description: "Eugene, Springfield and all of Lane County, along I-5, Highway 58, Highway 126 and Highway 99."
 url: "https://puddlejumpertowing.com/service-area/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Service Area
@@ -34,6 +34,10 @@ Puddle Jumper has served Eugene, Springfield and Lane County since 2001, running
 ### What areas does Puddle Jumper serve?
 
 Eugene, Springfield and all of Lane County, running the I-5, Highway 58, Highway 126 and Highway 99 corridors across the southern Willamette Valley, 24/7.
+
+### Which towns can book a flat-rate tow online?
+
+Pickups within about 40 miles of Eugene can be booked online at a flat rate: $150 in the 5-mile zone (Eugene, Springfield and Coburg), $195 in the 10-mile zone (Junction City, Creswell, Veneta, Lowell, Marcola, Pleasant Hill and Dexter), $315 in the 20-mile zone (Cottage Grove, Harrisburg, Monroe, Brownsville and Noti), $435 in the 30-mile zone (Oakridge, Westfir, Sweet Home and Drain) and $545 in the 40-mile zone (Albany, Corvallis, Lebanon and Mapleton). Farther trips, like Florence, are quoted by dispatch.
 
 ### Do you tow outside Eugene and Springfield?
 

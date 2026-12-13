@@ -2,7 +2,7 @@
 title: "24/7 Towing & Heavy Recovery in Eugene, OR | Puddle Jumper"
 description: "Family-run 24/7 towing and heavy recovery in Eugene, OR since 2001. Cars to loaded semis up to 150,000 lb, a 50-ton rotator. Call (541) 746-5566."
 url: "https://puddlejumpertowing.com/"
-last_updated: "2026-12-11"
+last_updated: "2026-12-12"
 ---
 
 # 24/7 Towing & Heavy Recovery in Eugene, OR
@@ -37,9 +37,9 @@ Puddle Jumper is built for the heavy stuff. Our WreckMaster 8/9R certified opera
 
 ## One call, a clear price, a truck on the way
 
-### Call dispatch
+### Call or book online
 
-Tell us the vehicle, whether it's loaded, and where you are. A real person picks up, 24/7.
+Call dispatch 24/7, or book a standard tow online and see your flat rate before you pay. A real person picks up either way.
 
 ### We quote first
 

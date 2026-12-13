@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Pleasant Hill, OR | Puddle Jumper"
 description: "24/7 towing and recovery for Pleasant Hill and the Highway 58 corridor."
 url: "https://puddlejumpertowing.com/service-area/pleasant-hill/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Recovery in Pleasant Hill, OR
@@ -24,6 +24,10 @@ Pleasant Hill sits just southeast of Springfield where Highway 58 heads toward t
 ### Do you tow in Pleasant Hill?
 
 Yes — Pleasant Hill is a short run up Highway 58 from our Eugene-Springfield base, covered 24/7 for towing, roadside and recovery.
+
+### How much is a standard tow from Pleasant Hill to Eugene?
+
+$195 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Pleasant Hill and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### Do you cover Highway 58 near Pleasant Hill?
 

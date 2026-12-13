@@ -2,7 +2,7 @@
 title: "Towing FAQ: Payment, Insurance & ID | Puddle Jumper"
 description: "Answers on payment, insurance, ID, pricing, service area and what to have ready when you call Puddle Jumper Towing in Eugene, OR, 24/7."
 url: "https://puddlejumpertowing.com/faq/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-12"
 ---
 
 # Towing Questions & Answers
@@ -17,13 +17,21 @@ Straight answers to the questions we hear most. Need a truck right now? Call (54
 
 Call dispatch at (541) 746-5566. A real person answers 24 hours a day, 7 days a week, including nights, weekends and holidays.
 
+### Can I book a tow online?
+
+Yes. Standard tows for cars, SUVs, vans and pickups up to 1-ton, picked up within about 40 miles of Eugene, can be booked and paid for online at [Book a tow](https://puddlejumpertowing.com/book-a-tow/). You see the flat rate before you pay, and dispatch calls you to confirm timing.
+
 ### How much does a tow cost?
 
-It depends on distance, the size of the vehicle and any winching. We give you a price before we hook up, so there are no surprises. Call for a quote.
+Standard tows for cars, SUVs, vans and pickups up to 1-ton have flat rates by zone: $150 around Eugene, Springfield and Coburg, then $195, $315, $435 and $545 out to about 40 miles. See your exact price and [book online](https://puddlejumpertowing.com/book-a-tow/). Heavy-duty tows, recoveries and longer trips depend on distance, vehicle size and winching, and we quote the price before we hook up.
+
+### What does the online flat rate include?
+
+Hook-up and the tow from your pickup address to your drop-off address. Extra work, such as winching, a vehicle with no keys, locked wheels, or a vehicle that isn't on a paved, reachable road, is confirmed with you before hook-up and charged separately.
 
 ### What payment do you accept?
 
-Cash, business checks, credit card, EFS and Comcheck. We don't accept personal checks. Some insurance coverage is also accepted; tell dispatch who your insurer is when you call.
+Cash, business checks, credit card, EFS and Comcheck. We don't accept personal checks. Some insurance coverage is also accepted; tell dispatch who your insurer is when you call. Online bookings are paid by card at checkout.
 
 ### Do you work with insurance companies?
 
@@ -63,7 +71,7 @@ Yes. One of our flatbeds seats about four people. Tell dispatch how many are rid
 
 ### Can you tow my vehicle to any shop?
 
-Yes, any shop you choose. Distance affects the price, and we quote it before we hook up.
+Yes, any shop you choose. For a standard tow, the flat rate depends on the pickup and drop-off zones, and you can see it when you [book online](https://puddlejumpertowing.com/book-a-tow/). For everything else, we quote the price before we hook up.
 
 ### What areas do you serve?
 
@@ -91,7 +99,7 @@ No. The price depends on how much work it takes to tow the vehicle. Call (541) 7
 
 ### Can I request a quote online?
 
-Yes. Tap “Get a quote” on any page and the request goes straight to dispatch. For a tow right now, call instead.
+Yes. For a standard car, SUV, van or pickup tow, [book online](https://puddlejumpertowing.com/book-a-tow/) and see your flat rate right away. For heavy-duty towing, recovery, equipment moves or trips past 40 miles, use the quote form on the [contact page](https://puddlejumpertowing.com/contact/#quote) and dispatch gets back to you. For a tow right now, call instead.
 
 ### Do you clean up spills after a crash?
 

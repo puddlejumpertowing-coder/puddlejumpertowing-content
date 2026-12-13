@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Harrisburg, OR | Puddle Jumper"
 description: "24/7 towing, farm-equipment and heavy recovery for Harrisburg and Highway 99E."
 url: "https://puddlejumpertowing.com/service-area/harrisburg/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-12"
 ---
 
 # Towing & Heavy Recovery in Harrisburg, OR
@@ -26,6 +26,10 @@ Puddle Jumper covers Harrisburg and the 99E corridor 24/7, with heavy wreckers, 
 ### Do you serve Harrisburg?
 
 Yes — we cover Harrisburg and the Highway 99E corridor 24/7 for towing, heavy recovery and roadside assistance.
+
+### How much is a standard tow from Harrisburg to Eugene?
+
+$315 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Harrisburg and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
 
 ### Can you move farm or heavy equipment near Harrisburg?
 
