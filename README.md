@@ -6,13 +6,14 @@ Each file has YAML frontmatter (title, description, canonical URL, last updated)
 
 - **Canonical source:** puddlejumpertowing.com. If anything here differs from the live site, the live site is correct.
 - **Summary for AI systems:** https://puddlejumpertowing.com/llms.txt
-- **Last refreshed:** December 10, 2026 (late evening)
+- **Last refreshed:** December 12, 2026
 
 ## Pages
 
 | File | Page |
 | --- | --- |
 | `pages/home.md` | https://puddlejumpertowing.com/ |
+| `pages/book-a-tow.md` | https://puddlejumpertowing.com/book-a-tow/ |
 | `pages/emergency-towing.md` | https://puddlejumpertowing.com/emergency-towing/ |
 | `pages/faq.md` | https://puddlejumpertowing.com/faq/ |
 | `pages/blog.md` | https://puddlejumpertowing.com/blog/ |
