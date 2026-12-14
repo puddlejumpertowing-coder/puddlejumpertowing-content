@@ -2,7 +2,7 @@
 title: "Gallery | Puddle Jumper"
 description: "Photos of Puddle Jumper towing and heavy recovery work across Lane County."
 url: "https://puddlejumpertowing.com/gallery/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-14"
 ---
 
 # Gallery
@@ -11,31 +11,43 @@ Photos of Puddle Jumper towing and heavy recovery work across Lane County.
 
 A look at real Puddle Jumper towing and heavy recovery work across Eugene, Springfield and Lane County.
 
-- Wrecker and rotator rigging lines along a wooded roadside
-- Operator watching a night recovery of a truck that went over a guardrail
-- Rotator and wrecker set up at night to recover a trailer from roadside brush
-- Rotator lifting a large black tank in a yard
-- Rotator crew hooking up a semi on a snowy mountain road
-- Refrigerated semi trailer stuck on a snowy road
-- Rotator underlift chained to a semi on a snow-covered highway
-- Rotator towing a white semi tractor on a snowy highway
-- Semi tractor chained to a recovery truck in the snow
-- Semi trailer leaning into a Christmas tree farm at night
-- Operator running rotator controls during a night recovery
-- Crew inspecting the back of a trailer that slid off the road at night
-- Trailer off the road beside rows of Christmas trees at night
-- Trailer axles sunk in a ditch beside a tree farm
-- Rotator with outriggers down for a night semi recovery
-- Semi trailer tipped off the shoulder at night
-- Log truck trailer on a snowy road at night
-- Crew member at a snowy nighttime recovery scene
-- Snowy road at night with a recovery truck's lights in the distance
-- Log truck stopped at a snowy intersection at night
-- Tow truck lit up on a snowy road at night
-- Tire tracks in fresh snow at a night recovery scene
-- Puddle Jumper heavy wrecker parked in the yard
-- Rotator on a gravel forest road beside a cut bank
-- Heavy wrecker towing a green utility truck on a forest highway
-- Heavy wrecker towing a green work truck through the forest
-- Crew hooking up a semi at dusk
-- Wrecked red semi tractor with a destroyed front end at night
+- Rotator and crane lifting a helicopter in a field
+- Rotator lifting a wrecked semi at dusk
+- Rotator uprighting an overturned truck on a rural road
+- Rotator boom setting a shipping container
+- Tanker trailer rolled off a snowy mountain highway
+- Puddle Jumper heavy wrecker
+- Rotator wrecker recovering a semi in the snow
+- Rotator working a recovery on a forest highway
+- Rotator wrecker uprighting an overturned semi truck
+- Wheel loader on a lowboy trailer for transport
+- Rotator boom lifting a heavy load during a recovery
+- Truck crashed into snowy trees off the highway
+- Rotator uprighting an overturned trailer
+- Rotator lifting a wheel loader
+- Crew recovering a motorhome at night
+- Semi tractor hanging over a highway barrier in the rain
+- Puddle Jumper heavy wrecker in front of a red shop building
+- White heavy wrecker in a snowstorm
+- Crew working a trailer rollover on a wooded highway
+- Red rotator with its boom extended
+- Rotator wrecker flying an American flag from its boom
+- Overturned equipment trailer on a mountain highway
+- Tow trucks working a night recovery in the snow
+- Night recovery on the highway with tow trucks and warning lights
+- Puddle Jumper heavy wrecker in the snowy woods
+- Overturned truck on the highway at night
+- Heavy wreckers working a recovery on a mountain road
+- Semi tractor loaded on a lowboy trailer
+- Heavy wrecker recovering a tanker off a snowy highway
+- Crashed motorhome in a roadside ditch
+- Lifting a wrecked truck at night
+- Overturned trailer and spilled cargo on a highway shoulder
+- Rotator recovering a helicopter in a mountain field
+- Red rotator wrecker on the interstate
+- Two Puddle Jumper heavy wreckers
+- Rotator wrecker with outriggers and boom
+- Vehicle on its side in the woods rigged for recovery
+- Puddle Jumper heavy wrecker
+- Flatbed tow truck with its bed tilted
+- Heavy wrecker with cones out during a roadside recovery
