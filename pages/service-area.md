@@ -2,7 +2,7 @@
 title: "Towing Service Area: Lane County, OR | Puddle Jumper"
 description: "Eugene, Springfield and all of Lane County, along I-5, Highway 58, Highway 126 and Highway 99."
 url: "https://puddlejumpertowing.com/service-area/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-13"
 ---
 
 # Service Area
@@ -29,6 +29,10 @@ Puddle Jumper has served Eugene, Springfield and Lane County since 2001, running
 
 [Junction City](https://puddlejumpertowing.com/service-area/junction-city/) · [Harrisburg](https://puddlejumpertowing.com/service-area/harrisburg/) · [Albany](https://puddlejumpertowing.com/service-area/albany/) · [Corvallis](https://puddlejumpertowing.com/service-area/corvallis/) · [Sweet Home](https://puddlejumpertowing.com/service-area/sweet-home/)
 
+### Heavy-duty runs: Highway 97 & southern Oregon
+
+For semis, buses, RVs and heavy recovery, our crews also run Highway 97 over the Cascades to Crescent, Gilchrist and Chemult and down into the Klamath Basin, and I-5 south to Roseburg. These long runs are mostly heavy-duty work, quoted by phone before we roll. We work within Oregon only. Call [(541) 746-5566](tel:+15417465566).
+
 ## Frequently asked questions
 
 ### What areas does Puddle Jumper serve?
@@ -45,4 +49,4 @@ Yes — we regularly run Cottage Grove, Creswell, Coburg, Junction City, Harrisb
 
 ### How far will you travel for a heavy recovery?
 
-We cover the full southern Willamette Valley and the Highway 58 pass for heavy recovery. Longer runs are priced on distance, quoted before we roll.
+We cover the full southern Willamette Valley and the Highway 58 pass. For heavy-duty work we also run Highway 97 to Crescent, Gilchrist, Chemult and the Klamath Basin, and I-5 south to Roseburg. We work within Oregon only. Longer runs are priced on distance and quoted before we roll.

@@ -2,7 +2,7 @@
 title: "Towing FAQ: Payment, Insurance & ID | Puddle Jumper"
 description: "Answers on payment, insurance, ID, pricing, service area and what to have ready when you call Puddle Jumper Towing in Eugene, OR, 24/7."
 url: "https://puddlejumpertowing.com/faq/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-13"
 ---
 
 # Towing Questions & Answers
@@ -32,6 +32,10 @@ Hook-up and the tow from your pickup address to your drop-off address. Extra wor
 ### What payment do you accept?
 
 Cash, business checks, credit card, EFS and Comcheck. We don't accept personal checks. Some insurance coverage is also accepted; tell dispatch who your insurer is when you call. Online bookings are paid by card at checkout.
+
+### Do you offer a veterans discount?
+
+Yes. Veterans and active-duty military get 10% off any tow. Booking online? Enter code **VETS10** on the last step, or [book with the code already applied](https://puddlejumpertowing.com/book-a-tow/?promo=VETS10). Calling? Just tell dispatch at [(541) 746-5566](tel:+15417465566). Show proof to the driver at pickup: a VA ID card, Veteran ID Card, driver’s license with the veteran mark, DD-214 or military ID. Without proof, the regular price applies.
 
 ### Do you work with insurance companies?
 
