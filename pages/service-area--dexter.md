@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Dexter, OR | Puddle Jumper"
 description: "24/7 towing and roadside help for Dexter, Dexter Reservoir and Highway 58."
 url: "https://puddlejumpertowing.com/service-area/dexter/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-17"
 ---
 
 # Towing & Roadside Assistance in Dexter, OR
@@ -10,6 +10,8 @@ last_updated: "2026-12-12"
 24/7 towing and roadside help for Dexter, Dexter Reservoir and Highway 58.
 
 Dexter sits on Highway 58 at Dexter Reservoir, a popular spot for boating and recreation. Lake traffic and the highway mean plenty of breakdowns, blowouts and the occasional trailer mishap. Puddle Jumper covers Dexter and the 58 corridor around the clock.
+
+Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
 
 ## What we do here
 

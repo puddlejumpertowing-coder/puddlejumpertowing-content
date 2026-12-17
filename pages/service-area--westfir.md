@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Towing in Westfir, OR | Puddle Jumper"
 description: "24/7 heavy recovery and towing for Westfir and the upper Highway 58 corridor."
 url: "https://puddlejumpertowing.com/service-area/westfir/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-17"
 ---
 
 # Heavy Recovery & Towing in Westfir, OR
@@ -10,6 +10,8 @@ last_updated: "2026-12-12"
 24/7 heavy recovery and towing for Westfir and the upper Highway 58 corridor.
 
 Westfir sits just past Oakridge off Highway 58, home to the Office Covered Bridge and the gateway to the national forest. This is logging and mountain country, where recoveries often mean steep ground, soft shoulders and heavy loads. It is exactly the kind of work Puddle Jumper is built for.
+
+Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
 
 ## What we do here
 

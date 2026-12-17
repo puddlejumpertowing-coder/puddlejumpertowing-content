@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Winch-Outs, Lane County | Puddle Jumper"
 description: "Rollovers, jackknifes and off-road recovery by WreckMaster-certified operators, 24/7."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/"
-last_updated: "2026-12-11"
+last_updated: "2026-12-17"
 ---
 
 # Heavy Recovery & Winch-Outs
@@ -30,6 +30,7 @@ Recovery is the hard part of this trade, and it is the work Puddle Jumper was bu
 - **Lookout Point Dam, Lowell:** a 2009 Jeep that had been underwater since 2011, about 7,200 lb with mud and debris, lifted upside down from the face of the dam with a spreader bar. American Towman magazine featured the job in December 2025.
 - **Highway 58 near Dexter Lake:** an overturned semi recovered in 2025, with the highway reopened in under two hours.
 - **Highway 58 near Oakridge:** a semi that went off the grade, pulled back up the mountain.
+- **More from Highway 58:** see our [Highway 58 towing & heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
 
 ## Why it pays to call a recovery specialist
 

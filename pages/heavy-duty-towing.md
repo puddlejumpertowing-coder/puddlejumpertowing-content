@@ -2,7 +2,7 @@
 title: "Heavy-Duty Towing in Eugene, OR | Puddle Jumper Towing"
 description: "Semis, buses, RVs and commercial vehicles towed by WreckMaster-certified operators, 24/7."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/"
-last_updated: "2026-12-13"
+last_updated: "2026-12-17"
 ---
 
 # Heavy-Duty Towing
@@ -48,6 +48,7 @@ Not every breakdown needs a tow. Our crew also does mobile diesel repair, so som
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Heavy equipment transport](https://puddlejumpertowing.com/heavy-duty-towing/heavy-equipment-transport/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
+- [Highway 58 towing & heavy recovery](https://puddlejumpertowing.com/highway-58-towing/)
 
 ## What customers say
 

@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Pleasant Hill, OR | Puddle Jumper"
 description: "24/7 towing and recovery for Pleasant Hill and the Highway 58 corridor."
 url: "https://puddlejumpertowing.com/service-area/pleasant-hill/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-17"
 ---
 
 # Towing & Recovery in Pleasant Hill, OR
@@ -10,6 +10,8 @@ last_updated: "2026-12-12"
 24/7 towing and recovery for Pleasant Hill and the Highway 58 corridor.
 
 Pleasant Hill sits just southeast of Springfield where Highway 58 heads toward the mountains, near Dexter Reservoir. It is a mix of in-town calls and highway work — a dead battery in a driveway one minute, a breakdown on the 58 the next. We cover both, 24/7.
+
+Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
 
 ## What we do here
 

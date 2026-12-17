@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Towing in Oakridge, OR | Puddle Jumper"
 description: "24/7 heavy recovery and towing for Oakridge and the Highway 58 mountain corridor."
 url: "https://puddlejumpertowing.com/service-area/oakridge/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-17"
 ---
 
 # Heavy Recovery & Towing in Oakridge, OR
@@ -10,6 +10,8 @@ last_updated: "2026-12-12"
 24/7 heavy recovery and towing for Oakridge and the Highway 58 mountain corridor.
 
 Oakridge sits up Highway 58 toward the Willamette Pass, and it is some of the most demanding country we work. Steep grades, log trucks, and hard winters mean serious recovery calls — we have pulled a semi back up the mountain after it went off the grade, and worked a log-truck rollover in the hills above town. This is exactly the kind of job Puddle Jumper is built for.
+
+Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
 
 We run the Highway 58 corridor 24/7 with heavy wreckers and a 50-ton rotator, and we work alongside Oregon State Police and ODOT to clear the pass safely.
 

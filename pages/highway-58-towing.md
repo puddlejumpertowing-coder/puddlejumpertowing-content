@@ -1,0 +1,96 @@
+---
+title: "Highway 58 Towing & Heavy Recovery | Puddle Jumper"
+description: "24/7 towing, snow winch-outs and heavy recovery on Highway 58, from I-5 through Lowell and Oakridge to Willamette Pass. Upfront pricing, often less than other options."
+url: "https://puddlejumpertowing.com/highway-58-towing/"
+last_updated: "2026-12-17"
+---
+
+# Highway 58 Towing & Heavy Recovery
+
+24/7 towing, snow winch-outs and heavy recovery on Highway 58, from I-5 through Lowell and Oakridge to Willamette Pass. Upfront pricing, often less than other options.
+
+Highway 58 is our home road. The Puddle Jumper yard sits on Old Willamette Highway at the I-5 end of 58, so when a truck slides off the grade near Lowell, rolls on a curve outside Oakridge or loses traction on the climb to Willamette Pass, our heavy wreckers and 50-ton rotator are already pointed the right way. We work the corridor 24 hours a day, every day of the year, in whatever weather the Cascades throw at it.
+
+- **150,000 lb** recovery capacity
+- **50-ton** mobile rotator
+- **8/9R** WreckMaster certified
+- **24/7** dispatch, every day
+
+## Where we work on Highway 58
+
+From I-5 up through the valley towns and the mountain stretch to the Willamette Pass summit, including:
+
+- [Pleasant Hill](https://puddlejumpertowing.com/service-area/pleasant-hill/) and Goshen
+- [Dexter](https://puddlejumpertowing.com/service-area/dexter/) and Dexter Lake
+- [Lowell](https://puddlejumpertowing.com/service-area/lowell/), Fall Creek and Lookout Point Reservoir
+- [Oakridge](https://puddlejumpertowing.com/service-area/oakridge/) and [Westfir](https://puddlejumpertowing.com/service-area/westfir/)
+- Salt Creek and the climb to Willamette Pass
+
+**Calling from the road?** Tell dispatch the nearest mile marker, which direction you were headed, and what you are driving or hauling. That gets the right truck rolling the first time.
+
+## What we handle on the pass
+
+- Semi and tractor-trailer recoveries: jackknifes, rollovers and trucks off the grade
+- Log truck and loaded-trailer rollovers, with a 10,000 lb reach forklift for load transfers
+- Snow and ice winch-outs for trucks, trailers, RVs and passenger vehicles
+- Commercial snow chains delivered, sold and installed
+- Heavy towing back to Eugene, Springfield or the shop of your choice
+- Mobile diesel repair, when the truck can be fixed where it sits
+- Cars, SUVs and pickups: flatbed towing, winch-outs and roadside help
+
+## Straight pricing, often for less
+
+Highway 58 recoveries are priced up front: we give you the price before we hook up, and callers regularly find we come in well under other options, even with our trucks rolling from the I-5 end of the highway. For cars, SUVs, vans and pickups we run flat rates. A standard tow from Oakridge to Eugene or Springfield is $435, and you can [see your exact price online](https://puddlejumpertowing.com/book-a-tow/) before you pay.
+
+## Winter on the Willamette Pass
+
+Every winter, snow, ice and chain-up conditions make the pass the hardest stretch we cover. When a truck slides into a ditch or spins out on a grade, we bring the winch, the rigging and the traffic control to get it moving again. We work alongside Oregon State Police and ODOT to clear the highway quickly and safely, and co-owner Michael Clement trains responders in ODOT's Traffic Incident Management program. In 2025 the crew recovered an overturned semi on Highway 58 near Dexter Lake and had the highway reopened in under two hours.
+
+## Recent Highway 58 recoveries
+
+- [Inside a mountain recovery on Highway 58 near Oakridge](https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/)
+- [A log truck rollover in the mountains above Oakridge](https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/)
+- [An overturned paint semi on Highway 58](https://puddlejumpertowing.com/hwy-58-semi-recovery/)
+- [A jackknifed semi on Highway 58](https://puddlejumpertowing.com/jackknifed-semi-truck-recovery-on-hwy-58/)
+
+## For fleet managers and dispatchers
+
+If your drivers run Highway 58 between I-5 and US 97, save our number: [(541) 746-5566](tel:+15417465566). A real person answers 24/7, we give you a price before we hook up, and we work with all insurance companies on accident tows and recoveries. Send the location, unit number and load details and we will take it from there.
+
+Spilled fuel or cargo after a crash? Spill and hazmat cleanup is handled by our sister company, [Bio-Synergy Environmental](https://biosynergyenvironmental.com/).
+
+## Related heavy services
+
+- [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
+- [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
+- [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
+
+## Frequently asked questions
+
+### Do you tow and recover on Highway 58 all the way to Willamette Pass?
+
+Yes. We cover Highway 58 24/7 from I-5 through Pleasant Hill, Dexter, Lowell, Oakridge and Westfir up to the Willamette Pass summit, with heavy wreckers and a 50-ton rotator.
+
+### How fast can you get to Oakridge or the pass?
+
+It depends on where the call is and the road conditions, so dispatch gives you an honest ETA when you call. Our yard is at the I-5 end of Highway 58, so trucks head straight up the corridor.
+
+### How much does a Highway 58 tow or recovery cost?
+
+We give you the price before we hook up, and callers regularly find we cost less than other options on 58. Light-duty tows are flat rate: Oakridge to Eugene or Springfield is $435 for a car, SUV, van or pickup. Heavy recoveries are quoted on the phone based on the vehicle, the load and what it takes to get it out.
+
+### What should I tell dispatch when I call from Highway 58?
+
+The nearest mile marker, which direction you were heading, what you are driving or hauling, and whether anyone is hurt or anything is leaking. That lets us send the right truck the first time.
+
+### Can you install chains on my commercial truck?
+
+Yes. We deliver, sell and install snow chains for commercial vehicles.
+
+### Do you handle rollovers and spilled loads on the pass?
+
+Yes. We recover rolled and jackknifed rigs and transfer loads with a 10,000 lb reach forklift. Fuel and cargo spill cleanup is handled by our sister company, Bio-Synergy Environmental.
+
+### Can a Highway 58 recovery be billed to insurance?
+
+We work with all insurance companies on accident tows and recoveries, and towing after a covered accident can often be billed to insurance, depending on the policy. Have the policy details handy when you call.

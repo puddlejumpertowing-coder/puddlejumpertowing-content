@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Lowell, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery for Lowell, Lookout Point Lake and Highway 58."
 url: "https://puddlejumpertowing.com/service-area/lowell/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-17"
 ---
 
 # Towing & Heavy Recovery in Lowell, OR
@@ -10,6 +10,8 @@ last_updated: "2026-12-12"
 24/7 towing and heavy recovery for Lowell, Lookout Point Lake and Highway 58.
 
 Lowell sits above Lookout Point Lake just off Highway 58, known for its covered bridge and the dam. The grades and water along this stretch of 58 can turn a simple breakdown into a recovery, and Puddle Jumper has the heavy equipment and winching to handle it, 24/7.
+
+Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
 
 ## What we do here
 
