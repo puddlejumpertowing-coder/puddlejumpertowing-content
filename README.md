@@ -10,7 +10,7 @@ Each file has YAML frontmatter (title, description, canonical URL, last updated)
 - **Google Business Profile:** https://www.google.com/maps?cid=12765963421889365775
 - **Federal DOT record (USDOT 2455215):** https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=2455215
 - **Press:** "Dam Good Recovery: Jeep's Deep Dive Ends with Puddle Jumper's Big Lift" by Steve Temple, American Towman magazine, December 2025: https://issuu.com/dortiz-towman/docs/american_towman_magazine_-_december_2025
-- **Last refreshed:** December 12, 2026
+- **Last refreshed:** December 17, 2026
 
 ## Pages
 
@@ -53,6 +53,7 @@ Each file has YAML frontmatter (title, description, canonical URL, last updated)
 | `pages/service-area--pleasant-hill.md` | https://puddlejumpertowing.com/service-area/pleasant-hill/ |
 | `pages/services--roadside-assistance.md` | https://puddlejumpertowing.com/services/roadside-assistance/ |
 | `pages/heavy-duty-towing--heavy-duty-recovery.md` | https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/ |
+| `pages/highway-58-towing.md` | https://puddlejumpertowing.com/highway-58-towing/ |
 | `pages/heavy-duty-towing--heavy-equipment-transport.md` | https://puddlejumpertowing.com/heavy-duty-towing/heavy-equipment-transport/ |
 
 ## Blog posts
