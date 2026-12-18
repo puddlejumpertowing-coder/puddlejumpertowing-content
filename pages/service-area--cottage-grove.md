@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Cottage Grove, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery for Cottage Grove and the I-5 south corridor."
 url: "https://puddlejumpertowing.com/service-area/cottage-grove/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-18"
 ---
 
 # Towing & Heavy Recovery in Cottage Grove, OR
@@ -10,6 +10,8 @@ last_updated: "2026-12-12"
 24/7 towing and heavy recovery for Cottage Grove and the I-5 south corridor.
 
 Cottage Grove sits on I-5 south of Eugene, around exits 174 and 176, and the interstate stretch here keeps us busy — breakdowns, accidents and the occasional heavy recovery when a truck goes down on the grade. We also cover the town itself and out toward the Row River area.
+
+Heavy wrecks are a big part of our work on this stretch of I-5. When a semi rolls over or a trailer goes on its side near Cottage Grove, we bring our 50-ton rotator and heavy wreckers, with up to 150,000 lb of recovery capacity, to upright the rig and clear the scene, day or night. The same crews cover Creswell to the north and run south toward Drain.
 
 Whether it is a car that quit on I-5 or a loaded semi that needs a heavy wrecker, Puddle Jumper runs the Cottage Grove corridor 24/7, and we give you a price before we hook up.
 

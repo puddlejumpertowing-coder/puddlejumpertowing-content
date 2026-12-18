@@ -2,7 +2,7 @@
 title: "Heavy-Duty Towing in Eugene, OR | Puddle Jumper Towing"
 description: "Semis, buses, RVs and commercial vehicles towed by WreckMaster-certified operators, 24/7."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 ---
 
 # Heavy-Duty Towing
@@ -25,7 +25,7 @@ When the vehicle is too big for a standard wrecker, Puddle Jumper is the crew La
 
 ## The equipment behind it
 
-Heavy calls go out with the right truck for the weight: 50-ton, 35-ton and 15-ton heavy wreckers, a 2017 NRC SR40/50 rotator, lowboy trailers and a VersaMAXX tow-and-haul trailer rated for loads up to 100,000 lb. A 10,000 lb reach forklift handles load transfers when a trailer has to be emptied before it can move.
+Heavy calls go out with the right truck for the weight: 50-ton, 35-ton and 15-ton heavy wreckers, a 2017 NRC SR40/50 rotator, lowboy trailers and a VersaMAXX tow-and-haul trailer rated for loads up to 100,000 lb on the trailer itself; across the fleet, our recovery capacity runs up to 150,000 lb. A 10,000 lb reach forklift handles load transfers when a trailer has to be emptied before it can move.
 
 ## Winter and snow towing
 
