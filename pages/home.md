@@ -2,7 +2,7 @@
 title: "24/7 Towing & Heavy Recovery in Eugene, OR | Puddle Jumper"
 description: "Family-run 24/7 towing and heavy recovery in Eugene, OR since 2001. Cars to loaded semis up to 150,000 lb, a 50-ton rotator. Call (541) 746-5566."
 url: "https://puddlejumpertowing.com/"
-last_updated: "2026-12-13"
+last_updated: "2026-12-18"
 ---
 
 # 24/7 Towing & Heavy Recovery in Eugene, OR
@@ -29,7 +29,7 @@ From a dead battery on the school run to a rolled big-rig on I-5, one crew handl
 
 ## The crew called when the load is on its side
 
-Puddle Jumper is built for the heavy stuff. Our WreckMaster 8/9R certified operators run a 50-ton rotator, heavy wreckers and lowboys, and work alongside Oregon State Police and ODOT to clear highway incidents fast and safely.
+Puddle Jumper is built for the heavy stuff. Our WreckMaster 8/9R certified operators run a 50-ton rotator, heavy wreckers and lowboys, and work alongside Oregon State Police and ODOT to clear highway incidents fast and safely. From semi rollovers on I-5 near Cottage Grove to trucks off the road on [Highway 58](https://puddlejumpertowing.com/highway-58-towing/) near Oakridge, our 50-ton rotator and heavy wreckers are on call 24/7.
 
 - **150,000 lb**: Recovery capacity
 - **50-ton**: Mobile rotator
@@ -44,7 +44,7 @@ Call dispatch 24/7, or book a standard tow online and see your flat rate before 
 
 ### We quote first
 
-We give you the price before we hook up, based on distance, vehicle class and winching.
+We give you the price before we hook up, based on distance, vehicle class and winching. Standard tows around Eugene and Springfield are a $150 flat rate. [See towing prices](https://puddlejumpertowing.com/towing-prices/).
 
 ### We roll
 
@@ -62,7 +62,7 @@ Based off Old Willamette Highway and running the main corridors across the south
 - [Creswell](https://puddlejumpertowing.com/service-area/creswell/)
 - [Cottage Grove](https://puddlejumpertowing.com/service-area/cottage-grove/)
 
-### Highway 58
+### [Highway 58](https://puddlejumpertowing.com/highway-58-towing/)
 
 - [Pleasant Hill](https://puddlejumpertowing.com/service-area/pleasant-hill/)
 - [Dexter](https://puddlejumpertowing.com/service-area/dexter/)
