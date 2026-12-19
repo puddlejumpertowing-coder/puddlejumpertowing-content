@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Marcola, OR | Puddle Jumper"
 description: "Towing, roadside help and heavy recovery in Marcola and the Mohawk Valley, dispatched 24/7 from our Eugene yard."
 url: "https://puddlejumpertowing.com/service-area/marcola/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Recovery in Marcola, OR
@@ -18,6 +18,11 @@ Marcola sits northeast of Springfield up Marcola Road in the Mohawk Valley, logg
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
+- [Winter Driving Tips: How to Stay Safe in the Snow and Ice](https://puddlejumpertowing.com/winter-driving-tips/)
 
 ## Frequently asked questions
 

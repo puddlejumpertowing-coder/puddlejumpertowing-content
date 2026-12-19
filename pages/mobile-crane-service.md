@@ -2,7 +2,7 @@
 title: "50-Ton Rotator Service in Eugene, OR | Puddle Jumper"
 description: "A 50-ton mobile rotator for the heaviest lifts and recoveries in Lane County."
 url: "https://puddlejumpertowing.com/mobile-crane-service/"
-last_updated: "2026-12-11"
+last_updated: "2026-12-19"
 ---
 
 # Mobile Rotator Service
@@ -45,6 +45,12 @@ Describe the scene when you call — the vehicle, whether it is loaded, and how 
 > — **Philip P.**, Equipment recovery · Google review
 
 [More customer reviews](https://puddlejumpertowing.com/reviews/)
+
+## Guides on this topic
+
+- [Tackling the Heavy Lifting: Eugene Crane Services](https://puddlejumpertowing.com/eugene-crane-services-rotators/)
+- [Puddle Jumper Towing Expands Recovery Services with Heavy-Duty Rotator Launch](https://puddlejumpertowing.com/immediate-release-puddle-jumper-expands-recovery-services-heavy-duty-rotator/)
+- [When a Salvage Company Needs a Wrecked Semi Loaded](https://puddlejumpertowing.com/rotator-load-wrecked-semi-salvage-transport-eugene-semi-towing/)
 
 ## Frequently asked questions
 

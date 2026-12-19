@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Eugene, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery in Eugene, OR — the only local crew running a 50-ton rotator."
 url: "https://puddlejumpertowing.com/service-area/eugene/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Heavy Recovery in Eugene, OR
@@ -20,6 +20,12 @@ We are also the local crew equipped for the heavy stuff. Over the years we have 
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
+- [5 Reasons Why You Should Not Attempt a DIY Tow](https://puddlejumpertowing.com/eugene-emergency-towing-5-reasons-why-you-should-not-attempt-diy-tow/)
+- [Urgent Military Container Loading in Eugene](https://puddlejumpertowing.com/urgent-military-eugene-container-loading-in-eugene/)
 
 ## Frequently asked questions
 

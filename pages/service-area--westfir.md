@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Towing in Westfir, OR | Puddle Jumper"
 description: "24/7 heavy recovery and towing for Westfir and the upper Highway 58 corridor."
 url: "https://puddlejumpertowing.com/service-area/westfir/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-19"
 ---
 
 # Heavy Recovery & Towing in Westfir, OR
@@ -20,6 +20,11 @@ Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddl
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [Heavy Recovery in the Mountains](https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/)
+- [Inside a Mountain Recovery on Highway 58 Near Oakridge](https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/)
 
 ## Frequently asked questions
 

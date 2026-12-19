@@ -2,7 +2,7 @@
 title: "24/7 Roadside Assistance in Eugene, OR | Puddle Jumper"
 description: "Jump starts, lockouts and fuel delivery across Eugene, Springfield and Lane County, 24/7."
 url: "https://puddlejumpertowing.com/services/roadside-assistance/"
-last_updated: "2026-12-11"
+last_updated: "2026-12-19"
 ---
 
 # Roadside Assistance
@@ -40,6 +40,12 @@ The same crew handles it, and we will tell you the price before we hook up. One 
 > — **Theresa B.**, Vehicle tow · Google review
 
 [More customer reviews](https://puddlejumpertowing.com/reviews/)
+
+## Guides on this topic
+
+- [Broke Down on I-5 Near Eugene? What to Do While You Wait](https://puddlejumpertowing.com/broke-down-i5-what-to-do/)
+- [Winter Emergencies to Watch for This Holiday Season](https://puddlejumpertowing.com/i-5-roadside-assistance-winter-emergencies-watch-holiday-season/)
+- [Prevent Overheating and Breakdowns: Summer Car Care Tips](https://puddlejumpertowing.com/veneta-roadside-assistance-prevent-overheating-and-breakdowns-summer-car-care-tips/)
 
 ## Frequently asked questions
 

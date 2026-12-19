@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Harrisburg, OR | Puddle Jumper"
 description: "24/7 towing, farm-equipment and heavy recovery for Harrisburg and Highway 99E."
 url: "https://puddlejumpertowing.com/service-area/harrisburg/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Heavy Recovery in Harrisburg, OR
@@ -20,6 +20,11 @@ Puddle Jumper covers Harrisburg and the 99E corridor 24/7, with heavy wreckers, 
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [Highway Recovery: Navigating the Chaos of a Busy Interstate](https://puddlejumpertowing.com/i-5-highway-recovery-navigating-chaos-busy-interstate/)
+- [Snow, Slush, & Shutdowns: Keeping Rigs Moving In Winter](https://puddlejumpertowing.com/i-5-heavy-towing-snow-slush-shutdowns-keeping-rigs-moving-winter/)
 
 ## Frequently asked questions
 

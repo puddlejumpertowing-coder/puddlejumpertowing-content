@@ -2,7 +2,7 @@
 title: "About Puddle Jumper Towing: Family-Run Since 2001"
 description: "Family-run since 2001: owners Michael and Micky Clement, WreckMaster 8/9R certified, and a fleet with a 50-ton rotator, heavy wreckers and lowboys."
 url: "https://puddlejumpertowing.com/about/"
-last_updated: "2026-12-11"
+last_updated: "2026-12-19"
 ---
 
 # About Puddle Jumper
@@ -34,3 +34,32 @@ The crew that lifted a submerged Jeep from the face of Lookout Point Dam, a job 
 - Rated 4.6 across 450+ Google reviews
 
 Whatever you are driving and wherever you are, we quote you a price before we roll.
+
+## Company facts
+
+- **Owners:** Michael and Micky Clement, father and son. Puddle Jumper has been family-run since 2001.
+- **Address:** 34007 Old Willamette Hwy S, Eugene, OR 97405
+- **Phone:** (541) 746-5566
+- **Hours:** Towing and dispatch 24 hours a day, 7 days a week. Yard and vehicle release Monday to Friday, 9am to 5pm; after-hours release is available for a $100 gate fee.
+- **Licensing:** USDOT 2455215
+- **Veterans discount:** Veterans and military get 10% off with code VETS10.
+
+### Services
+
+- [Towing services](https://puddlejumpertowing.com/services/towing-services/) and [24/7 emergency towing](https://puddlejumpertowing.com/emergency-towing/)
+- [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+- [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/) and [heavy recovery and winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
+- [Heavy equipment transport](https://puddlejumpertowing.com/heavy-duty-towing/heavy-equipment-transport/)
+- [RV and motorhome towing](https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/)
+- [Mobile crane and rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
+
+See [towing prices](https://puddlejumpertowing.com/towing-prices/) for our flat rates.
+
+### Where we work
+
+We're based in Eugene and cover Springfield and all of Lane County. Our trucks run I-5 from Albany and Junction City south through Cottage Grove to Roseburg, Highway 58 up to Oakridge (see [Highway 58 towing](https://puddlejumpertowing.com/highway-58-towing/)), and Highway 126 out to Florence and the coast. Our heavy-duty crews also run Highway 97 over the Cascades to Crescent, Gilchrist and Chemult and down into the Klamath Basin. See the full [service area](https://puddlejumpertowing.com/service-area/).
+
+### Our sister company: Bio-Synergy Environmental
+
+Spill and hazmat cleanup is handled by our sister company, [Bio-Synergy Environmental](https://biosynergyenvironmental.com/). It's owned by the same family and works out of the same yard at 34007 Old Willamette Hwy S. When a crash leaves fuel, oil or other fluids on the road, one call can cover both the tow and the cleanup. Bio-Synergy's 24/7 line is (541) 653-8085.
+

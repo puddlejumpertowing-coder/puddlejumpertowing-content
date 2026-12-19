@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Mapleton, OR | Puddle Jumper"
 description: "24/7 towing and long-distance recovery for Mapleton on the Highway 126 coast route."
 url: "https://puddlejumpertowing.com/service-area/mapleton/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Recovery in Mapleton, OR
@@ -18,6 +18,11 @@ Mapleton sits on Highway 126 along the Siuslaw River, the midpoint between Eugen
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [The First Moves After a Semi Tire Failure](https://puddlejumpertowing.com/when-tire-comes-apart-highway-126-hwy-126-semi-towing/)
+- [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
 
 ## Frequently asked questions
 

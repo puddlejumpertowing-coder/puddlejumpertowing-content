@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Creswell, OR | Puddle Jumper"
 description: "24/7 towing and roadside assistance for Creswell and the I-5 corridor."
 url: "https://puddlejumpertowing.com/service-area/creswell/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Roadside Assistance in Creswell, OR
@@ -20,6 +20,12 @@ A real person answers dispatch 24/7, and whether you need a quick roadside fix o
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [The Guide for the Perfect Christmas Gift for Truckers](https://puddlejumpertowing.com/i-5-semi-towing-guide-perfect-christmas-gift-truckers/)
+- [Broke Down on I-5 Near Eugene? What to Do While You Wait](https://puddlejumpertowing.com/broke-down-i5-what-to-do/)
+- [Snow, Slush, & Shutdowns: Keeping Rigs Moving In Winter](https://puddlejumpertowing.com/i-5-heavy-towing-snow-slush-shutdowns-keeping-rigs-moving-winter/)
 
 ## Frequently asked questions
 

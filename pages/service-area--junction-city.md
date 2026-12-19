@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Junction City, OR | Puddle Jumper"
 description: "24/7 towing, RV and heavy-duty recovery for Junction City and the Highway 99 corridor."
 url: "https://puddlejumpertowing.com/service-area/junction-city/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Heavy Recovery in Junction City, OR
@@ -20,6 +20,11 @@ Whether it is a flatbed tow in town, an RV that broke down on 99, or a heavy rec
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [Top 5 Reasons Trucks Break Down](https://puddlejumpertowing.com/i-5-semi-towing-top-5-reasons-trucks-break-down/)
+- [How to Prevent a Jackknife Before It Starts](https://puddlejumpertowing.com/i-5-semi-recovery-how-prevent-jackknife-before-starts/)
 
 ## Frequently asked questions
 

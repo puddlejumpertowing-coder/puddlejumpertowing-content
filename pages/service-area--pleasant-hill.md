@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Pleasant Hill, OR | Puddle Jumper"
 description: "24/7 towing and recovery for Pleasant Hill and the Highway 58 corridor."
 url: "https://puddlejumpertowing.com/service-area/pleasant-hill/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Recovery in Pleasant Hill, OR
@@ -20,6 +20,11 @@ Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddl
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [City vs. Highway Calls: Two Environments, Two Different Jobs](https://puddlejumpertowing.com/pleasant-hill-towing-city-calls-highway-calls-two-environments-two-different-jobs/)
+- [Overturned Paint Semi Recovery on Highway 58](https://puddlejumpertowing.com/hwy-58-semi-recovery/)
 
 ## Frequently asked questions
 

@@ -2,7 +2,7 @@
 title: "Flatbed & Light-Duty Towing in Eugene, OR | Puddle Jumper"
 description: "Flatbed and light-duty towing for cars, trucks, motorcycles and AWD vehicles in Eugene, OR."
 url: "https://puddlejumpertowing.com/services/towing-services/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Light & Flatbed Towing
@@ -44,6 +44,12 @@ We work with all insurance companies on accident tows, and we are a local roadsi
 > — **Theresa B.**, Vehicle tow · Google review
 
 [More customer reviews](https://puddlejumpertowing.com/reviews/)
+
+## Guides on this topic
+
+- [Top 3 Reasons Why Flatbed Towing Is A Great Choice](https://puddlejumpertowing.com/top-three-reasons-why-springfield-flatbed-towing-is-great-choice/)
+- [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
+- [5 Reasons Why This Junk Car Must Go](https://puddlejumpertowing.com/veneta-junk-car-removal-5-reasons-why-this-junk-car-must-go/)
 
 ## Frequently asked questions
 

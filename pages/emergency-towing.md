@@ -2,7 +2,7 @@
 title: "24/7 Emergency Towing in Eugene, OR | Puddle Jumper"
 description: "Call (541) 746-5566 for emergency towing in Eugene and Springfield, any hour. A real person answers, and we quote the price before we hook up."
 url: "https://puddlejumpertowing.com/emergency-towing/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # 24/7 Emergency Towing in Eugene, OR
@@ -52,6 +52,12 @@ Your location (cross streets, or the highway mile marker and direction of travel
 > — **Doug B.**, Accident tow · Google review
 
 [More customer reviews](https://puddlejumpertowing.com/reviews/)
+
+## Guides on this topic
+
+- [Broke Down on I-5 Near Eugene? What to Do While You Wait](https://puddlejumpertowing.com/broke-down-i5-what-to-do/)
+- [5 Reasons Why You Should Not Attempt a DIY Tow](https://puddlejumpertowing.com/eugene-emergency-towing-5-reasons-why-you-should-not-attempt-diy-tow/)
+- [How Towing Teams Handle Emergencies](https://puddlejumpertowing.com/how-teams-handle-springfield-emergency-towing/)
 
 ## Frequently asked questions
 

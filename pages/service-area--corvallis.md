@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Corvallis, OR | Puddle Jumper"
 description: "24/7 towing and recovery serving Corvallis and the Highway 99W / Highway 34 corridor."
 url: "https://puddlejumpertowing.com/service-area/corvallis/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Recovery in Corvallis, OR
@@ -18,6 +18,11 @@ Corvallis sits west of I-5 in Benton County, home to Oregon State University and
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
+- [Top 3 Reasons Why Flatbed Towing Is A Great Choice](https://puddlejumpertowing.com/top-three-reasons-why-springfield-flatbed-towing-is-great-choice/)
 
 ## Frequently asked questions
 

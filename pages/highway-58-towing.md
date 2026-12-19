@@ -2,7 +2,7 @@
 title: "Highway 58 Towing & Heavy Recovery | Puddle Jumper"
 description: "24/7 towing, snow winch-outs and heavy recovery on Highway 58, from I-5 through Lowell and Oakridge to Willamette Pass. Upfront pricing, often less than other options."
 url: "https://puddlejumpertowing.com/highway-58-towing/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-19"
 ---
 
 # Highway 58 Towing & Heavy Recovery
@@ -64,6 +64,12 @@ Spilled fuel or cargo after a crash? Spill and hazmat cleanup is handled by our 
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
+
+## Guides on this topic
+
+- [Inside a Mountain Recovery on Highway 58 Near Oakridge](https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/)
+- [Jackknifed Semi-Truck Recovery on Hwy 58](https://puddlejumpertowing.com/jackknifed-semi-truck-recovery-on-hwy-58/)
+- [Overturned Paint Semi Recovery on Highway 58](https://puddlejumpertowing.com/hwy-58-semi-recovery/)
 
 ## Frequently asked questions
 

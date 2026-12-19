@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Albany, OR | Puddle Jumper"
 description: "24/7 heavy towing and recovery serving Albany and the north I-5 / Highway 99E corridor."
 url: "https://puddlejumpertowing.com/service-area/albany/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Heavy Recovery in Albany, OR
@@ -18,6 +18,12 @@ Albany sits north of Eugene where I-5 and Highway 99E run through Linn County, a
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [Top 5 Reasons Trucks Break Down](https://puddlejumpertowing.com/i-5-semi-towing-top-5-reasons-trucks-break-down/)
+- [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
+- [Heavy Recovery vs. Standard Towing: Which Do You Need?](https://puddlejumpertowing.com/heavy-recovery-vs-towing/)
 
 ## Frequently asked questions
 

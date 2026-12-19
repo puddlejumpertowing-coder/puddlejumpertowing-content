@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Winch-Outs, Lane County | Puddle Jumper"
 description: "Rollovers, jackknifes and off-road recovery by WreckMaster-certified operators, 24/7."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 ---
 
 # Heavy Recovery & Winch-Outs
@@ -51,6 +51,12 @@ A botched recovery can do more damage than the original wreck — to the vehicle
 > — **Shaw**, Mud winch-out · Google review
 
 [More customer reviews](https://puddlejumpertowing.com/reviews/)
+
+## Guides on this topic
+
+- [I-5 Accident Recovery of Two Jackknifed Trucks](https://puddlejumpertowing.com/i-5-accident-recovery-detangling-two-jackknifed-trucks/)
+- [Tractor-Trailer Rollovers: What Throws a Rig Off Balance](https://puddlejumpertowing.com/i-5-heavy-recovery-tractor-trailers-rollovers-what-throws-rig-off-balance/)
+- [Pushing Limits: Recovering a Submerged 2009 Jeep](https://puddlejumpertowing.com/pushing-limits-recovering-submerged-2009-jeep-eugene-rotator-recovery/)
 
 ## Frequently asked questions
 

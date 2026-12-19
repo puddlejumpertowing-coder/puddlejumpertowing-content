@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Coburg, OR | Puddle Jumper"
 description: "24/7 heavy-duty towing and recovery for Coburg and the north I-5 corridor."
 url: "https://puddlejumpertowing.com/service-area/coburg/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Heavy Recovery in Coburg, OR
@@ -20,6 +20,12 @@ From a fleet truck that needs a tow to a loaded trailer that has gone down, we r
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [Highway Recovery: Navigating the Chaos of a Busy Interstate](https://puddlejumpertowing.com/i-5-highway-recovery-navigating-chaos-busy-interstate/)
+- [Broke Down on I-5 Near Eugene? What to Do While You Wait](https://puddlejumpertowing.com/broke-down-i5-what-to-do/)
+- [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
 
 ## Frequently asked questions
 

@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Veneta, OR | Puddle Jumper"
 description: "24/7 towing and roadside assistance for Veneta, Fern Ridge and the Highway 126 west corridor."
 url: "https://puddlejumpertowing.com/service-area/veneta/"
-last_updated: "2026-12-12"
+last_updated: "2026-12-19"
 ---
 
 # Towing & Roadside Assistance in Veneta, OR
@@ -20,6 +20,12 @@ From a jump start or a tire change to a full tow or heavy recovery, Puddle Jumpe
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Guides on this topic
+
+- [Disabled Garbage Truck Towing in Veneta](https://puddlejumpertowing.com/disabled-garbage-truck-towing/)
+- [5 Reasons Why This Junk Car Must Go](https://puddlejumpertowing.com/veneta-junk-car-removal-5-reasons-why-this-junk-car-must-go/)
+- [Prevent Overheating and Breakdowns: Summer Car Care Tips](https://puddlejumpertowing.com/veneta-roadside-assistance-prevent-overheating-and-breakdowns-summer-car-care-tips/)
 
 ## Frequently asked questions
 

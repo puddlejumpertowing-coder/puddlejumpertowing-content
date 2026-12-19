@@ -2,7 +2,7 @@
 title: "Towing Prices in Eugene, OR: $150 Flat Rate | Puddle Jumper"
 description: "Towing prices in Eugene, Oregon: a $150 flat rate for a standard tow around Eugene, Springfield and Coburg, and flat rates up to $545 out to about 40 miles. See the price before you pay, book online…"
 url: "https://puddlejumpertowing.com/towing-prices/"
-last_updated: "2026-12-18"
+last_updated: "2026-12-19"
 ---
 
 # Towing Prices
@@ -66,6 +66,11 @@ Online bookings are paid by card at checkout. By phone or at the yard we take ca
 - [24/7 emergency towing](https://puddlejumpertowing.com/emergency-towing/)
 - [Towing FAQ: payment, insurance and ID](https://puddlejumpertowing.com/faq/)
 - [Service area](https://puddlejumpertowing.com/service-area/)
+
+## Guides on this topic
+
+- [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
+- [Top 3 Reasons Why Flatbed Towing Is A Great Choice](https://puddlejumpertowing.com/top-three-reasons-why-springfield-flatbed-towing-is-great-choice/)
 
 ## Frequently asked questions
 
