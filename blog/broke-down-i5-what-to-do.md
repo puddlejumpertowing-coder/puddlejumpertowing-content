@@ -2,7 +2,7 @@
 title: "Broke Down on I-5 Near Eugene? What to Do While You Wait"
 description: "Stay-safe steps if your vehicle quits on the highway, and how to help your tow truck reach you faster."
 url: "https://puddlejumpertowing.com/broke-down-i5-what-to-do/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # Broke Down on I-5 Near Eugene? What to Do While You Wait
@@ -27,3 +27,5 @@ Call (541) 746-5566 and give the dispatcher your direction of travel, the neares
 Keep your hazards on, stay clear of traffic, and keep your phone handy for our ETA call. We will tell you the price before we roll and keep you posted until we arrive.
 
 Related services: [24/7 roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/) and [heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/).
+
+**Related service:** [24/7 Emergency Towing in Eugene, OR](https://puddlejumpertowing.com/emergency-towing/)

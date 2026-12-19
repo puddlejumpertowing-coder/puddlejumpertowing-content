@@ -2,7 +2,7 @@
 title: "When a Salvage Company Needs a Wrecked Semi Loaded"
 description: "The sky was clear, the pavement was dry, but the hard part was still obvious: a wrecked red semi tractor had to be lifted onto a heavy trailer so it…"
 url: "https://puddlejumpertowing.com/rotator-load-wrecked-semi-salvage-transport-eugene-semi-towing/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # When a Salvage Company Needs a Wrecked Semi Loaded
@@ -72,3 +72,5 @@ A straightforward lift may take under an hour once the equipment is set. More da
 ### What should be ready before the towing crew arrives?
 
 The trailer should be positioned with enough room for the lift, and loose parts should be secured if possible. It also helps to know the vehicle weight, damage points, and where the unit is being shipped.
+
+**Related service:** [Mobile Rotator Service](https://puddlejumpertowing.com/mobile-crane-service/)

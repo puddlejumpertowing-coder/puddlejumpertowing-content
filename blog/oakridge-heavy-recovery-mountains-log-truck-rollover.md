@@ -2,7 +2,7 @@
 title: "Heavy Recovery in the Mountains | Puddle Jumper"
 description: "A loaded log truck ran into trouble on a narrow, twisting road deep in the mountains outside of Oakridge. The driver misjudged one of the sharp curves on…"
 url: "https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-19"
 ---
 
 # Heavy Recovery in the Mountains
@@ -38,3 +38,5 @@ With the truck back on its wheels, we then prepared it for transport, ensuring t
 ## Puddle Jumper Handles Your Oakridge Heavy Recovery
 
 Puddle Jumper handles tough recoveries, even in the most challenging environments. Our crew’s experience and dedication allow us to tackle complex Oakridge heavy recovery jobs like this with absolute confidence. Our ability to assess the scene quickly and use the right equipment made all the difference in getting this Oakridge heavy recovery done without further damage. From start to finish, we deliver results. Contact us for all your Oakridge heavy recovery needs.
+
+**Related service:** [Highway 58 Towing & Heavy Recovery](https://puddlejumpertowing.com/highway-58-towing/)

@@ -2,7 +2,7 @@
 title: "Mud, Rain, and a Loaded Kenworth on I-5 | Puddle Jumper"
 description: "Rain changes the whole mood of a highway. On I-5, it can turn a shoulder into soup and a routine pull-off into a problem with weight, slope, traffic, and…"
 url: "https://puddlejumpertowing.com/mud-rain-loaded-kenworth-i5-winch-out/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # Mud, Rain, and a Loaded Kenworth on I-5
@@ -72,3 +72,5 @@ Water reduces traction and weakens the ground under heavy vehicles. It also affe
 ### Can a fully loaded trailer always be recovered without unloading?
 
 Not always. In some cases, part of the load may need to be removed to reduce weight or improve balance. Each situation gets evaluated before work begins.
+
+**Related service:** [Heavy Recovery & Winch-Outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)

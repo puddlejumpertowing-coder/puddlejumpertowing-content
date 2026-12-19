@@ -2,7 +2,7 @@
 title: "How Much Does a Tow Cost in Eugene, Oregon? | Puddle Jumper"
 description: "What affects towing prices in Eugene — distance, vehicle class and winching — and why we quote before we hook up."
 url: "https://puddlejumpertowing.com/tow-cost-eugene/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # How Much Does a Tow Cost in Eugene, Oregon?
@@ -25,3 +25,5 @@ Call dispatch and tell us three things: what you are driving, whether it is load
 We never start a tow without giving you the price first. Call (541) 746-5566.
 
 Related services: [light and flatbed towing](https://puddlejumpertowing.com/services/towing-services/), [heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/) and [towing questions and answers](https://puddlejumpertowing.com/faq/).
+
+**Related service:** [Towing Prices](https://puddlejumpertowing.com/towing-prices/)

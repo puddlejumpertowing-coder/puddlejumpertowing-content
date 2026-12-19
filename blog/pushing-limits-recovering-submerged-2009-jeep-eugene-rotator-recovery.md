@@ -2,7 +2,7 @@
 title: "Pushing Limits: Recovering a Submerged 2009 Jeep"
 description: "Every once in a while, we are called to a towing job that is truly memorable. This time, the culprit was a 2009 Jeep submerged at the base of a…"
 url: "https://puddlejumpertowing.com/pushing-limits-recovering-submerged-2009-jeep-eugene-rotator-recovery/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # Pushing Limits: Recovering a Submerged 2009 Jeep
@@ -42,3 +42,5 @@ That Jeep had been underwater for years, but everyday cars take on water too, in
 ## Puddle Jumper: The Right Choice for any Eugene Rotator Recovery Challenge
 
 Operations like this Eugene rotator recovery remind us why we love what we do. No day is like the other in this business. Braving the elements, seeing teamwork in action, and achieving the seemingly impossible is what drives us every day. Our experience with Eugene rotator recovery allows us to tackle the most complex challenges, from submerged vehicles to rugged terrains. When you need a trusted partner for Eugene rotator recovery, look no further than Puddle Jumper. It’s not just about recovering vehicles – it’s about the thrill of solving problems and making the impossible possible. One Eugene rotator recovery at a time!
+
+**Related service:** [Heavy Recovery & Winch-Outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)

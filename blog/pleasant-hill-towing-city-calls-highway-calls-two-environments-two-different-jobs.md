@@ -2,7 +2,7 @@
 title: "City vs. Highway Calls: Two Environments, Two Different Jobs"
 description: "The roads around Pleasant Hill and the broader Lane County area run from tight residential streets and small commercial blocks to the multi-lane…"
 url: "https://puddlejumpertowing.com/pleasant-hill-towing-city-calls-highway-calls-two-environments-two-different-jobs/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # City vs. Highway Calls: Two Environments, Two Different Jobs
@@ -76,3 +76,5 @@ Light-duty covers standard passenger vehicles, SUVs, and light trucks. Medium-du
 On arrival, the operator documents the vehicle’s condition and secures it in the storage area. The owner is notified and given information on how to retrieve the vehicle, including any applicable storage fees. Most yards require proof of ownership before releasing a vehicle. If insurance is involved, the insurance company may need to inspect the vehicle before it is moved again.
 
 Related services: [towing in Pleasant Hill](https://puddlejumpertowing.com/service-area/pleasant-hill/) and [heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/).
+
+**Related service:** [Light & Flatbed Towing](https://puddlejumpertowing.com/services/towing-services/)

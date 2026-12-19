@@ -2,7 +2,7 @@
 title: "Inside a Mountain Recovery on Highway 58 Near Oakridge"
 description: "On a very cold November morning, we got the call about an Oakridge semi recovery that had gone bad in a hurry. The driver came around a curve on Highway…"
 url: "https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # Inside a Mountain Recovery on Highway 58 Near Oakridge
@@ -85,3 +85,5 @@ A rotator truck lifts and pulls heavy wrecks from difficult spots. It helps when
 ### How do tow crews keep a wrecked trailer from coming apart?
 
 They use chains, straps, and rigging through the frame and axles. That keeps the trailer moving as one piece.
+
+**Related service:** [Highway 58 Towing & Heavy Recovery](https://puddlejumpertowing.com/highway-58-towing/)

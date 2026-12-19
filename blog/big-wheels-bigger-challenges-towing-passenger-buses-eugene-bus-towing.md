@@ -2,7 +2,7 @@
 title: "Big Wheels, Bigger Challenges: Towing Passenger Buses"
 description: "You don’t just hook it up and go.The sheer size of a bus makes everything more complicated: from assessing damage to maneuvering tight corners. And yet…"
 url: "https://puddlejumpertowing.com/big-wheels-bigger-challenges-towing-passenger-buses-eugene-bus-towing/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # Big Wheels, Bigger Challenges: Towing Passenger Buses
@@ -53,3 +53,5 @@ There’s no such thing as a “routine” bus tow.
 Our Eugene bus towing team can pull broken-down coaches from narrow alleys, winch school buses from muddy backroads, and maneuver buses through rush-hour traffic, all part of a day’s work in Eugene bus towing.
 
 Our Eugene bus towing team doesn’t flinch at big recoveries. Instead, we bring a strategy, the right tools, and a Eugene bus towing team that’s trained for the heavy stuff. That’s how we’ve built a reputation for handling some of the most demanding Eugene bus towing jobs around.
+
+**Related service:** [Heavy-Duty Towing](https://puddlejumpertowing.com/heavy-duty-towing/)

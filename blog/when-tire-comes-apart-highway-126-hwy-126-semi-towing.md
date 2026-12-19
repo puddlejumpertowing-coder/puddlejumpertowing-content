@@ -2,7 +2,7 @@
 title: "The First Moves After a Semi Tire Failure | Puddle Jumper"
 description: "In our 25 years in business, we’ve seen our fair share of tire damage. Some incidents start like this: Freightliner runs off the shoulder after the…"
 url: "https://puddlejumpertowing.com/when-tire-comes-apart-highway-126-hwy-126-semi-towing/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # The First Moves After a Semi Tire Failure
@@ -72,3 +72,5 @@ Give the road marker, travel direction, tire position, trailer type, load status
 ### Why does shoulder width matter after a tire failure?
 
 A narrow shoulder leaves less room for the driver, tow crew, and service truck. If traffic is passing close, the safer move may be towing the rig to a better location.
+
+**Related service:** [Heavy-Duty Towing](https://puddlejumpertowing.com/heavy-duty-towing/)

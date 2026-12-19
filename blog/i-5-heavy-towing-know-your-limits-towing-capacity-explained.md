@@ -2,7 +2,7 @@
 title: "Know Your Limits: Towing Capacity Explained | Puddle Jumper"
 description: "Towing capacity sounds straightforward, but on the shoulder of a busy highway, it’s where theory meets steel and stress. We’ve answered calls from…"
 url: "https://puddlejumpertowing.com/i-5-heavy-towing-know-your-limits-towing-capacity-explained/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # Know Your Limits: Towing Capacity Explained
@@ -64,3 +64,5 @@ Our I-5 heavy towing team has handled blowouts on the Siskiyous, gear failures s
 Towing capacity isn’t just a number in a manual, it’s what protects your rig, your cargo, and the drivers sharing the highway. We’ve seen what happens when that number’s ignored, and we’ve helped put things right again. So before your next haul, run the numbers, check the weight, and know your limits.
 
 But if you ever find yourself stuck, overloaded, or in a situation that’s too much for your setup to handle, give us a call. We’re Puddle Jumper and we’re ready to pull when things get heavy.
+
+**Related service:** [Heavy-Duty Towing](https://puddlejumpertowing.com/heavy-duty-towing/)

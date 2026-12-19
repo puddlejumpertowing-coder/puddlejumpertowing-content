@@ -2,7 +2,7 @@
 title: "Heavy Tow Truck Pro Handles High-Risk Job | Puddle Jumper"
 description: "Hold onto your hats for a nail biting story of 2 heavy tow truck pros stuck in the middle of a high risk situation. A truck driver recently got himself…"
 url: "https://puddlejumpertowing.com/heavy-tow-truck-highway-97-oregon/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # Heavy Tow Truck Pro Handles High-Risk Job
@@ -36,3 +36,5 @@ The heavy tow truck crew pulled the truck backwards to remove the tires from the
 The heavy tow truck pros encountered hazardous conditions coming down the mountain pass, where visibility was only 20 feet ahead of them. The entire heavy tow truck job took the team 8 hours and fortunately, the truck was operational after the recovery. Although the trucking company was concerned about secondary damages during the recovery, this was not an issue because Puddle Jumper’s owner was WreckMaster 8 and 9 certified.
 
 Puddle Jumper delivers trucks to repair centers for [Volvo](https://www.volvotrucks.com/en-en/), Peterbilt, Kenworth, Mack, International Trucks, Freightliner, and Western Star in Eugene, Oregon, and can tow any of these types of trucks using a heavy tow truck.
+
+**Related service:** [Heavy-Duty Towing](https://puddlejumpertowing.com/heavy-duty-towing/)

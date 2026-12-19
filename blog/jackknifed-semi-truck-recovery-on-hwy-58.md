@@ -2,7 +2,7 @@
 title: "Jackknifed Semi-Truck Recovery on Hwy 58 | Puddle Jumper"
 description: "Early Monday morning, Puddle Jumper Towing service received an emergency call about a jackknifed semi-truck that needed recovery on Hwy 58 near Dexter…"
 url: "https://puddlejumpertowing.com/jackknifed-semi-truck-recovery-on-hwy-58/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-19"
 ---
 
 # Jackknifed Semi-Truck Recovery on Hwy 58
@@ -30,3 +30,5 @@ Despite extensive front end damage, the skilled tow truck driver was still able 
 In total, the difficult jackknifed semi-truck recovery took approximately 10 hours to fully clear the highway after the early morning accident. The on-duty team did an excellent job with their rapid response and skill in methodically tackling this major jackknifed semi accident scene.
 
 The jackknifed semi-truck was not drivable after being pulled from the crash site. Photos showed the tractor’s front end was fully detached in several large pieces, with critical parts like the engine and radiator laying in the roadside ditch. The Oregon State Police and Department of Transportation assisted with re-directing traffic and the accident investigation. However, the successful jackknifed [semi-truck recovery](https://puddlejumpertowing.com/heavy-duty-towing/) was fully handled by Puddle Jumper’s experienced, around-the-clock towing team. Their efficient response and recovery efforts allowed Hwy 58 to be fully reopened shortly after the dramatic pre-dawn jackknifed tractor-trailer accident.
+
+**Related service:** [Highway 58 Towing & Heavy Recovery](https://puddlejumpertowing.com/highway-58-towing/)

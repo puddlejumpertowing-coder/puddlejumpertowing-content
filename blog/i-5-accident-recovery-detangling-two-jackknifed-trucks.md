@@ -2,7 +2,7 @@
 title: "I-5 Accident Recovery of Two Jackknifed Trucks"
 description: "On a Saturday afternoon, Puddle Jumper Towing faced a challenging call on I-5. At milepost 175, a severe incident involving a jackknifed 47-foot toy…"
 url: "https://puddlejumpertowing.com/i-5-accident-recovery-detangling-two-jackknifed-trucks/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # I-5 Accident Recovery of Two Jackknifed Trucks
@@ -40,3 +40,5 @@ The I-5 accident recovery became more complex as we attempted to disentangle the
 ## Puddle Jumper: We Do All the Heavy Lifting
 
 At Puddle Jumper Towing, we are proud of our capability to address the most daunting I-5 accident recovery challenges. We ensure the safety of our roads for every user and provide peace of mind to those we assist.
+
+**Related service:** [Heavy Recovery & Winch-Outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)

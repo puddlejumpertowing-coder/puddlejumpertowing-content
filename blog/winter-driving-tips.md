@@ -2,7 +2,7 @@
 title: "Winter Driving Tips: How to Stay Safe in the Snow and Ice"
 description: "Fall and winter in Eugene can be a beautiful sight, with the changing leaves and occasional snow. However, it can also pose significant challenges for…"
 url: "https://puddlejumpertowing.com/winter-driving-tips/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # Winter Driving Tips: How to Stay Safe in the Snow and Ice
@@ -56,3 +56,5 @@ If conditions become too hazardous, don’t hesitate to find a safe place to pul
 ## Puddle Jumper Towing is Here for You
 
 Winter driving in Eugene, OR and the journey over mountain passes can be challenging, but with proper preparation and caution, you can arrive at your destination safely. At [Puddle Jumper Towing](https://puddlejumpertowing.com/services/towing-services/) in Eugene, we prioritize your safety and encourage you to follow these winter driving tips. And remember to check ODOT Trip Check for the latest road conditions before embarking on your winter adventures. Safe travels!
+
+**Related service:** [Roadside Assistance](https://puddlejumpertowing.com/services/roadside-assistance/)

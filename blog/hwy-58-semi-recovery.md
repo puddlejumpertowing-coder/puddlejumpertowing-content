@@ -2,7 +2,7 @@
 title: "Overturned Paint Semi Recovery on Highway 58 | Puddle Jumper"
 description: "Late at night, a challenging situation unfolded on Highway 58, demanding the expertise of Puddle Jumper Towing and Recovery. A semi-tractor and trailer…"
 url: "https://puddlejumpertowing.com/hwy-58-semi-recovery/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-19"
 ---
 
 # Overturned Paint Semi Recovery on Highway 58
@@ -30,3 +30,5 @@ Coordinating with ODOT and Bio Synergy Environmental, Puddle Jumper Towing deplo
 The Hwy 58 semi recovery process involved detailed planning, as the team had to navigate around the live wire, the proximity to the railroad tracks, and the leaking paint. The decision to use an air cushion lift system proved crucial, especially when the extent of the trailer’s damage became apparent during the recovery. The team’s quick thinking and adaptability were key to managing the unexpected challenges.
 
 Puddle Jumper Towing’s successful management of the Hwy 58 semi recovery is a testament to their expertise and commitment to safety. Our ability to effectively collaborate and respond to unforeseen circumstances highlights our leadership role in complex towing and recovery operations.
+
+**Related service:** [Highway 58 Towing & Heavy Recovery](https://puddlejumpertowing.com/highway-58-towing/)
