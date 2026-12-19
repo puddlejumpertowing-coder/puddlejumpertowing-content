@@ -19,7 +19,7 @@ When the vehicle is too big for a standard wrecker, Puddle Jumper is the crew La
 ## What we tow
 
 - Semis, tractor-trailers and box trucks
-- Buses, motorcoaches and motorhomes
+- Buses, motorcoaches and [motorhomes up to 45 feet](https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/)
 - Dump trucks, concrete trucks and fleet vehicles
 - Loaded trailers and oversized loads
 
@@ -49,6 +49,7 @@ Not every breakdown needs a tow. Our crew also does mobile diesel repair, so som
 - [Heavy equipment transport](https://puddlejumpertowing.com/heavy-duty-towing/heavy-equipment-transport/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Highway 58 towing & heavy recovery](https://puddlejumpertowing.com/highway-58-towing/)
+- [RV & motorhome towing](https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/)
 
 ## What customers say
 
@@ -72,7 +73,7 @@ Everything up to a fully loaded semi — tractor-trailers, buses, motorcoaches, 
 
 ### Do you tow RVs and motorhomes?
 
-Yes. We tow motorhomes, RVs and buses with the right heavy-duty equipment and certified operators.
+Yes. We tow motorhomes, RVs and buses up to 45 feet with the right heavy-duty equipment and certified operators.
 
 ### Can you reach a breakdown on I-5 at night?
 
