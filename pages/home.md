@@ -7,7 +7,7 @@ last_updated: "2026-12-18"
 
 # 24/7 Towing & Heavy Recovery in Eugene, OR
 
-Family-run since 2001. Towing and recovery for everything from motorcycles and cars to loaded semis, buses and heavy equipment. A real person answers dispatch, day or night.
+Family-owned. Serving Lane County since 2001. Towing and recovery for everything from motorcycles and cars to loaded semis, buses and heavy equipment. A real person answers dispatch, day or night.
 
 - WreckMaster 8/9R certified
 - Up to 150,000 lb capacity
