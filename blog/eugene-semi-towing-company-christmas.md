@@ -13,7 +13,7 @@ December 1, 2022 · Puddle Jumper Towing
 
 Oregon has the honor of providing Christmas trees to the entire country during the Yuletide season. So when a truck loaded with trees needs semi towing services, it is a matter of saving one of the most beloved symbols of the holiday. Fortunately, Puddle Jumper semi towing company is always on call to assist with challenging projects such as this [semi recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/).
 
-This particular call came in a few days ago. We were invited by Alpha Towing and Recovery to assist on the job. There are three companies in our area that have agreed to collaborate with each other. We think it’s more important to help each other out, learning from each other instead of purchasing more equipment and excluding each other.
+This particular call came in a few days ago. We were invited by another local towing company to assist on the job. There are three companies in our area that have agreed to collaborate with each other. We think it’s more important to help each other out, learning from each other instead of purchasing more equipment and excluding each other.
 
 The semi driver reported that the trailer was fully loaded with Christmas trees headed for North Carolina. While en route, the truck left the main road, sank into the mud, and almost flipped over due to the weight and the angle of the hill.
 
@@ -35,7 +35,7 @@ In total, this job took our semi towing team seven hours in total. Another job w
 
 Here in Oregon, it’s Christmas tree cutting and shipping season. So when a truck loaded with trees is stranded and requires expert semi towing services, Puddle Jumper semi towing company springs into action to help save the most wonderful time of the year
 
-Alpha Towing and Recovery called us to assist on a job in Monroe, Oregon, north of Eugene, Oregon. A fully loaded trailer carrying Christmas trees ran off the road, sank into the mud and almost flipped from the weight and angle of the hill. With a destination of North Carolina and many festive families hoping for a tree, this job called for fast semi tow truck services.
+Another local towing company called us to assist on a job in Monroe, Oregon, north of Eugene, Oregon. A fully loaded trailer carrying Christmas trees ran off the road, sank into the mud and almost flipped from the weight and angle of the hill. With a destination of North Carolina and many festive families hoping for a tree, this job called for fast semi tow truck services.
 
 Due to the complexity of the situation, we responded with our 12-ton two-winch wrecker, a 14-ton two-winch wrecker, and an 85-ton five-winch wrecker. After obtaining a signed work authorization, we practiced S.C.E.N.E. protocols. This stands for survey, calculate, evaluate, (know your) NO’s, and execute the plan.
 

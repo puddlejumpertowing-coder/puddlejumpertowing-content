@@ -17,7 +17,7 @@ The job required meticulous planning and coordination. Matt insisted on a full f
 
 Puddle Jumper Towing responded with precision and professionalism. Our lead operator, Steve, responded with a road service truck and two employees. The team was equipped with extensive tools and vehicles, including a 50-ton heavy-duty wrecker, a rotator, and an airbag recovery system.
 
-As the Lane Electric Cooperative worked to manage the broken power pole, Puddle Jumper Towing collaborated with Gerlock Towing for their expertise in air cushion lift systems. This collaboration was essential, especially when gallons of paint began leaking mid-recovery, indicating significant damage to the trailer. Despite the challenges, the combined efforts of Puddle Jumper, Gerlock, and the [Lane Electric Cooperative](https://laneelectric.com/) led to the successful stabilization and eventual recovery of the semi-tractor and trailer.
+As the Lane Electric Cooperative worked to manage the broken power pole, Puddle Jumper Towing collaborated with a partner towing company for its expertise in air cushion lift systems. This collaboration was essential, especially when gallons of paint began leaking mid-recovery, indicating significant damage to the trailer. Despite the challenges, the combined efforts of Puddle Jumper, our partner towing company and the [Lane Electric Cooperative](https://laneelectric.com/) led to the successful stabilization and eventual recovery of the semi-tractor and trailer.
 
 This Hwy 58 semi recovery exemplifies Puddle Jumper Towing’s ability to handle complex, high-stakes towing operations. Our strategic approach, effective collaboration, and adherence to safety protocols ensured a successful resolution to a potentially disastrous situation.
 

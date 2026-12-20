@@ -15,7 +15,7 @@ In [Rice Hill, Oregon](https://www.southernoregon.org/cities/rice-hill/), a rout
 
 The recovery mission was clear—to retrieve the tractor and the two trailers without disrupting the bustling highway off-ramp. Puddle Jumper Towing, renowned for its expertise and reliability in tractor-trailer recovery, sprang into action.
 
-Their impressive fleet included a 50-ton Heavy Duty Wrecker, a Tractor and VersaMAXX Trailer, two Incident Response Vehicles, a Flagging Vehicle, Alpha Towing’s Medium Duty Wrecker, Alpha Towing’s Tractor and Landoll Trailer, and Gerlock Towing’s Rotator.
+Their impressive fleet included a 50-ton Heavy Duty Wrecker, a Tractor and VersaMAXX Trailer, two Incident Response Vehicles, a Flagging Vehicle, a medium-duty wrecker, a tractor and Landoll trailer, and a rotator from two partner towing companies.
 
 The team, comprised of eight dedicated professionals, embarked on this challenging task with precision and determination. The tractor and one of the trailers, due to the extensive damage, required a careful lift-and-place operation using the 50-ton wrecker and the rotator.
 
@@ -27,10 +27,10 @@ After an astounding 19-hour effort, the units were successfully retrieved. Howev
 
 Tractor-trailer recovery is a demanding and challenging task. Puddle Jumper Towing, known for its expertise in tractor-trailer recovery, tackled an urgent call in Rice Hill, Oregon. A truck, towing two fully loaded belly dump trailers brimming with corn, had veered off the southbound lanes of Interstate 5, near mile marker 148.
 
-Puddle Jumper Towing’s fleet, including a 50-ton Heavy Duty Wrecker, a Tractor and VersaMAXX Trailer, two Incident Response Vehicles, a Flagging Vehicle, Alpha Towing’s Medium Duty Wrecker, Alpha Towing’s Tractor and Landoll Trailer, and Gerlock Towing’s Rotator, was deployed for this tractor trailer recovery operation.
+Puddle Jumper Towing’s fleet, including a 50-ton Heavy Duty Wrecker, a Tractor and VersaMAXX Trailer, two Incident Response Vehicles, a Flagging Vehicle, a medium-duty wrecker, a tractor and Landoll trailer, and a rotator from two partner towing companies, was deployed for this tractor trailer recovery operation.
 
 The dedicated team of eight professionals worked tirelessly to retrieve the units without disrupting the busy highway off-ramp. The damaged tractor and one of the trailers required a delicate lift-and-place operation using the 50-ton wrecker and the rotator.
 
 The second trailer, although battered, was deemed salvageable and was carefully hauled by the wrecker. After 19 hours of unwavering effort, the units were successfully retrieved, but the extensive damage left them beyond repair.
 
-[Tractor-trailer recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/) is a testament to teamwork and expertise, and Puddle Jumper Towing, in collaboration with Alpha Towing and Gerlock Towing, showcased their prowess in this demanding field. For those in need of reliable tractor-trailer recovery services in Rice Hill, Oregon, Puddle Jumper Towing is always ready to answer the call with professionalism and dedication.
+[Tractor-trailer recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/) is a testament to teamwork and expertise, and Puddle Jumper Towing, in collaboration with two local partner towing companies, showcased their prowess in this demanding field. For those in need of reliable tractor-trailer recovery services in Rice Hill, Oregon, Puddle Jumper Towing is always ready to answer the call with professionalism and dedication.
