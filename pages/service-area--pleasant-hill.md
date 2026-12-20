@@ -13,6 +13,14 @@ Pleasant Hill sits just southeast of Springfield where Highway 58 heads toward t
 
 Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
 
+## A recent Pleasant Hill job: work van over the Highway 58 embankment
+
+Oregon State Police dispatched us to Highway 58 in Pleasant Hill, near the small shopping center. The driver of a work van had lost control, left the highway and gone about 80 feet down the embankment, with the van fully loaded with tools.
+
+With that much weight on a slope that steep, owner Michael Clement chose a heavy wrecker for the job and brought the van back up onto Highway 58 for its owner-operator.
+
+![Work van down a steep grassy embankment off Highway 58 in Pleasant Hill, Oregon, before Puddle Jumper's heavy wrecker recovery](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-van-recovery-highway-58-embankment-pleasant-hill-oregon.jpg)
+
 ## What we do here
 
 - [Light & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
