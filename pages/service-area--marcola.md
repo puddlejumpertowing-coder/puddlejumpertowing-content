@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Marcola, OR | Puddle Jumper"
 description: "Towing, roadside help and heavy recovery in Marcola and the Mohawk Valley, dispatched 24/7 from our Eugene yard."
 url: "https://puddlejumpertowing.com/service-area/marcola/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 ---
 
 # Towing & Recovery in Marcola, OR
@@ -42,14 +42,4 @@ Yes. Winch-outs, off-road recovery and equipment transport on narrow roads are a
 
 We cover the Mohawk Valley and beyond; call and we will confirm and quote an ETA.
 
-### What should I have ready when I call for a tow in Marcola?
-
-Have your location (cross streets or the nearest highway mile marker), the vehicle type and whether it is drivable or loaded, and a callback number. That lets us send the right truck and give you an accurate ETA.
-
-### Are you available nights, weekends and holidays in Marcola?
-
-Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
-
-### Can you tow my vehicle in Marcola if I can’t be there?
-
-Yes. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be there, you can text or email those to us. Tell dispatch where the keys are.
+More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).

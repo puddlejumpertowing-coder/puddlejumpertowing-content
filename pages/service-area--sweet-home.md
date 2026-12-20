@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Sweet Home, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery for Sweet Home and the Highway 20 corridor."
 url: "https://puddlejumpertowing.com/service-area/sweet-home/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 ---
 
 # Towing & Heavy Recovery in Sweet Home, OR
@@ -42,14 +42,4 @@ Yes. Steep grades, soft ground and heavy loads are what our wreckers and rotator
 
 Sweet Home is a longer run east; call and we will give you an honest ETA and a price up front.
 
-### What should I have ready when I call for a tow in Sweet Home?
-
-Have your location (cross streets or the nearest highway mile marker), the vehicle type and whether it is drivable or loaded, and a callback number. That lets us send the right truck and give you an accurate ETA.
-
-### Are you available nights, weekends and holidays in Sweet Home?
-
-Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
-
-### Can you tow my vehicle in Sweet Home if I can’t be there?
-
-Yes. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be there, you can text or email those to us. Tell dispatch where the keys are.
+More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).

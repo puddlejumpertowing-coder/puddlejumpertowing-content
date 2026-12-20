@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Towing in Oakridge, OR | Puddle Jumper"
 description: "24/7 heavy recovery and towing for Oakridge and the Highway 58 mountain corridor."
 url: "https://puddlejumpertowing.com/service-area/oakridge/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 ---
 
 # Heavy Recovery & Towing in Oakridge, OR
@@ -47,14 +47,4 @@ Yes. Snow, ice and steep grades are routine on 58. We bring heavy wreckers, a 50
 
 Oakridge is up Highway 58 from Eugene, so mountain recoveries take longer than in-town calls — call and we will give you an honest ETA.
 
-### What should I have ready when I call for a tow in Oakridge?
-
-Have your location (cross streets or the nearest highway mile marker), the vehicle type and whether it is drivable or loaded, and a callback number. That lets us send the right truck and give you an accurate ETA.
-
-### Are you available nights, weekends and holidays in Oakridge?
-
-Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
-
-### Can you tow my vehicle in Oakridge if I can’t be there?
-
-Yes. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be there, you can text or email those to us. Tell dispatch where the keys are.
+More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).

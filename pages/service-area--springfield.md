@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Springfield, OR | Puddle Jumper"
 description: "24/7 towing, heavy recovery and roadside assistance in Springfield, OR."
 url: "https://puddlejumpertowing.com/service-area/springfield/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 ---
 
 # Towing & Heavy Recovery in Springfield, OR
@@ -45,14 +45,4 @@ Yes. We run flatbeds for daily drivers and heavy wreckers plus a 50-ton rotator 
 
 Springfield is minutes from our yard, so it is one of our fastest areas. Give us your location and we will quote an ETA.
 
-### What should I have ready when I call for a tow in Springfield?
-
-Have your location (cross streets or the nearest highway mile marker), the vehicle type and whether it is drivable or loaded, and a callback number. That lets us send the right truck and give you an accurate ETA.
-
-### Are you available nights, weekends and holidays in Springfield?
-
-Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
-
-### Can you tow my vehicle in Springfield if I can’t be there?
-
-Yes. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be there, you can text or email those to us. Tell dispatch where the keys are.
+More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).

@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Corvallis, OR | Puddle Jumper"
 description: "24/7 towing and recovery serving Corvallis and the Highway 99W / Highway 34 corridor."
 url: "https://puddlejumpertowing.com/service-area/corvallis/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 ---
 
 # Towing & Recovery in Corvallis, OR
@@ -42,14 +42,4 @@ Yes, we cover the university area and greater Corvallis.
 
 Yes — heavy wreckers and a 50-ton rotator for commercial and oversized jobs.
 
-### What should I have ready when I call for a tow in Corvallis?
-
-Have your location (cross streets or the nearest highway mile marker), the vehicle type and whether it is drivable or loaded, and a callback number. That lets us send the right truck and give you an accurate ETA.
-
-### Are you available nights, weekends and holidays in Corvallis?
-
-Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
-
-### Can you tow my vehicle in Corvallis if I can’t be there?
-
-Yes. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be there, you can text or email those to us. Tell dispatch where the keys are.
+More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).

@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Coburg, OR | Puddle Jumper"
 description: "24/7 heavy-duty towing and recovery for Coburg and the north I-5 corridor."
 url: "https://puddlejumpertowing.com/service-area/coburg/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 ---
 
 # Towing & Heavy Recovery in Coburg, OR
@@ -45,14 +45,4 @@ Yes, we run the I-5 corridor through Coburg (exit 199) 24/7.
 
 Yes — semis, box trucks, dump trucks and other fleet vehicles, with a price quoted before we hook up.
 
-### What should I have ready when I call for a tow in Coburg?
-
-Have your location (cross streets or the nearest highway mile marker), the vehicle type and whether it is drivable or loaded, and a callback number. That lets us send the right truck and give you an accurate ETA.
-
-### Are you available nights, weekends and holidays in Coburg?
-
-Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
-
-### Can you tow my vehicle in Coburg if I can’t be there?
-
-Yes. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be there, you can text or email those to us. Tell dispatch where the keys are.
+More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).

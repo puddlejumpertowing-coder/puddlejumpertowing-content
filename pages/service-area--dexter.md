@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Dexter, OR | Puddle Jumper"
 description: "24/7 towing and roadside help for Dexter, Dexter Reservoir and Highway 58."
 url: "https://puddlejumpertowing.com/service-area/dexter/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 ---
 
 # Towing & Roadside Assistance in Dexter, OR
@@ -44,14 +44,4 @@ Yes, we handle trailer tows and roadside issues for lake traffic on the 58.
 
 Dexter is a short run up Highway 58 from Springfield. Tell us where you are and we will give you an ETA.
 
-### What should I have ready when I call for a tow in Dexter?
-
-Have your location (cross streets or the nearest highway mile marker), the vehicle type and whether it is drivable or loaded, and a callback number. That lets us send the right truck and give you an accurate ETA.
-
-### Are you available nights, weekends and holidays in Dexter?
-
-Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
-
-### Can you tow my vehicle in Dexter if I can’t be there?
-
-Yes. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be there, you can text or email those to us. Tell dispatch where the keys are.
+More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).

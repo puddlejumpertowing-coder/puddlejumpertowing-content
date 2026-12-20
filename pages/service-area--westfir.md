@@ -2,7 +2,7 @@
 title: "Heavy Recovery & Towing in Westfir, OR | Puddle Jumper"
 description: "24/7 heavy recovery and towing for Westfir and the upper Highway 58 corridor."
 url: "https://puddlejumpertowing.com/service-area/westfir/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 ---
 
 # Heavy Recovery & Towing in Westfir, OR
@@ -44,14 +44,4 @@ Yes. Log-truck rollovers and heavy equipment recovery in the hills are a special
 
 Westfir is well up Highway 58, so mountain calls take longer than in-town work — we will give you an honest ETA.
 
-### What should I have ready when I call for a tow in Westfir?
-
-Have your location (cross streets or the nearest highway mile marker), the vehicle type and whether it is drivable or loaded, and a callback number. That lets us send the right truck and give you an accurate ETA.
-
-### Are you available nights, weekends and holidays in Westfir?
-
-Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
-
-### Can you tow my vehicle in Westfir if I can’t be there?
-
-Yes. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be there, you can text or email those to us. Tell dispatch where the keys are.
+More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).

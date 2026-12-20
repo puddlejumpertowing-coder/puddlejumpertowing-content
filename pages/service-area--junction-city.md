@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Junction City, OR | Puddle Jumper"
 description: "24/7 towing, RV and heavy-duty recovery for Junction City and the Highway 99 corridor."
 url: "https://puddlejumpertowing.com/service-area/junction-city/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 ---
 
 # Towing & Heavy Recovery in Junction City, OR
@@ -44,14 +44,4 @@ Yes, we run the Highway 99 corridor through Junction City 24/7 for towing, roads
 
 Junction City is a short run north of our Eugene base on Highway 99. Tell us where you are and we will quote an ETA.
 
-### What should I have ready when I call for a tow in Junction City?
-
-Have your location (cross streets or the nearest highway mile marker), the vehicle type and whether it is drivable or loaded, and a callback number. That lets us send the right truck and give you an accurate ETA.
-
-### Are you available nights, weekends and holidays in Junction City?
-
-Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
-
-### Can you tow my vehicle in Junction City if I can’t be there?
-
-Yes. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be there, you can text or email those to us. Tell dispatch where the keys are.
+More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).

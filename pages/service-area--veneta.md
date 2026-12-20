@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Veneta, OR | Puddle Jumper"
 description: "24/7 towing and roadside assistance for Veneta, Fern Ridge and the Highway 126 west corridor."
 url: "https://puddlejumpertowing.com/service-area/veneta/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-20"
 ---
 
 # Towing & Roadside Assistance in Veneta, OR
@@ -45,14 +45,4 @@ Yes, we run Highway 126 through Veneta, Noti and Mapleton for towing, roadside a
 
 Yes. Summer breakdowns on the 126 are common out here; call and we will get you a tow or roadside fix with a price up front.
 
-### What should I have ready when I call for a tow in Veneta?
-
-Have your location (cross streets or the nearest highway mile marker), the vehicle type and whether it is drivable or loaded, and a callback number. That lets us send the right truck and give you an accurate ETA.
-
-### Are you available nights, weekends and holidays in Veneta?
-
-Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
-
-### Can you tow my vehicle in Veneta if I can’t be there?
-
-Yes. Before every tow we check ownership: a current registration or title, plus an ID that matches. If you can’t be there, you can text or email those to us. Tell dispatch where the keys are.
+More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).

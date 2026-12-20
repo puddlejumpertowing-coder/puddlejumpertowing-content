@@ -2,7 +2,7 @@
 title: "Towing FAQ: Payment, Insurance & ID | Puddle Jumper"
 description: "Answers on payment, insurance, ID, pricing, service area and what to have ready when you call Puddle Jumper Towing in Eugene, OR, 24/7."
 url: "https://puddlejumpertowing.com/faq/"
-last_updated: "2026-12-13"
+last_updated: "2026-12-20"
 ---
 
 # Towing Questions & Answers
@@ -16,6 +16,10 @@ Straight answers to the questions we hear most. Need a truck right now? Call (54
 ### How do I get a tow right now?
 
 Call dispatch at (541) 746-5566. A real person answers 24 hours a day, 7 days a week, including nights, weekends and holidays.
+
+### Are you available nights, weekends and holidays?
+
+Yes. Dispatch is open 24/7, 365 days a year, and a real person answers — nights, weekends and holidays included.
 
 ### Can I book a tow online?
 
