@@ -19,7 +19,7 @@ When the vehicle is too big for a standard wrecker, Puddle Jumper is the crew La
 ## What we tow
 
 - Semis, tractor-trailers and box trucks
-- Buses, motorcoaches and [motorhomes up to 45 feet](https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/)
+- [Buses and motorcoaches](https://puddlejumpertowing.com/heavy-duty-towing/bus-towing/), and [motorhomes up to 45 feet](https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/)
 - Dump trucks, concrete trucks and fleet vehicles
 - Loaded trailers and oversized loads
 

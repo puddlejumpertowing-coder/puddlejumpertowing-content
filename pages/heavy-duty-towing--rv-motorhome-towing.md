@@ -20,7 +20,7 @@ A broken-down motorhome is not a job for a regular tow truck. A big diesel pushe
 
 - Class A motorhomes, gas and diesel pusher, up to 45 feet
 - Class C and Class B motorhomes and camper vans
-- Buses, motorcoaches and shuttle buses
+- [Buses, motorcoaches and shuttle buses](https://puddlejumpertowing.com/heavy-duty-towing/bus-towing/)
 - RVs stuck in mud, snow or a soft shoulder, with winch-outs and recovery
 
 Not sure if your rig fits? Call dispatch at (541) 746-5566 with the year, make, model and length, and we will tell you straight.

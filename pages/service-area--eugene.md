@@ -1,5 +1,5 @@
 ---
-title: "Towing & Heavy Recovery in Eugene, OR | Puddle Jumper"
+title: "Tow Truck in Eugene, OR: 24/7, $150 Flat Rate | Puddle Jumper"
 description: "24/7 towing and heavy recovery in Eugene, OR — the only local crew running a 50-ton rotator."
 url: "https://puddlejumpertowing.com/service-area/eugene/"
 last_updated: "2026-12-20"
