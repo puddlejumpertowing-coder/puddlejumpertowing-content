@@ -1,13 +1,13 @@
 ---
 title: "Highway 97 Towing & Heavy Recovery | Puddle Jumper"
-description: "24/7 towing and recovery on US 97 in Oregon: Gilchrist, Crescent, Chemult and Chiloquin."
+description: "24/7 towing and recovery on US 97 in Oregon, from La Pine south to Chiloquin."
 url: "https://puddlejumpertowing.com/highway-97-towing/"
 last_updated: "2026-12-21"
 ---
 
 # Highway 97 Towing & Heavy Recovery
 
-Puddle Jumper tows and recovers vehicles of every size on US 97, 24 hours a day. From our yard at the I-5 end of Highway 58, we head straight up 58, over Willamette Pass and onto 97 for cars, pickups, motorhomes, buses and loaded semis. We cover the highway up and down, as far south as Chiloquin, including Gilchrist, Crescent and Chemult. It is a long run, so dispatch gives you an honest arrival time and a price by phone before we roll.
+Puddle Jumper tows and recovers vehicles of every size on US 97, 24 hours a day. From our yard at the I-5 end of Highway 58, we head straight up 58, over Willamette Pass and onto 97 for cars, pickups, motorhomes, buses and loaded semis. We cover 97 from La Pine south to Chiloquin, including Gilchrist, Crescent and Chemult. It is a long run, so dispatch gives you an honest arrival time and a price by phone before we roll.
 
 - 150,000 lb Recovery capacity
 
@@ -19,8 +19,9 @@ Puddle Jumper tows and recovers vehicles of every size on US 97, 24 hours a day.
 
 ## Where we work on Highway 97
 
-Up and down Highway 97, as far south as Chiloquin. From north to south, that includes:
+La Pine to Chiloquin. From north to south:
 
+- La Pine, the north end of our coverage
 - Gilchrist
 
 - Crescent
@@ -74,7 +75,7 @@ If your trucks run Highway 97, save our number: (541) 746-5566. A real person an
 ## Frequently asked questions
 
 **Q: Do you tow on Highway 97 in Oregon?**
-A: Yes. We run Highway 97 up and down, 24/7, as far south as Chiloquin. That includes Gilchrist, Crescent and Chemult, for everything from cars and pickups to RVs, buses and loaded semis.
+A: Yes. We run Highway 97 from La Pine south to Chiloquin, 24/7. That includes Gilchrist, Crescent and Chemult, for everything from cars and pickups to RVs, buses and loaded semis.
 
 **Q: How long does it take to reach Chemult or Crescent?**
 A: It depends on the pass and the weather, so dispatch gives you an honest arrival time when you call. We come from Eugene over Highway 58 and Willamette Pass.
