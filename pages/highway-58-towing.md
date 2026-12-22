@@ -49,6 +49,7 @@ Every winter, snow, ice and chain-up conditions make the pass the hardest stretc
 
 ## Recent Highway 58 recoveries
 
+- [A semi with 2,000 turkeys at Crescent Lake Junction](https://puddlejumpertowing.com/tractor-trailer-towing-company-thanksgiving/)
 - [Inside a mountain recovery on Highway 58 near Oakridge](https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/)
 - [A log truck rollover in the mountains above Oakridge](https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/)
 - [An overturned paint semi on Highway 58](https://puddlejumpertowing.com/hwy-58-semi-recovery/)

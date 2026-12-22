@@ -1,23 +1,51 @@
 ---
 title: "24/7 Roadside Assistance in Eugene, OR | Puddle Jumper"
-description: "Jump starts, lockouts and fuel delivery across Eugene, Springfield and Lane County, 24/7."
+description: "24/7 roadside assistance in Eugene, Springfield and Lane County: jump starts, lockouts, fuel delivery and flat tires."
 url: "https://puddlejumpertowing.com/services/roadside-assistance/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-21"
 ---
 
-# Roadside Assistance
+# Roadside Assistance in Eugene, OR
 
-Jump starts, lockouts and fuel delivery across Eugene, Springfield and Lane County, 24/7.
+Puddle Jumper runs roadside assistance in Eugene, Springfield and all of Lane County, 24 hours a day. We handle jump starts, lockouts, fuel delivery and flat tires, so you can often get moving again without a tow. Call [(541) 746-5566](tel:+15417465566) and a real person answers.
 
-Not every call needs a tow. If you can get moving again on the spot, that is faster and cheaper for everyone — so Puddle Jumper runs roadside assistance around the clock across Eugene, Springfield and Lane County.
+- **24/7**: Every day of the year
+- **Local**: Eugene-based crew
+- **4.6 stars**: 450+ Google reviews
+- **2001**: In business since
 
-## How we help
+## Jump starts
 
-- Jump starts for a dead battery
-- Lockouts when the keys are in the vehicle
-- Fuel delivery when you run dry
-- Tire changes with a good spare
-- Mobile diesel repair for trucks and equipment
+If your car clicks, the dash lights dim or nothing happens at all, the battery is the usual cause. We come to you and jump it, whether you are at home, at work or on the side of the road. Once it starts, keep it running and drive it to a shop or parts store to have the battery tested, because a weak battery can leave you stuck again at the next stop. If it won’t take a jump, we can tow it.
+
+## Car lockouts
+
+Keys on the seat with the doors locked? We can usually get you back in without damage. Tell dispatch the year, make and model, and stay near the vehicle so we can find you. If a child or pet is locked inside, call 911 first.
+
+## Fuel delivery
+
+If you run out, we bring enough fuel to get you to the nearest station. When you call, tell us whether you need gas or diesel and which side of the road you are on.
+
+## Flat tires
+
+We change the flat if you have a good spare. Before you call, check that the spare holds air and that you have the wheel lock key if your wheels need one. No spare, or more than one flat? We can tow you to a tire shop instead.
+
+## Diesel trucks and equipment
+
+Our crew also does mobile diesel repair, so some trucks and equipment can be fixed where they sit. If the truck has to move, we have the [heavy-duty wreckers](https://puddlejumpertowing.com/heavy-duty-towing/) to tow it.
+
+## What to tell dispatch
+
+- Where you are: an address, a cross street, or the mile marker and direction of travel
+- The year, make, model and color of the vehicle
+- What happened, and whether you are somewhere safe
+- Whether you have roadside coverage, and with whom
+
+On the highway, pull as far off as you can and turn your hazards on. If you are close to traffic or anyone is hurt, call 911 first. Our guide covers [what to do while you wait on I-5](https://puddlejumpertowing.com/broke-down-i5-what-to-do/).
+
+## Where we go
+
+We cover [Eugene](https://puddlejumpertowing.com/service-area/eugene/), [Springfield](https://puddlejumpertowing.com/service-area/springfield/), [Coburg](https://puddlejumpertowing.com/service-area/coburg/), [Creswell](https://puddlejumpertowing.com/service-area/creswell/), [Veneta](https://puddlejumpertowing.com/service-area/veneta/), [Junction City](https://puddlejumpertowing.com/service-area/junction-city/), [Cottage Grove](https://puddlejumpertowing.com/service-area/cottage-grove/) and the rest of Lane County, plus I-5, [Highway 58](https://puddlejumpertowing.com/highway-58-towing/) and [Highway 126](https://puddlejumpertowing.com/highway-126-towing/).
 
 ## Insurance roadside partners
 
@@ -25,7 +53,7 @@ Puddle Jumper is a local roadside partner for State Farm and Farmers Insurance. 
 
 ## If it turns out you need a tow
 
-The same crew handles it, and we will tell you the price before we hook up. One call, 24/7, and a real person picks up.
+The same crew handles it, and we tell you the price before we hook up. A standard [light-duty tow](https://puddlejumpertowing.com/services/towing-services/) around Eugene, Springfield and Coburg is a $150 flat rate. [See prices by town](https://puddlejumpertowing.com/towing-prices/).
 
 ## What customers say
 
@@ -49,21 +77,29 @@ The same crew handles it, and we will tell you the price before we hook up. One 
 
 ## Frequently asked questions
 
-### What roadside services do you offer?
+### What roadside services do you offer in Eugene?
 
-Jump starts, lockouts, fuel delivery and tire changes, 24/7 across Eugene, Springfield and Lane County.
+Jump starts, lockouts, fuel delivery and tire changes, 24/7 across Eugene, Springfield and Lane County. We also do mobile diesel repair for trucks and equipment.
 
-### I locked my keys in the car — can you help?
+### Will you jump start my car at home or in a parking lot?
 
-Yes, we handle lockouts and can usually get you back in without damage.
+Yes. We come to homes, workplaces, parking lots and the roadside, 24/7. If the car won’t take a jump, the same crew can tow it.
+
+### I locked my keys in the car. Can you help?
+
+Yes, we handle lockouts and can usually get you back in without damage. If a child or pet is locked inside, call 911 first.
 
 ### Do you deliver fuel if I run out?
 
-Yes — we'll bring enough fuel to get you to the nearest station.
+Yes. We bring enough fuel to get you to the nearest station. Tell dispatch whether you need gas or diesel.
 
-### What if roadside service can't fix it?
+### Can you change a flat tire?
 
-The same crew can tow you, and we'll quote the price before hooking up.
+Yes, if you have a good spare. If you don’t, we can tow you to a tire shop.
+
+### What if roadside service can’t fix it?
+
+The same crew can tow you, and we’ll quote the price before hooking up.
 
 ### Do you work with State Farm or Farmers roadside coverage?
 

@@ -1,13 +1,13 @@
 ---
-title: "Heavy-Duty Towing in Eugene, OR | Puddle Jumper Towing"
-description: "Semis, buses, RVs and commercial vehicles towed by WreckMaster-certified operators, 24/7."
+title: "Heavy-Duty & Semi Towing in Eugene, OR | Puddle Jumper"
+description: "24/7 heavy-duty towing in Eugene, OR for semis, tractor-trailers, buses and RVs. WreckMaster-certified operators, up to 150,000 lb."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/"
 last_updated: "2026-12-21"
 ---
 
-# Heavy-Duty Towing
+# Heavy-Duty & Semi Truck Towing
 
-Semis, buses, RVs and commercial vehicles towed by WreckMaster-certified operators, 24/7.
+24/7 heavy-duty towing in Eugene, OR for semis, tractor-trailers, buses and RVs. WreckMaster-certified operators, up to 150,000 lb.
 
 When the vehicle is too big for a standard wrecker, Puddle Jumper is the crew Lane County calls. Our WreckMaster-certified operators run heavy wreckers, lowboys and a 50-ton rotator, with up to 150,000 lb of recovery capacity — enough for a fully loaded semi, a motorcoach or a motorhome.
 
@@ -22,6 +22,28 @@ When the vehicle is too big for a standard wrecker, Puddle Jumper is the crew La
 - Buses, motorcoaches and [motorhomes up to 45 feet](https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/)
 - Dump trucks, concrete trucks and fleet vehicles
 - Loaded trailers and oversized loads
+
+## Semi truck towing
+
+We tow semi trucks 24/7, loaded or empty: day cabs, sleepers, box trucks and straight trucks. Our 50-ton, 35-ton and 15-ton wreckers let us match the truck to the weight, and we can take the tractor to the repair shop or dealer you choose. If the tractor is wrecked and won’t steer or roll, the [50-ton rotator](https://puddlejumpertowing.com/mobile-crane-service/) can lift it onto a trailer.
+
+**A real job:** a loaded semi blew its transmission in the snow near Crescent Lake Junction, at mile marker 56 on Highway 58, with 2,000 Thanksgiving turkeys on board. We pulled the truck and trailer 800 feet uphill to a wider spot, dropped the trailer and towed the tractor to Eugene. We also drove the trucker down for a rental truck, and the turkeys were moving again in an hour and a half. [Read the full story](https://puddlejumpertowing.com/tractor-trailer-towing-company-thanksgiving/).
+
+## Tractor-trailer towing and recovery
+
+We tow tractor-trailers together, or drop the trailer and move each piece on its own when that is faster or safer. For trailers that can’t be moved full, we transfer the load with a 10,000 lb reach forklift. If the rig is in a ditch, jackknifed or on its side, that is a [heavy recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/), and the same crew handles it.
+
+- [Loaded Kenworth and flatbed winched out of a muddy I-5 ditch](https://puddlejumpertowing.com/mud-rain-loaded-kenworth-i5-winch-out/), near mile marker 163
+- [Tractor and two loaded belly dump trailers recovered at Rice Hill](https://puddlejumpertowing.com/tractor-trailer-recovery-rice-hill-or/), a 19-hour job off I-5
+- [Semi full of Christmas trees kept from rolling over near Monroe](https://puddlejumpertowing.com/eugene-semi-towing-company-christmas/)
+
+### What to tell dispatch about a truck
+
+- Mile marker, highway and direction of travel
+- Tractor make, trailer type, and loaded weight if you know it
+- What the cargo is, and whether anything is leaking
+- What failed, and whether the truck still builds air
+- Where it needs to go
 
 ## The equipment behind it
 
@@ -76,6 +98,14 @@ Not every breakdown needs a tow. Our crew also does mobile diesel repair, so som
 ### What size vehicles can you tow?
 
 Everything up to a fully loaded semi — tractor-trailers, buses, motorcoaches, motorhomes, dump trucks and concrete trucks — with up to 150,000 lb of capacity.
+
+### Can you tow a loaded semi?
+
+Yes. We have up to 150,000 lb of capacity, which covers a fully loaded tractor-trailer. If the trailer can’t be moved full, we can transfer the load first.
+
+### Can you tow a tractor and trailer together?
+
+Often, yes. If the breakdown, grade or damage makes that unsafe, we drop the trailer and move each one separately. Dispatch goes over the plan and the price with you before we hook up.
 
 ### Do you tow RVs and motorhomes?
 
