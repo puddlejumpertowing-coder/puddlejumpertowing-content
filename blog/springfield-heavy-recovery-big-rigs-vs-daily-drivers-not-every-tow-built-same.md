@@ -81,4 +81,4 @@ By understanding the difference, you help us help you faster and better. And we�
 
 Let’s just say, when it comes to Springfield heavy recovery, we’re in it for the big hauls, the complicated messes, and the jobs most folks would rather not touch. But light-duty towing? That’s where it all begins. And we’ve got both ends covered.
 
-Related services: [towing in Springfield](https://puddlejumpertowing.com/service-area/springfield/), [heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/) and [light and flatbed towing](https://puddlejumpertowing.com/services/towing-services/).
+Related services: [towing in Springfield](https://puddlejumpertowing.com/service-area/springfield/), [heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/) and [light-duty and flatbed towing](https://puddlejumpertowing.com/services/towing-services/).

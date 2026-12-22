@@ -32,4 +32,4 @@ If a load has spilled or a vehicle is leaking fuel or other fluids, the cleanup 
 
 Not sure which you need? Call (541) 746-5566 and describe what you are looking at. We will tell you.
 
-Related services: [heavy recovery and winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/), [mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/) and [light and flatbed towing](https://puddlejumpertowing.com/services/towing-services/).
+Related services: [heavy recovery and winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/), [mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/) and [light-duty and flatbed towing](https://puddlejumpertowing.com/services/towing-services/).

@@ -77,4 +77,4 @@ On arrival, the operator documents the vehicle’s condition and secures it in t
 
 Related services: [towing in Pleasant Hill](https://puddlejumpertowing.com/service-area/pleasant-hill/) and [heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/).
 
-**Related service:** [Light & Flatbed Towing](https://puddlejumpertowing.com/services/towing-services/)
+**Related service:** [Light-Duty & Flatbed Towing](https://puddlejumpertowing.com/services/towing-services/)
