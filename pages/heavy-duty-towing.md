@@ -2,7 +2,7 @@
 title: "Heavy-Duty Towing in Eugene, OR | Puddle Jumper Towing"
 description: "Semis, buses, RVs and commercial vehicles towed by WreckMaster-certified operators, 24/7."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-21"
 ---
 
 # Heavy-Duty Towing
@@ -87,7 +87,7 @@ Yes — a real person answers dispatch 24/7. Give us the mile marker and directi
 
 ### How far do you go for a heavy-duty tow?
 
-Beyond Eugene, Springfield and Lane County, heavy-duty crews run Highway 97 over the Cascades to Crescent, Gilchrist and Chemult and down into the Klamath Basin, and I-5 south to Roseburg. We work within Oregon only. Long runs are priced on distance and quoted by phone before we roll: call [(541) 746-5566](tel:+15417465566).
+Beyond Eugene, Springfield and Lane County, heavy-duty crews run Highway 97 over the Cascades to Crescent, Gilchrist and Chemult, as far south as Chiloquin, and I-5 south to Roseburg. We work within Oregon only. Long runs are priced on distance and quoted by phone before we roll: call [(541) 746-5566](tel:+15417465566).
 
 ### Do you give a price before towing?
 

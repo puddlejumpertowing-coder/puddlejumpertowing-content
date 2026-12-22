@@ -7,7 +7,7 @@ last_updated: "2026-12-21"
 
 # Highway 97 Towing & Heavy Recovery
 
-Puddle Jumper tows and recovers vehicles of every size on US 97, 24 hours a day. From our yard at the I-5 end of Highway 58, we head straight up 58, over Willamette Pass and onto 97 for cars, pickups, motorhomes, buses and loaded semis around Gilchrist, Crescent, Chemult and Chiloquin. It is a long run, so dispatch gives you an honest arrival time and a price by phone before we roll.
+Puddle Jumper tows and recovers vehicles of every size on US 97, 24 hours a day. From our yard at the I-5 end of Highway 58, we head straight up 58, over Willamette Pass and onto 97 for cars, pickups, motorhomes, buses and loaded semis. We cover the highway up and down, as far south as Chiloquin, including Gilchrist, Crescent and Chemult. It is a long run, so dispatch gives you an honest arrival time and a price by phone before we roll.
 
 - 150,000 lb Recovery capacity
 
@@ -19,7 +19,7 @@ Puddle Jumper tows and recovers vehicles of every size on US 97, 24 hours a day.
 
 ## Where we work on Highway 97
 
-From north to south:
+Up and down Highway 97, as far south as Chiloquin. From north to south, that includes:
 
 - Gilchrist
 
@@ -31,7 +31,7 @@ From north to south:
 
 - The Highway 138 junction toward Diamond Lake
 
-- Chiloquin and the Klamath Basin
+- Chiloquin, the south end of our coverage
 
 Crescent Lake Junction is a separate town from Crescent. It sits on Highway 58, and we cover it on the way over: see Highway 58 towing. We work within Oregon only.
 
@@ -61,7 +61,7 @@ These runs are past our 40-mile flat-rate zone, so dispatch quotes them by phone
 
 ## For fleet managers and dispatchers
 
-If your trucks run 97 between Gilchrist and the Klamath Basin, save our number: (541) 746-5566. A real person answers 24/7. Send the location, unit number and load details and we will take it from there.
+If your trucks run Highway 97, save our number: (541) 746-5566. A real person answers 24/7. Send the location, unit number and load details and we will take it from there.
 
 ## Related services
 
@@ -74,7 +74,7 @@ If your trucks run 97 between Gilchrist and the Klamath Basin, save our number: 
 ## Frequently asked questions
 
 **Q: Do you tow on Highway 97 in Oregon?**
-A: Yes. We run Highway 97 24/7 around Gilchrist, Crescent, Chemult, Chiloquin and the Klamath Basin, for everything from cars and pickups to RVs, buses and loaded semis.
+A: Yes. We run Highway 97 up and down, 24/7, as far south as Chiloquin. That includes Gilchrist, Crescent and Chemult, for everything from cars and pickups to RVs, buses and loaded semis.
 
 **Q: How long does it take to reach Chemult or Crescent?**
 A: It depends on the pass and the weather, so dispatch gives you an honest arrival time when you call. We come from Eugene over Highway 58 and Willamette Pass.

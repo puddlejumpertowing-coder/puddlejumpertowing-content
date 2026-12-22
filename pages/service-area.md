@@ -31,7 +31,7 @@ Puddle Jumper has served Eugene, Springfield and Lane County since 2001, running
 
 ### [Highway 97](https://puddlejumpertowing.com/highway-97-towing/)
 
-We run Highway 97 over the Cascades to Gilchrist, Crescent, Chemult, Chiloquin and the Klamath Basin for vehicles of every size, from cars and pickups to loaded semis. These are long runs, so dispatch quotes them by phone before we roll. Call [(541) 746-5566](tel:+15417465566).
+We run Highway 97 over the Cascades to Gilchrist, Crescent, Chemult and as far south as Chiloquin for vehicles of every size, from cars and pickups to loaded semis. These are long runs, so dispatch quotes them by phone before we roll. Call [(541) 746-5566](tel:+15417465566).
 
 ### I-5 South: Roseburg
 
@@ -53,4 +53,4 @@ Yes — we regularly run Cottage Grove, Creswell, Coburg, Junction City, Harrisb
 
 ### How far will you travel for a heavy recovery?
 
-We cover the full southern Willamette Valley and the Highway 58 pass. We also run Highway 126 up the McKenzie River and out to Florence, Highway 97 to Crescent, Gilchrist, Chemult, Chiloquin and the Klamath Basin, and I-5 south to Roseburg. We work within Oregon only. Longer runs are priced on distance and quoted before we roll.
+We cover the full southern Willamette Valley and the Highway 58 pass. We also run Highway 126 up the McKenzie River and out to Florence, Highway 97 to Crescent, Gilchrist, Chemult and as far south as Chiloquin, and I-5 south to Roseburg. We work within Oregon only. Longer runs are priced on distance and quoted before we roll.
