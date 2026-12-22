@@ -13,7 +13,7 @@ Noti sits on Highway 126 west of Veneta, rural logging country on the run toward
 
 ## What we do here
 
-- [Light & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
+- [Light-duty & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
 - [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)

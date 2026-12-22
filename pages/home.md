@@ -2,7 +2,7 @@
 title: "24/7 Towing & Heavy Recovery in Eugene, OR | Puddle Jumper"
 description: "Family-run 24/7 towing and heavy recovery in Eugene, OR since 2001. Cars to loaded semis up to 150,000 lb, a 50-ton rotator. Call (541) 746-5566."
 url: "https://puddlejumpertowing.com/"
-last_updated: "2026-12-18"
+last_updated: "2026-12-21"
 ---
 
 # 24/7 Towing & Heavy Recovery in Eugene, OR
@@ -14,11 +14,25 @@ Family-owned. Serving Lane County since 2001. Towing and recovery for everything
 - 4.6 · 450+ Google reviews
 - [10% off for veterans & military](https://puddlejumpertowing.com/book-a-tow/?promo=VETS10)
 
+## Car broke down? It’s a $150 flat rate in town.
+
+That covers a standard tow for a car, SUV, van or pickup around Eugene, Springfield and Coburg, any time of day. See your exact price before you pay: [get my price & book](https://puddlejumpertowing.com/book-a-tow/) or read [about light-duty towing](https://puddlejumpertowing.com/services/towing-services/).
+
+| Pickup zone | Flat rate |
+| --- | --- |
+| Eugene, Springfield, Coburg | $150 |
+| Junction City, Creswell, Veneta | $195 |
+| Cottage Grove, Harrisburg | $315 |
+| Oakridge, Sweet Home | $435 |
+| Albany, Corvallis, Lebanon | $545 |
+
+Costs a little more if the drop-off is farther from Eugene than the pickup. [All towns and prices](https://puddlejumpertowing.com/towing-prices/)
+
 ## Towing and recovery for every size of job
 
 From a dead battery on the school run to a rolled big-rig on I-5, one crew handles it, around the clock.
 
-- [Light & flatbed towing](https://puddlejumpertowing.com/services/towing-services/): Cars, trucks, motorcycles and all-wheel-drive vehicles moved on flatbeds that protect your vehicle.
+- [Light-duty & flatbed towing](https://puddlejumpertowing.com/services/towing-services/): Cars, trucks, motorcycles and all-wheel-drive vehicles moved on flatbeds that protect your vehicle.
 - [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/): Semis, tractor-trailers, buses, motorhomes and commercial vehicles, towed by certified operators.
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/): Rollovers, jackknifes, off-road, snow and mud recovery, and underwater retrieval.
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/): Crane-style lifting and recovery with a 50-ton rotator for the jobs other companies turn down.

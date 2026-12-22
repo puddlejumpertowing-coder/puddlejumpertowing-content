@@ -2,7 +2,7 @@
 title: "Highway 58 Towing & Heavy Recovery | Puddle Jumper"
 description: "24/7 towing, snow winch-outs and heavy recovery on Highway 58, from I-5 through Lowell and Oakridge to Willamette Pass. Upfront pricing, often less than other options."
 url: "https://puddlejumpertowing.com/highway-58-towing/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-21"
 ---
 
 # Highway 58 Towing & Heavy Recovery
@@ -18,13 +18,14 @@ Highway 58 is our home road. The Puddle Jumper yard sits on Old Willamette Highw
 
 ## Where we work on Highway 58
 
-From I-5 up through the valley towns and the mountain stretch to the Willamette Pass summit, including:
+From I-5 up through the valley towns and the mountain stretch over the Willamette Pass summit to Crescent Lake Junction, including:
 
 - [Pleasant Hill](https://puddlejumpertowing.com/service-area/pleasant-hill/) and Goshen
 - [Dexter](https://puddlejumpertowing.com/service-area/dexter/) and Dexter Lake
 - [Lowell](https://puddlejumpertowing.com/service-area/lowell/), Fall Creek and Lookout Point Reservoir
 - [Oakridge](https://puddlejumpertowing.com/service-area/oakridge/) and [Westfir](https://puddlejumpertowing.com/service-area/westfir/)
 - Salt Creek and the climb to Willamette Pass
+- Crescent Lake Junction and the run down to US 97
 
 **Calling from the road?** Tell dispatch the nearest mile marker, which direction you were headed, and what you are driving or hauling. That gets the right truck rolling the first time.
 

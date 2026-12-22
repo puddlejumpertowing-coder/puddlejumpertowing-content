@@ -2,10 +2,10 @@
 title: "Flatbed & Light-Duty Towing in Eugene, OR | Puddle Jumper"
 description: "Flatbed and light-duty towing for cars, trucks, motorcycles and AWD vehicles in Eugene, OR."
 url: "https://puddlejumpertowing.com/services/towing-services/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-21"
 ---
 
-# Light & Flatbed Towing
+# Light-Duty & Flatbed Towing
 
 Flatbed and light-duty towing for cars, trucks, motorcycles and AWD vehicles in Eugene, OR.
 

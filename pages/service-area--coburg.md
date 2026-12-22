@@ -15,7 +15,7 @@ From a fleet truck that needs a tow to a loaded trailer that has gone down, we r
 
 ## What we do here
 
-- [Light & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
+- [Light-duty & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)
 - [Heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/)
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
