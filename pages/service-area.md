@@ -2,7 +2,7 @@
 title: "Towing Service Area: Lane County, OR | Puddle Jumper"
 description: "Eugene, Springfield and all of Lane County, along I-5, Highway 58, Highway 126 and Highway 99."
 url: "https://puddlejumpertowing.com/service-area/"
-last_updated: "2026-12-13"
+last_updated: "2026-12-21"
 ---
 
 # Service Area
@@ -17,21 +17,25 @@ Puddle Jumper has served Eugene, Springfield and Lane County since 2001, running
 
 [Eugene](https://puddlejumpertowing.com/service-area/eugene/) · [Springfield](https://puddlejumpertowing.com/service-area/springfield/) · [Coburg](https://puddlejumpertowing.com/service-area/coburg/) · [Creswell](https://puddlejumpertowing.com/service-area/creswell/) · [Cottage Grove](https://puddlejumpertowing.com/service-area/cottage-grove/)
 
-### Highway 58
+### [Highway 58](https://puddlejumpertowing.com/highway-58-towing/)
 
 [Pleasant Hill](https://puddlejumpertowing.com/service-area/pleasant-hill/) · [Dexter](https://puddlejumpertowing.com/service-area/dexter/) · [Lowell](https://puddlejumpertowing.com/service-area/lowell/) · [Oakridge](https://puddlejumpertowing.com/service-area/oakridge/) · [Westfir](https://puddlejumpertowing.com/service-area/westfir/)
 
-### Highway 126
+### [Highway 126](https://puddlejumpertowing.com/highway-126-towing/)
 
-[Veneta](https://puddlejumpertowing.com/service-area/veneta/) · [Noti](https://puddlejumpertowing.com/service-area/noti/) · [Mapleton](https://puddlejumpertowing.com/service-area/mapleton/) · [Florence](https://puddlejumpertowing.com/service-area/florence/) · [Marcola](https://puddlejumpertowing.com/service-area/marcola/)
+[Veneta](https://puddlejumpertowing.com/service-area/veneta/) · [Noti](https://puddlejumpertowing.com/service-area/noti/) · [Mapleton](https://puddlejumpertowing.com/service-area/mapleton/) · [Florence](https://puddlejumpertowing.com/service-area/florence/) · [Marcola](https://puddlejumpertowing.com/service-area/marcola/) · McKenzie River: Walterville, Leaburg, Vida, Blue River and McKenzie Bridge
 
 ### Highway 99 & I-5 North
 
 [Junction City](https://puddlejumpertowing.com/service-area/junction-city/) · [Harrisburg](https://puddlejumpertowing.com/service-area/harrisburg/) · [Albany](https://puddlejumpertowing.com/service-area/albany/) · [Corvallis](https://puddlejumpertowing.com/service-area/corvallis/) · [Sweet Home](https://puddlejumpertowing.com/service-area/sweet-home/)
 
-### Heavy-duty runs: Highway 97 & southern Oregon
+### [Highway 97](https://puddlejumpertowing.com/highway-97-towing/)
 
-For semis, buses, RVs and heavy recovery, our crews also run Highway 97 over the Cascades to Crescent, Gilchrist and Chemult and down into the Klamath Basin, and I-5 south to Roseburg. These long runs are mostly heavy-duty work, quoted by phone before we roll. We work within Oregon only. Call [(541) 746-5566](tel:+15417465566).
+We run Highway 97 over the Cascades to Gilchrist, Crescent, Chemult, Chiloquin and the Klamath Basin for vehicles of every size, from cars and pickups to loaded semis. These are long runs, so dispatch quotes them by phone before we roll. Call [(541) 746-5566](tel:+15417465566).
+
+### I-5 South: Roseburg
+
+Our heavy-duty crews also run I-5 south to Roseburg, quoted by phone. We work within Oregon only.
 
 ## Frequently asked questions
 
@@ -49,4 +53,4 @@ Yes — we regularly run Cottage Grove, Creswell, Coburg, Junction City, Harrisb
 
 ### How far will you travel for a heavy recovery?
 
-We cover the full southern Willamette Valley and the Highway 58 pass. For heavy-duty work we also run Highway 97 to Crescent, Gilchrist, Chemult and the Klamath Basin, and I-5 south to Roseburg. We work within Oregon only. Longer runs are priced on distance and quoted before we roll.
+We cover the full southern Willamette Valley and the Highway 58 pass. We also run Highway 126 up the McKenzie River and out to Florence, Highway 97 to Crescent, Gilchrist, Chemult, Chiloquin and the Klamath Basin, and I-5 south to Roseburg. We work within Oregon only. Longer runs are priced on distance and quoted before we roll.

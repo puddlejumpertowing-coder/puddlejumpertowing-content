@@ -2,7 +2,7 @@
 title: "About Puddle Jumper Towing: Serving Lane County Since 2001"
 description: "Serving Lane County since 2001. Owners Michael and Micky Clement, WreckMaster 8/9R certified, and a fleet with a 50-ton rotator, heavy wreckers and lowboys."
 url: "https://puddlejumpertowing.com/about/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-21"
 ---
 
 # About Puddle Jumper
@@ -57,7 +57,7 @@ See [towing prices](https://puddlejumpertowing.com/towing-prices/) for our flat 
 
 ### Where we work
 
-We're based in Eugene and cover Springfield and all of Lane County. Our trucks run I-5 from Albany and Junction City south through Cottage Grove to Roseburg, Highway 58 up to Oakridge (see [Highway 58 towing](https://puddlejumpertowing.com/highway-58-towing/)), and Highway 126 out to Florence and the coast. Our heavy-duty crews also run Highway 97 over the Cascades to Crescent, Gilchrist and Chemult and down into the Klamath Basin. See the full [service area](https://puddlejumpertowing.com/service-area/).
+We're based in Eugene and cover Springfield and all of Lane County. Our trucks run I-5 from Albany and Junction City south through Cottage Grove to Roseburg, Highway 58 up to Oakridge (see [Highway 58 towing](https://puddlejumpertowing.com/highway-58-towing/)), and [Highway 126](https://puddlejumpertowing.com/highway-126-towing/) from the McKenzie River out to Florence and the coast. We also run [Highway 97](https://puddlejumpertowing.com/highway-97-towing/) over the Cascades to Crescent, Gilchrist, Chemult and Chiloquin and down into the Klamath Basin. See the full [service area](https://puddlejumpertowing.com/service-area/).
 
 ### Our sister company: Bio-Synergy Environmental
 

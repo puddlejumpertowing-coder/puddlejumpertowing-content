@@ -25,7 +25,7 @@ From I-5 up through the valley towns and the mountain stretch over the Willamett
 - [Lowell](https://puddlejumpertowing.com/service-area/lowell/), Fall Creek and Lookout Point Reservoir
 - [Oakridge](https://puddlejumpertowing.com/service-area/oakridge/) and [Westfir](https://puddlejumpertowing.com/service-area/westfir/)
 - Salt Creek and the climb to Willamette Pass
-- Crescent Lake Junction and the run down to US 97
+- Crescent Lake Junction and the run down to [Highway 97](https://puddlejumpertowing.com/highway-97-towing/)
 
 **Calling from the road?** Tell dispatch the nearest mile marker, which direction you were headed, and what you are driving or hauling. That gets the right truck rolling the first time.
 
