@@ -54,6 +54,8 @@ Each file has YAML frontmatter (title, description, canonical URL, last updated)
 | `pages/services--roadside-assistance.md` | https://puddlejumpertowing.com/services/roadside-assistance/ |
 | `pages/heavy-duty-towing--heavy-duty-recovery.md` | https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/ |
 | `pages/highway-58-towing.md` | https://puddlejumpertowing.com/highway-58-towing/ |
+| `pages/highway-97-towing.md` | https://puddlejumpertowing.com/highway-97-towing/ |
+| `pages/highway-126-towing.md` | https://puddlejumpertowing.com/highway-126-towing/ |
 | `pages/heavy-duty-towing--heavy-equipment-transport.md` | https://puddlejumpertowing.com/heavy-duty-towing/heavy-equipment-transport/ |
 | `pages/heavy-duty-towing--rv-motorhome-towing.md` | https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/ |
 | `pages/towing-prices.md` | https://puddlejumpertowing.com/towing-prices/ |
