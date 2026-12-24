@@ -1,17 +1,17 @@
 ---
 title: "Oakridge Towing: 24/7 Tow Truck & Recovery | Puddle Jumper"
-description: "24/7 tow truck, snow winch-outs and heavy recovery in Oakridge and on Highway 58. $435 flat-rate tow to Eugene or Springfield. Call (541) 746-5566."
+description: "24/7 tow truck, snow winch-outs and heavy recovery in Oakridge, OR, and along Highway 58 to Willamette Pass. You get the price before we hook up."
 url: "https://puddlejumpertowing.com/service-area/oakridge/"
 last_updated: "2026-12-24"
 ---
 
 # Oakridge Towing: 24/7 Tow Truck & Recovery
 
-24/7 tow truck, snow winch-outs and heavy recovery in Oakridge and on Highway 58. $435 flat-rate tow to Eugene or Springfield. Call (541) 746-5566.
+24/7 tow truck, snow winch-outs and heavy recovery in Oakridge, OR, and along Highway 58 to Willamette Pass. You get the price before we hook up.
 
 Need a tow truck in Oakridge, Oregon? Puddle Jumper Towing runs Highway 58 to Oakridge 24 hours a day, for everything from a dead pickup to a loaded log truck. A real person answers at [(541) 746-5566](tel:+15417465566), and you get the price before we hook up.
 
-A standard tow from Oakridge to Eugene or Springfield is a **$435 flat rate** for a car, SUV, van or pickup up to 1-ton. You can [see your exact price and book online](https://puddlejumpertowing.com/book-a-tow/). Heavy vehicles, recoveries and winching are quoted by phone.
+For a car, SUV, van or pickup, you can [see your price and book online](https://puddlejumpertowing.com/book-a-tow/). Heavy vehicles, recoveries and winching are quoted by phone.
 
 ## What we do here
 
@@ -34,6 +34,8 @@ See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/hi
 ## Winter tows and snow recoveries
 
 Snow and ice make the stretch from Oakridge to Willamette Pass the hardest part of Highway 58. We winch out cars, pickups, RVs, trailers and semis, and we deliver, sell and install commercial snow chains. On highway recoveries we work alongside Oregon State Police and ODOT.
+
+Stuck higher up? See [Willamette Pass towing and snow recovery](https://puddlejumpertowing.com/willamette-pass-towing/).
 
 ## Oakridge jobs we have worked
 
@@ -58,7 +60,7 @@ Snow and ice make the stretch from Oakridge to Willamette Pass the hardest part 
 
 ### How much does a tow from Oakridge to Eugene cost?
 
-$435 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Oakridge and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
+You get the exact price before we hook up. For a car, SUV, van or pickup up to 1-ton, [book online](https://puddlejumpertowing.com/book-a-tow/) to see it for your pickup and drop-off, or call (541) 746-5566. Heavy vehicles and winching are quoted before we hook up.
 
 ### Do you have 24-hour towing in Oakridge?
 

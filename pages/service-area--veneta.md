@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Veneta, OR | Puddle Jumper"
 description: "24/7 towing and roadside assistance for Veneta, Fern Ridge and the Highway 126 west corridor."
 url: "https://puddlejumpertowing.com/service-area/veneta/"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
 # Towing & Roadside Assistance in Veneta, OR
@@ -35,7 +35,7 @@ Yes — jump starts, lockouts, fuel and tire changes along Highway 126 at Veneta
 
 ### How much is a standard tow from Veneta to Eugene?
 
-$195 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Veneta and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
+You get the exact price before we hook up. For a car, SUV, van or pickup up to 1-ton, [book online](https://puddlejumpertowing.com/book-a-tow/) to see it for your pickup and drop-off, or call (541) 746-5566. Heavy vehicles and winching are quoted before we hook up.
 
 ### Do you cover the Highway 126 corridor west of Eugene?
 

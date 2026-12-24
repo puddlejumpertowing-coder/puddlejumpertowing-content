@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Dexter, OR | Puddle Jumper"
 description: "24/7 towing and roadside help for Dexter, Dexter Reservoir and Highway 58."
 url: "https://puddlejumpertowing.com/service-area/dexter/"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
 # Towing & Roadside Assistance in Dexter, OR
@@ -34,7 +34,7 @@ Yes — towing, roadside assistance and recovery along Highway 58 at Dexter, 24/
 
 ### How much is a standard tow from Dexter to Eugene?
 
-$195 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Dexter and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
+You get the exact price before we hook up. For a car, SUV, van or pickup up to 1-ton, [book online](https://puddlejumpertowing.com/book-a-tow/) to see it for your pickup and drop-off, or call (541) 746-5566. Heavy vehicles and winching are quoted before we hook up.
 
 ### Can you tow a boat trailer or help at the reservoir?
 

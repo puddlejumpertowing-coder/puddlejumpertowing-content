@@ -2,7 +2,7 @@
 title: "24/7 Emergency Towing in Eugene, OR | Puddle Jumper"
 description: "Call (541) 746-5566 for emergency towing in Eugene and Springfield, any hour. A real person answers, and we quote the price before we hook up."
 url: "https://puddlejumpertowing.com/emergency-towing/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-24"
 ---
 
 # 24/7 Emergency Towing in Eugene, OR
@@ -71,7 +71,7 @@ Yes. Dispatch is open 24 hours a day, 7 days a week, including nights, weekends 
 
 ### How much will the tow cost?
 
-Standard car, SUV, van and pickup tows are a flat rate by zone, starting at $150 around Eugene and Springfield, and you can see the price and [book online](https://puddlejumpertowing.com/book-a-tow/). For heavier vehicles or winching, we give you the price before we hook up.
+You get the price before we hook up. For a car, SUV, van or pickup, you can see it and [book online](https://puddlejumpertowing.com/book-a-tow/). For heavier vehicles or winching, dispatch quotes it by phone.
 
 ### Can I ride in the tow truck?
 

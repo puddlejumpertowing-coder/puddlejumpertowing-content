@@ -1,17 +1,15 @@
 ---
-title: "Heavy Recovery & Towing in Westfir, OR | Puddle Jumper"
-description: "24/7 heavy recovery and towing for Westfir and the upper Highway 58 corridor."
+title: "Westfir Towing & Recovery, OR | Puddle Jumper"
+description: "24/7 tow truck, winch-outs and heavy recovery in Westfir, OR, and along Highway 58. You get the price before we hook up."
 url: "https://puddlejumpertowing.com/service-area/westfir/"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# Heavy Recovery & Towing in Westfir, OR
+# Westfir Towing & Recovery, OR
 
-24/7 heavy recovery and towing for Westfir and the upper Highway 58 corridor.
+24/7 tow truck, winch-outs and heavy recovery in Westfir, OR, and along Highway 58. You get the price before we hook up.
 
-Westfir sits just past Oakridge off Highway 58, home to the Office Covered Bridge and the gateway to the national forest. This is logging and mountain country, where recoveries often mean steep ground, soft shoulders and heavy loads. It is exactly the kind of work Puddle Jumper is built for.
-
-Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
+Need a tow in Westfir, Oregon? Puddle Jumper Towing covers Westfir and the forest roads around it 24 hours a day, for cars, pickups, RVs, log trucks and equipment. Call [(541) 746-5566](tel:+15417465566) and you get the price before we hook up.
 
 ## What we do here
 
@@ -21,7 +19,22 @@ Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddl
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
 
-Closer to town? See our [Oakridge towing](https://puddlejumpertowing.com/service-area/oakridge/) page.
+## Where we tow around Westfir
+
+- In town and near the Office Covered Bridge
+- The road between Westfir and [Oakridge](https://puddlejumpertowing.com/service-area/oakridge/)
+- Forest Road 19, the Aufderheide Drive, from the Westfir end, depending on snow
+- [Highway 58](https://puddlejumpertowing.com/highway-58-towing/) in both directions
+
+Cell service can drop out once you leave town. If you can, call before you lose signal, or send someone back with your location. Tell dispatch the road number, how far in you are and whether the road is paved, gravel or snowed in, and we will tell you what we can reach.
+
+## Steep ground, soft shoulders and heavy loads
+
+This is logging country, and the jobs up here are often recoveries rather than simple tows. We bring heavy wreckers and a 50-ton rotator, which can reach a truck without parking on the soft edge. Outside nearby Oakridge, we set a rolled log truck back on its wheels above Hills Creek Reservoir. [Read about the log truck recovery](https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/).
+
+## Heading over the pass?
+
+If snow or ice stops you east of here, see our [Willamette Pass towing and snow recovery](https://puddlejumpertowing.com/willamette-pass-towing/) page.
 
 ## Guides on this topic
 
@@ -30,20 +43,22 @@ Closer to town? See our [Oakridge towing](https://puddlejumpertowing.com/service
 
 ## Frequently asked questions
 
-### Do you serve Westfir and the upper Highway 58?
+### Do you tow in Westfir, Oregon?
 
-Yes — we run the full Highway 58 corridor through Oakridge and Westfir, with heavy wreckers and a 50-ton rotator.
+Yes, 24 hours a day. We cover Westfir, the road to Oakridge and Highway 58 in both directions.
 
-### How much is a standard tow from Westfir to Eugene?
+### How much is a tow from Westfir to Eugene?
 
-$435 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Westfir and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
+You get the price before we hook up. For a car, SUV, van or pickup, [book online](https://puddlejumpertowing.com/book-a-tow/) to see it for your exact drop-off, or call (541) 746-5566. Heavy vehicles and winching are quoted by phone.
 
-### Can you recover log trucks and heavy equipment up there?
+### Can you reach a vehicle on a forest road?
 
-Yes. Log-truck rollovers and heavy equipment recovery in the hills are a specialty of ours.
+Often, yes. It depends on the road, the snow and what you are driving. Give dispatch the road number and how far in you are, and we will tell you what we can do.
 
-### How long does it take to reach Westfir?
+### Do you recover log trucks and heavy equipment?
 
-Westfir is well up Highway 58, so mountain calls take longer than in-town work — we will give you an honest ETA.
+Yes. We bring heavy wreckers, a 50-ton rotator and WreckMaster-certified operators.
 
-More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).
+### How long does it take to get to Westfir?
+
+Westfir is well up Highway 58, so it takes longer than an in-town call. Dispatch gives you an honest ETA when you call.

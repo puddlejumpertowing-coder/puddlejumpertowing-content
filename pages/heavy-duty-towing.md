@@ -51,7 +51,7 @@ Heavy calls go out with the right truck for the weight: 50-ton, 35-ton and 15-to
 
 ## Winter and snow towing
 
-Snow, slush and black ice bring the hardest weeks of the year on I-5 and the passes. In winter the crew handles semi breakdowns and traction loss on grades, snow winch-outs for tractors and trailers in ditches and berms, and full crash recoveries on narrow pass sections, with on-scene traffic flagging. We also deliver, sell and install snow chains for commercial vehicles.
+Snow, slush and black ice bring the hardest weeks of the year on I-5 and the passes. In winter the crew handles semi breakdowns and traction loss on grades, snow winch-outs for tractors and trailers in ditches and berms, and full crash recoveries on narrow pass sections, with on-scene traffic flagging. We also deliver, sell and install snow chains for commercial vehicles. Headed over the Cascades? See [Willamette Pass towing and snow recovery](https://puddlejumpertowing.com/willamette-pass-towing/).
 
 ## Highway incidents
 

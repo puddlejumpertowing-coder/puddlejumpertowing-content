@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Coburg, OR | Puddle Jumper"
 description: "24/7 heavy-duty towing and recovery for Coburg and the north I-5 corridor."
 url: "https://puddlejumpertowing.com/service-area/coburg/"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
 # Towing & Heavy Recovery in Coburg, OR
@@ -35,7 +35,7 @@ Yes — Coburg’s truck-stop and commercial traffic is right in our wheelhouse.
 
 ### How much is a standard tow in Coburg?
 
-A standard tow for a car, SUV, van or pickup up to 1-ton that starts and ends around Eugene, Springfield or Coburg is a $150 flat rate. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the price before you pay. Heavy vehicles and winching are quoted before we hook up.
+You get the exact price before we hook up. For a car, SUV, van or pickup up to 1-ton, [book online](https://puddlejumpertowing.com/book-a-tow/) to see it for your pickup and drop-off, or call (541) 746-5566. Heavy vehicles and winching are quoted before we hook up.
 
 ### Do you cover I-5 north at Coburg?
 

@@ -2,7 +2,7 @@
 title: "Highway 97 Towing & Heavy Recovery | Puddle Jumper"
 description: "24/7 towing and recovery on US 97 in Oregon, from La Pine south to Chiloquin."
 url: "https://puddlejumpertowing.com/highway-97-towing/"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
 # Highway 97 Towing & Heavy Recovery
@@ -58,7 +58,7 @@ A trucker followed his GPS off the highway between Chiloquin and Chemult during 
 
 ## How Highway 97 calls are priced
 
-These runs are past our 40-mile flat-rate zone, so dispatch quotes them by phone on the distance, the vehicle and the work it takes. You get the price before we roll. We work with all insurance companies on accident tows and recoveries.
+Dispatch quotes these runs by phone on the distance, the vehicle and the work it takes. You get the price before we roll. We work with all insurance companies on accident tows and recoveries.
 
 ## For fleet managers and dispatchers
 
@@ -87,4 +87,4 @@ A: It is quoted by phone on the distance, the vehicle and the work it takes to g
 A: No. Crescent is on Highway 97. Crescent Lake Junction is on Highway 58, west of 97. We cover both, so tell dispatch which one you are near.
 
 **Q: Will you tow a car or pickup from Highway 97?**
-A: Yes. It is past our 40-mile flat-rate zone, so call (541) 746-5566 and dispatch will give you the price before we roll.
+A: Yes. Call (541) 746-5566 and dispatch will give you the price before we roll.

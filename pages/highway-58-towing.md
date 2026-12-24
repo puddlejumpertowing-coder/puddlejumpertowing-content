@@ -2,7 +2,7 @@
 title: "Highway 58 Towing & Heavy Recovery | Puddle Jumper"
 description: "24/7 towing, snow winch-outs and heavy recovery on Highway 58, from I-5 through Lowell and Oakridge to Willamette Pass. Upfront pricing, often less than other options."
 url: "https://puddlejumpertowing.com/highway-58-towing/"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
 # Highway 58 Towing & Heavy Recovery
@@ -41,11 +41,13 @@ From I-5 up through the valley towns and the mountain stretch over the Willamett
 
 ## Straight pricing, often for less
 
-Highway 58 recoveries are priced up front: we give you the price before we hook up, and callers regularly find we come in well under other options, even with our trucks rolling from the I-5 end of the highway. For cars, SUVs, vans and pickups we run flat rates. A standard tow from Oakridge to Eugene or Springfield is $435, and you can [see your exact price online](https://puddlejumpertowing.com/book-a-tow/) before you pay.
+Highway 58 recoveries are priced up front: we give you the price before we hook up, and callers regularly find we come in well under other options, even with our trucks rolling from the I-5 end of the highway. For a car, SUV, van or pickup, you can [see your price online](https://puddlejumpertowing.com/book-a-tow/) before you book.
 
 ## Winter on the Willamette Pass
 
 Every winter, snow, ice and chain-up conditions make the pass the hardest stretch we cover. When a truck slides into a ditch or spins out on a grade, we bring the winch, the rigging and the traffic control to get it moving again. We work alongside Oregon State Police and ODOT to clear the highway quickly and safely, and co-owner Michael Clement trains responders in ODOT's Traffic Incident Management program. In 2025 the crew recovered an overturned semi on Highway 58 near Dexter Lake and had the highway reopened in under two hours.
+
+Stuck up there now? See [Willamette Pass towing and snow recovery](https://puddlejumpertowing.com/willamette-pass-towing/).
 
 ## Recent Highway 58 recoveries
 
@@ -85,7 +87,7 @@ It depends on where the call is and the road conditions, so dispatch gives you a
 
 ### How much does a Highway 58 tow or recovery cost?
 
-We give you the price before we hook up, and callers regularly find we cost less than other options on 58. Light-duty tows are flat rate: Oakridge to Eugene or Springfield is $435 for a car, SUV, van or pickup. Heavy recoveries are quoted on the phone based on the vehicle, the load and what it takes to get it out.
+We give you the price before we hook up, and callers regularly find we cost less than other options on 58. For a car, SUV, van or pickup, you can see your price when you [book online](https://puddlejumpertowing.com/book-a-tow/). Heavy recoveries are quoted on the phone based on the vehicle, the load and what it takes to get it out.
 
 ### What should I tell dispatch when I call from Highway 58?
 

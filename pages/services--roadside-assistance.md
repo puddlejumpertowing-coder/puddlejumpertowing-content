@@ -2,7 +2,7 @@
 title: "24/7 Roadside Assistance in Eugene, OR | Puddle Jumper"
 description: "24/7 roadside assistance in Eugene, Springfield and Lane County: jump starts, lockouts, fuel delivery and flat tires."
 url: "https://puddlejumpertowing.com/services/roadside-assistance/"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
 # Roadside Assistance in Eugene, OR
@@ -53,7 +53,7 @@ Puddle Jumper is a local roadside partner for State Farm and Farmers Insurance. 
 
 ## If it turns out you need a tow
 
-The same crew handles it, and we tell you the price before we hook up. A standard [light-duty tow](https://puddlejumpertowing.com/services/towing-services/) around Eugene, Springfield and Coburg is a $150 flat rate. [See prices by town](https://puddlejumpertowing.com/towing-prices/).
+The same crew handles it, and we tell you the price before we hook up. For a [light-duty tow](https://puddlejumpertowing.com/services/towing-services/), you can [see your price and book online](https://puddlejumpertowing.com/book-a-tow/).
 
 ## What customers say
 

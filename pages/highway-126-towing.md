@@ -2,14 +2,14 @@
 title: "Highway 126 Towing: McKenzie River to the Coast"
 description: "24/7 towing and recovery on Highway 126, from McKenzie Bridge and Springfield west to Florence."
 url: "https://puddlejumpertowing.com/highway-126-towing/"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
 # Highway 126 Towing: McKenzie River to the Coast
 
-Puddle Jumper tows and recovers vehicles of every size on Highway 126 in both directions, 24 hours a day: east through Springfield and up the McKenzie River, and west through Veneta and Mapleton to Florence. That goes for a car with a flat near Fern Ridge or a log truck on its side. Most of the route has flat-rate towing for cars and pickups, so you can see the price before you pay.
+Puddle Jumper tows and recovers vehicles of every size on Highway 126 in both directions, 24 hours a day: east through Springfield and up the McKenzie River, and west through Veneta and Mapleton to Florence. That goes for a car with a flat near Fern Ridge or a log truck on its side. You get the price before we hook up.
 
-- From $150 Flat-rate car tows
+- 8/9R WreckMaster certified
 
 - Any size Cars to loaded semis
 
@@ -17,31 +17,31 @@ Puddle Jumper tows and recovers vehicles of every size on Highway 126 in both di
 
 - 24/7 Dispatch, every day
 
-## Towns and prices on Highway 126
+## Towns we cover on Highway 126
 
-Flat rates are for a car, SUV, van or pickup up to 1-ton, picked up in that town and dropped off in Eugene or Springfield.
+For a car, SUV, van or pickup, [book online](https://puddlejumpertowing.com/book-a-tow/) to see the price from your pickup spot, or call and dispatch will quote it.
 
 ### East: Springfield and the McKenzie River
 
-- Springfield: $150
+- Springfield
 
-- Leaburg: $315
+- Leaburg
 
 - Walterville, Vida and Blue River: enter your address when you book online to see the price, or call
 
-- McKenzie Bridge: past our flat-rate zone, so dispatch quotes it by phone
+- McKenzie Bridge, quoted by phone
 
 ### West: Veneta to the coast
 
-- Veneta and Fern Ridge: $195
+- Veneta and Fern Ridge
 
-- Noti: $315
+- Noti
 
-- Walton: $435
+- Walton
 
-- Mapleton: $545
+- Mapleton
 
-- Florence: past our flat-rate zone, so dispatch quotes it by phone
+- Florence, quoted by phone
 
 Get your exact price and book online, or call (541) 746-5566. Winching, heavy vehicles and recoveries are quoted before we hook up.
 
@@ -84,7 +84,7 @@ A: Yes. We cover the full route 24/7: Veneta, Noti, Walton, Mapleton and Florenc
 A: Yes. We cover Highway 126 east of Springfield 24/7, including Walterville, Leaburg, Vida, Blue River and McKenzie Bridge.
 
 **Q: How much is a tow from Highway 126 to Eugene or Springfield?**
-A: For a car, SUV, van or pickup up to 1-ton: $150 from Springfield, $195 from Veneta, $315 from Noti or Leaburg, $435 from Walton and $545 from Mapleton. Florence and McKenzie Bridge are past our flat-rate zone and are quoted by phone.
+A: You get the price before we hook up. For a car, SUV, van or pickup, [book online](https://puddlejumpertowing.com/book-a-tow/) to see it for your pickup and drop-off. Florence and McKenzie Bridge are quoted by phone at (541) 746-5566.
 
 **Q: Can you tow an RV or motorhome back from the coast?**
 A: Yes. We tow RVs and motorhomes up to 45 feet. Dispatch quotes the price before we roll.

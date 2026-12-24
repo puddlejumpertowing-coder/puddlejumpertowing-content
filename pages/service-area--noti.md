@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Noti, OR | Puddle Jumper"
 description: "24/7 towing and roadside help for Noti and the Highway 126 west corridor."
 url: "https://puddlejumpertowing.com/service-area/noti/"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
 # Towing & Recovery in Noti, OR
@@ -32,7 +32,7 @@ Yes — we cover Noti and the Highway 126 corridor west of Veneta, 24/7.
 
 ### How much is a standard tow from Noti to Eugene?
 
-$315 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Noti and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
+You get the exact price before we hook up. For a car, SUV, van or pickup up to 1-ton, [book online](https://puddlejumpertowing.com/book-a-tow/) to see it for your pickup and drop-off, or call (541) 746-5566. Heavy vehicles and winching are quoted before we hook up.
 
 ### Can you reach a breakdown on Highway 126 near Noti?
 
