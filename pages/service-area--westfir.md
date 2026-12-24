@@ -21,6 +21,8 @@ Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddl
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
 
+Closer to town? See our [Oakridge towing](https://puddlejumpertowing.com/service-area/oakridge/) page.
+
 ## Guides on this topic
 
 - [Heavy Recovery in the Mountains](https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/)

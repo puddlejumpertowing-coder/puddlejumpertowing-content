@@ -1,19 +1,17 @@
 ---
-title: "Heavy Recovery & Towing in Oakridge, OR | Puddle Jumper"
-description: "24/7 heavy recovery and towing for Oakridge and the Highway 58 mountain corridor."
+title: "Oakridge Towing: 24/7 Tow Truck & Recovery | Puddle Jumper"
+description: "24/7 tow truck, snow winch-outs and heavy recovery in Oakridge and on Highway 58. $435 flat-rate tow to Eugene or Springfield. Call (541) 746-5566."
 url: "https://puddlejumpertowing.com/service-area/oakridge/"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# Heavy Recovery & Towing in Oakridge, OR
+# Oakridge Towing: 24/7 Tow Truck & Recovery
 
-24/7 heavy recovery and towing for Oakridge and the Highway 58 mountain corridor.
+24/7 tow truck, snow winch-outs and heavy recovery in Oakridge and on Highway 58. $435 flat-rate tow to Eugene or Springfield. Call (541) 746-5566.
 
-Oakridge sits up Highway 58 toward the Willamette Pass, and it is some of the most demanding country we work. Steep grades, log trucks, and hard winters mean serious recovery calls — we have pulled a semi back up the mountain after it went off the grade, and worked a log-truck rollover in the hills above town. This is exactly the kind of job Puddle Jumper is built for.
+Need a tow truck in Oakridge, Oregon? Puddle Jumper Towing runs Highway 58 to Oakridge 24 hours a day, for everything from a dead pickup to a loaded log truck. A real person answers at [(541) 746-5566](tel:+15417465566), and you get the price before we hook up.
 
-Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
-
-We run the Highway 58 corridor 24/7 with heavy wreckers and a 50-ton rotator, and we work alongside Oregon State Police and ODOT to clear the pass safely.
+A standard tow from Oakridge to Eugene or Springfield is a **$435 flat rate** for a car, SUV, van or pickup up to 1-ton. You can [see your exact price and book online](https://puddlejumpertowing.com/book-a-tow/). Heavy vehicles, recoveries and winching are quoted by phone.
 
 ## What we do here
 
@@ -23,6 +21,33 @@ We run the Highway 58 corridor 24/7 with heavy wreckers and a 50-ton rotator, an
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
 
+## Where we tow around Oakridge
+
+- In town and along Highway 58 through Oakridge
+- [Westfir](https://puddlejumpertowing.com/service-area/westfir/), just off the highway
+- Hills Creek Reservoir and Forest Road 21
+- Highway 58 east past Salt Creek to Willamette Pass
+- Highway 58 west past Lookout Point Reservoir to [Lowell](https://puddlejumpertowing.com/service-area/lowell/) and I-5
+
+See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor. Off the pavement on a forest road? Tell dispatch the road number and how far in you are, so we can tell you what we can reach and send the right truck.
+
+## Winter tows and snow recoveries
+
+Snow and ice make the stretch from Oakridge to Willamette Pass the hardest part of Highway 58. We winch out cars, pickups, RVs, trailers and semis, and we deliver, sell and install commercial snow chains. On highway recoveries we work alongside Oregon State Police and ODOT.
+
+## Oakridge jobs we have worked
+
+**Semi through the guardrail on Highway 58.** A driver hit black ice on a November morning and went down the embankment into the trees. Our crew spent about 18 hours over two days unloading the trailer, then used four heavy trucks during a four-hour highway closure to bring it back up. [Read how we recovered the semi](https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/).
+
+**Log truck rollover on Forest Road 21.** The truck tipped over on a sharp curve above Hills Creek Reservoir, close to a steep drop. We used our rotator and three winches to lift and turn it upright without parking near the edge. [Read about the log truck recovery](https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/).
+
+## What to do if you break down near Oakridge
+
+1. Pull as far off the road as you safely can and turn on your hazard lights.
+2. Call 911 first if anyone is hurt or you are blocking a lane.
+3. Note the nearest milepost and which direction you were headed.
+4. Call (541) 746-5566 with your vehicle type and where you want it towed.
+
 ## Guides on this topic
 
 - [Inside a Mountain Recovery on Highway 58 Near Oakridge](https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/)
@@ -31,20 +56,24 @@ We run the Highway 58 corridor 24/7 with heavy wreckers and a 50-ton rotator, an
 
 ## Frequently asked questions
 
-### Do you do heavy recovery on Highway 58 near Oakridge?
-
-Yes — the Highway 58 corridor is one of our specialties. We have recovered semis off the grade and worked log-truck rollovers in the hills above Oakridge.
-
-### How much is a standard tow from Oakridge to Eugene?
+### How much does a tow from Oakridge to Eugene cost?
 
 $435 flat rate for a car, SUV, van or pickup up to 1-ton, picked up in Oakridge and dropped off in Eugene or Springfield. [Book online](https://puddlejumpertowing.com/book-a-tow/) to see the exact price for your drop-off before you pay. Heavy vehicles and winching are quoted before we hook up.
 
-### Can you handle winter and mountain recoveries?
+### Do you have 24-hour towing in Oakridge?
 
-Yes. Snow, ice and steep grades are routine on 58. We bring heavy wreckers, a 50-ton rotator and WreckMaster-certified operators.
+Yes. Dispatch answers 24 hours a day, every day of the year, and we run Highway 58 through Oakridge to Willamette Pass.
 
-### How long does it take to reach Oakridge?
+### How long does it take a tow truck to reach Oakridge?
 
-Oakridge is up Highway 58 from Eugene, so mountain recoveries take longer than in-town calls — call and we will give you an honest ETA.
+Our yard is at the I-5 end of Highway 58, so trucks head straight up the highway. Time depends on the weather, the road and where our trucks are, so dispatch gives you an honest ETA when you call.
+
+### Can you pull my truck out of the snow near Oakridge?
+
+Yes. We do snow and ice winch-outs for cars, pickups, RVs, trailers and semis along Highway 58. Winching is quoted before we start.
+
+### Do you recover semis and log trucks near Oakridge?
+
+Yes. We have recovered a semi that went through the guardrail on Highway 58 and a log truck that rolled on Forest Road 21. We bring heavy wreckers, a 50-ton rotator and WreckMaster-certified operators.
 
 More answers about calling, paying and picking up your vehicle are on our [towing FAQ page](https://puddlejumpertowing.com/faq/).
