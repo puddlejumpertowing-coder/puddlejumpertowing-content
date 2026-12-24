@@ -41,4 +41,4 @@ Puddle Jumper handles tough recoveries, even in the most challenging environment
 
 **Related service:** [Highway 58 Towing & Heavy Recovery](https://puddlejumpertowing.com/highway-58-towing/)
 
-Need a truck in the area? Our [Oakridge tow truck and recovery](https://puddlejumpertowing.com/service-area/oakridge/) page has prices and coverage.
+Need a truck in the area? Our [Oakridge tow truck and recovery](https://puddlejumpertowing.com/service-area/oakridge/) page has coverage and other local jobs.

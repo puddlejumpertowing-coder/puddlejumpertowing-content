@@ -88,4 +88,4 @@ They use chains, straps, and rigging through the frame and axles. That keeps the
 
 **Related service:** [Highway 58 Towing & Heavy Recovery](https://puddlejumpertowing.com/highway-58-towing/)
 
-Broken down or off the road up there? See our [Oakridge towing](https://puddlejumpertowing.com/service-area/oakridge/) page for prices and what to do.
+Broken down or off the road up there? See our [Oakridge towing](https://puddlejumpertowing.com/service-area/oakridge/) page for coverage and what to do.

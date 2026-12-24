@@ -58,3 +58,5 @@ If conditions become too hazardous, don’t hesitate to find a safe place to pul
 Winter driving in Eugene, OR and the journey over mountain passes can be challenging, but with proper preparation and caution, you can arrive at your destination safely. At [Puddle Jumper Towing](https://puddlejumpertowing.com/services/towing-services/) in Eugene, we prioritize your safety and encourage you to follow these winter driving tips. And remember to check ODOT Trip Check for the latest road conditions before embarking on your winter adventures. Safe travels!
 
 **Related service:** [Roadside Assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+Stuck on Highway 58? See [Willamette Pass towing and snow recovery](https://puddlejumpertowing.com/willamette-pass-towing/).
