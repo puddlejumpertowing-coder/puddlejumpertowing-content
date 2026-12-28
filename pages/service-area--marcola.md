@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Marcola, OR | Puddle Jumper"
 description: "Towing, roadside help and heavy recovery in Marcola and the Mohawk Valley, dispatched 24/7 from our Eugene yard."
 url: "https://puddlejumpertowing.com/service-area/marcola/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Recovery in Marcola, OR
@@ -18,6 +18,10 @@ Marcola sits northeast of Springfield up Marcola Road in the Mohawk Valley, logg
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Semi and log truck repair near Marcola
+
+The Mohawk Valley leads straight down to Springfield, where there's a Peterbilt dealer, with more truck dealers up the road in Coburg. If your truck quits near Marcola, we can have it at one of those shops with a short [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/).
 
 ## Guides on this topic
 

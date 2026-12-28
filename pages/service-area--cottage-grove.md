@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Cottage Grove, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery for Cottage Grove and the I-5 south corridor."
 url: "https://puddlejumpertowing.com/service-area/cottage-grove/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Heavy Recovery in Cottage Grove, OR
@@ -22,6 +22,10 @@ Whether it is a car that quit on I-5 or a loaded semi that needs a heavy wrecker
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Where semis go for repair from Cottage Grove
+
+From Cottage Grove, the nearest big group of semi dealers is up I-5 in Springfield and Coburg. We work this stretch from the Eugene side, so your truck is headed toward the shop as soon as it's hooked up. Broken down farther south, toward Roseburg? The Freightliner, Western Star, Volvo and Mack dealers are up here in Coburg, so call and we'll quote the [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) north.
 
 ## Guides on this topic
 

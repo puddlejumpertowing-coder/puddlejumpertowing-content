@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Mapleton, OR | Puddle Jumper"
 description: "24/7 towing and long-distance recovery for Mapleton on the Highway 126 coast route."
 url: "https://puddlejumpertowing.com/service-area/mapleton/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Recovery in Mapleton, OR
@@ -18,6 +18,10 @@ Mapleton sits on Highway 126 along the Siuslaw River, the midpoint between Eugen
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Semi repair from Mapleton
+
+There's no semi dealer in Mapleton. The closest ones are inland on Highway 126, in Coburg and Springfield, and that's the end we run from. If your truck is loaded, mention it when you call so we send the right [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) wrecker.
 
 ## Guides on this topic
 

@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Creswell, OR | Puddle Jumper"
 description: "24/7 towing and roadside assistance for Creswell and the I-5 corridor."
 url: "https://puddlejumpertowing.com/service-area/creswell/"
-last_updated: "2026-12-27"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Roadside Assistance in Creswell, OR
@@ -28,6 +28,10 @@ Stuck off the road near Creswell? See [heavy recovery and winch-outs](https://pu
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Broken-down semi near Creswell?
+
+Creswell sits just south of the truck dealers in Springfield and Coburg, so a semi that quits here has a short trip north on I-5. We handle the [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) and drop it at the shop you pick.
 
 ## Guides on this topic
 

@@ -2,7 +2,7 @@
 title: "Westfir Towing & Recovery, OR | Puddle Jumper"
 description: "24/7 tow truck, winch-outs and heavy recovery in Westfir, OR, and along Highway 58. You get the price before we hook up."
 url: "https://puddlejumpertowing.com/service-area/westfir/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Westfir Towing & Recovery, OR
@@ -18,6 +18,10 @@ Need a tow in Westfir, Oregon? Puddle Jumper Towing covers Westfir and the fores
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Taking a truck from Westfir to the shop
+
+Log trucks and semis that break down around Westfir usually need to go west for major repairs, because the nearest semi dealers are in Springfield and Coburg. We come up from that side with the [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) wrecker and take the truck back down to the shop you want.
 
 ## Where we tow around Westfir
 

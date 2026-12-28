@@ -2,7 +2,7 @@
 title: "Highway 58 Towing & Heavy Recovery | Puddle Jumper"
 description: "24/7 towing, snow winch-outs and heavy recovery on Highway 58, from I-5 through Lowell and Oakridge to Willamette Pass. Upfront pricing, often less than other options."
 url: "https://puddlejumpertowing.com/highway-58-towing/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Highway 58 Towing & Heavy Recovery
@@ -31,13 +31,17 @@ From I-5 up through the valley towns and the mountain stretch over the Willamett
 
 ## What we handle on the pass
 
-- Semi and tractor-trailer recoveries: jackknifes, rollovers and trucks off the grade
+- [Semi and tractor-trailer recoveries](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/): jackknifes, rollovers and trucks off the grade
 - Log truck and loaded-trailer rollovers, with a 10,000 lb reach forklift for load transfers
 - Snow and ice winch-outs for trucks, trailers, RVs and passenger vehicles
 - Commercial snow chains delivered, sold and installed
-- Heavy towing back to Eugene, Springfield or the shop of your choice
-- Mobile diesel repair, when the truck can be fixed where it sits
-- Cars, SUVs and pickups: flatbed towing, winch-outs and roadside help
+- [Heavy towing](https://puddlejumpertowing.com/heavy-duty-towing/) back to Eugene, Springfield or the shop of your choice
+- [Mobile diesel repair](https://puddlejumpertowing.com/services/roadside-assistance/), when the truck can be fixed where it sits
+- Cars, SUVs and pickups: [flatbed towing](https://puddlejumpertowing.com/services/towing-services/), winch-outs and [roadside help](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Semi repair is at our end of Highway 58
+
+There are no semi dealers along Highway 58 between Goshen and the pass. On the west side, the closest are in Springfield and Coburg: Freightliner, Western Star, Kenworth, Peterbilt, Volvo and Mack. We're based at that end too, so we can recover the truck and take it to the shop you choose. Our [semi truck towing](https://puddlejumpertowing.com/heavy-duty-towing/#semi-truck-towing) page covers what to tell dispatch.
 
 ## Straight pricing, often for less
 

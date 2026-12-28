@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Harrisburg, OR | Puddle Jumper"
 description: "24/7 towing, farm-equipment and heavy recovery for Harrisburg and Highway 99E."
 url: "https://puddlejumpertowing.com/service-area/harrisburg/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Heavy Recovery in Harrisburg, OR
@@ -20,6 +20,10 @@ Puddle Jumper covers Harrisburg and the 99E corridor 24/7, with heavy wreckers, 
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Broken down with a semi in Harrisburg?
+
+Harrisburg is between two groups of truck shops, and Coburg is the closer one. Its Freightliner, Kenworth, Volvo and Mack dealers are a short drive south. Need Albany instead? Say so when you call and we'll quote the [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) that way.
 
 ## Guides on this topic
 

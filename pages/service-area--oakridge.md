@@ -2,7 +2,7 @@
 title: "Oakridge Towing: 24/7 Tow Truck & Recovery | Puddle Jumper"
 description: "24/7 tow truck, snow winch-outs and heavy recovery in Oakridge, OR, and along Highway 58 to Willamette Pass. You get the price before we hook up."
 url: "https://puddlejumpertowing.com/service-area/oakridge/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Oakridge Towing: 24/7 Tow Truck & Recovery
@@ -20,6 +20,10 @@ For a car, SUV, van or pickup, you can [see your price and book online](https://
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Closest semi dealers to Oakridge
+
+When a semi needs dealer repairs in Oakridge, the closest dealers are down Highway 58 in Springfield and Coburg: Freightliner, Western Star, Kenworth, Peterbilt, Volvo and Mack. Because we're based at that end, one [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) takes the truck from the shoulder to the shop. Tell dispatch the make and we'll plan the drop-off with you.
 
 ## Where we tow around Oakridge
 

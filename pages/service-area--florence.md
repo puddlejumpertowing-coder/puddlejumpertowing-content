@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Florence, OR | Puddle Jumper"
 description: "24/7 towing and long-distance recovery along the Highway 126 corridor to Florence."
 url: "https://puddlejumpertowing.com/service-area/florence/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Recovery in Florence, OR
@@ -20,6 +20,10 @@ Whether you need a flatbed from the dunes area or a heavy recovery on the coast 
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Getting a semi from Florence to a dealer
+
+When a semi on the coast needs dealer work, Highway 126 leads inland from Florence to the Freightliner, Kenworth, Peterbilt, Volvo and Mack dealers in Coburg and Springfield. We make that [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) and deliver to the shop you or your fleet manager choose.
 
 ## Guides on this topic
 

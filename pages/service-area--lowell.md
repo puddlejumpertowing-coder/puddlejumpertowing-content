@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Lowell, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery for Lowell, Lookout Point Lake and Highway 58."
 url: "https://puddlejumpertowing.com/service-area/lowell/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Heavy Recovery in Lowell, OR
@@ -20,6 +20,10 @@ Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddl
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Semi repair near Lowell
+
+Lowell doesn't have a semi dealer. The closest are in Springfield and Coburg, at the I-5 end of Highway 58. We bring disabled trucks down from the reservoir stretch and deliver them to the shop you name. If the truck is off the road, our [heavy recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/) crew gets it out first.
 
 ## Guides on this topic
 

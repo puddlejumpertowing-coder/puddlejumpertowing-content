@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Dexter, OR | Puddle Jumper"
 description: "24/7 towing and roadside help for Dexter, Dexter Reservoir and Highway 58."
 url: "https://puddlejumpertowing.com/service-area/dexter/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Roadside Assistance in Dexter, OR
@@ -20,6 +20,10 @@ Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddl
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Getting a semi from Dexter to a repair shop
+
+Highway 58 traffic past Dexter Lake includes plenty of loaded trucks, and the dealer shops that work on them are back toward I-5 in Springfield and Coburg. That's the direction we come from, so a [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) from Dexter is a straight run back.
 
 ## Guides on this topic
 

@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Springfield, OR | Puddle Jumper"
 description: "24/7 towing, heavy recovery and roadside assistance in Springfield, OR."
 url: "https://puddlejumpertowing.com/service-area/springfield/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Heavy Recovery in Springfield, OR
@@ -20,6 +20,10 @@ Springfield sees a real mix of calls: fleet and commercial traffic off I-5, flat
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Semi repairs start close by
+
+If your semi goes down in Springfield, you're already near the shops that can fix it. There's a Peterbilt dealer in town, and the Freightliner, Kenworth, Volvo and Mack dealers are up I-5 in Coburg. Tell us which one you want when you call for [semi truck towing](https://puddlejumpertowing.com/heavy-duty-towing/#semi-truck-towing).
 
 ## Guides on this topic
 

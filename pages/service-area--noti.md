@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Noti, OR | Puddle Jumper"
 description: "24/7 towing and roadside help for Noti and the Highway 126 west corridor."
 url: "https://puddlejumpertowing.com/service-area/noti/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Recovery in Noti, OR
@@ -18,6 +18,10 @@ Noti sits on Highway 126 west of Veneta, rural logging country on the run toward
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Semi trouble near Noti
+
+The hills west of Noti are hard on loaded trucks, and the closest semi repair is east in Eugene, Coburg and Springfield. We come out from that side on Highway 126, so your [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) is already going the right way.
 
 ## Guides on this topic
 

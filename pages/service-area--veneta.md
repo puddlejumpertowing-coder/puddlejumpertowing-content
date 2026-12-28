@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Veneta, OR | Puddle Jumper"
 description: "24/7 towing and roadside assistance for Veneta, Fern Ridge and the Highway 126 west corridor."
 url: "https://puddlejumpertowing.com/service-area/veneta/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Roadside Assistance in Veneta, OR
@@ -20,6 +20,10 @@ From a jump start or a tire change to a full tow or heavy recovery, Puddle Jumpe
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Where to take a semi from Veneta
+
+Highway 126 runs from Veneta straight into west Eugene, where several independent shops work on semis and trailers. The dealers are a little farther on, in Coburg and Springfield. We can do the [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) to any of them.
 
 ## Guides on this topic
 

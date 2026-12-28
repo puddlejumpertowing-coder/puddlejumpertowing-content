@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Coburg, OR | Puddle Jumper"
 description: "24/7 heavy-duty towing and recovery for Coburg and the north I-5 corridor."
 url: "https://puddlejumpertowing.com/service-area/coburg/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Heavy Recovery in Coburg, OR
@@ -20,6 +20,10 @@ From a fleet truck that needs a tow to a loaded trailer that has gone down, we r
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Towing to the Coburg truck dealers
+
+Coburg is where many broken-down semis in this part of Oregon end up. The Freightliner, Western Star, Kenworth, Volvo and Mack dealers all have service shops here, just off I-5. We bring trucks in by [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) from the freeway and the highways around it, and we can take yours to a different shop if you prefer.
 
 ## Guides on this topic
 

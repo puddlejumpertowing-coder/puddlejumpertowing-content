@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Pleasant Hill, OR | Puddle Jumper"
 description: "24/7 towing and recovery for Pleasant Hill and the Highway 58 corridor."
 url: "https://puddlejumpertowing.com/service-area/pleasant-hill/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Recovery in Pleasant Hill, OR
@@ -28,6 +28,10 @@ With that much weight on a slope that steep, owner Michael Clement chose a heavy
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Closest semi repair to Pleasant Hill
+
+A semi that breaks down in Pleasant Hill is only a few miles from the Springfield and Eugene truck shops. We can bring it in from Highway 58 by [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/), and the driver picks the shop.
 
 ## Guides on this topic
 
