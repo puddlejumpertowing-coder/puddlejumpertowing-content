@@ -1,8 +1,8 @@
 ---
-title: "24/7 Towing in Eugene, OR: $150 Flat Rate | Puddle Jumper"
-description: "Family-run 24/7 towing and heavy recovery in Eugene, OR since 2001. Cars to loaded semis up to 150,000 lb, a 50-ton rotator. Call (541) 746-5566."
+title: "24/7 Towing & Heavy Recovery in Eugene, OR | Puddle Jumper"
+description: "24/7 towing in Eugene, Springfield and Lane County, from cars to loaded semis, with a 50-ton rotator for heavy recovery. Family-owned. Call (541) 746-5566."
 url: "https://puddlejumpertowing.com/"
-last_updated: "2026-12-21"
+last_updated: "2026-12-27"
 ---
 
 # 24/7 Towing & Heavy Recovery in Eugene, OR
@@ -38,6 +38,8 @@ From a dead battery on the school run to a rolled big-rig on I-5, one crew handl
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/): Crane-style lifting and recovery with a 50-ton rotator for the jobs other companies turn down.
 - [Heavy equipment transport](https://puddlejumpertowing.com/heavy-duty-towing/heavy-equipment-transport/): Excavators, dozers and machinery moved between job sites or to the repair shop on lowboys.
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/): Jump starts, lockouts and fuel delivery to get you moving again without a tow.
+
+**Driving something big?** See [semi truck towing](https://puddlejumpertowing.com/heavy-duty-towing/#semi-truck-towing), [tractor-trailer towing](https://puddlejumpertowing.com/heavy-duty-towing/#tractor-trailer-towing), [bus towing](https://puddlejumpertowing.com/heavy-duty-towing/bus-towing/), [RV and motorhome towing](https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/), or everything our [heavy-duty towing in Eugene](https://puddlejumpertowing.com/heavy-duty-towing/) covers.
 
 **Crash or spill cleanup?** HAZMAT and bio-hazard cleanup, with 24-hour spill response, is handled by [BioSynergy Environmental](https://biosynergyenvironmental.com/).
 

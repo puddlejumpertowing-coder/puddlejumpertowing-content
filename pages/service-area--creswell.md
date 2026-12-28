@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Creswell, OR | Puddle Jumper"
 description: "24/7 towing and roadside assistance for Creswell and the I-5 corridor."
 url: "https://puddlejumpertowing.com/service-area/creswell/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-27"
 ---
 
 # Towing & Roadside Assistance in Creswell, OR
@@ -12,6 +12,14 @@ last_updated: "2026-12-24"
 Creswell sits right on I-5 at exit 182, near Hobby Field, between Eugene and Cottage Grove. It is a stretch of highway we cover constantly — jump starts, lockouts and fuel for stranded drivers, flatbed tows, and heavy calls when a commercial truck goes down.
 
 A real person answers dispatch 24/7, and whether you need a quick roadside fix or a full tow, we quote the price before we roll.
+
+## A recent job near Creswell: semi, trailer and forklift stuck in the mud
+
+A delivery driver got his semi and flatbed trailer stuck in soft, wet ground on a property between Eugene and Creswell. He unloaded an all-terrain forklift to pull them free, and it got stuck too. Our crew brought a heavy wrecker, put the forklift on a winch line and hooked up the trailer.
+
+![All-terrain forklift on a winch line in soft, muddy ground near Creswell, Oregon](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-forklift-winch-out-near-creswell-oregon.jpg)
+*The forklift on our winch line in December 2026.*
+Stuck off the road near Creswell? See [heavy recovery and winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/) or call (541) 746-5566, 24/7.
 
 ## What we do here
 

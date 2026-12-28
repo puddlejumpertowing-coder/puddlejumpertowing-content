@@ -1,26 +1,51 @@
 ---
-title: "Flatbed & Light-Duty Towing in Eugene, OR | Puddle Jumper"
-description: "Flatbed and light-duty towing for cars, trucks, motorcycles and AWD vehicles in Eugene, OR."
+title: "Light-Duty & Flatbed Towing in Eugene, OR | Puddle Jumper"
+description: "24/7 light-duty towing in Eugene, Springfield and Lane County for cars, SUVs, vans and pickups up to 1-ton. Flatbeds, and the price before we hook up."
 url: "https://puddlejumpertowing.com/services/towing-services/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-27"
 ---
 
 # Light-Duty & Flatbed Towing
 
-Flatbed and light-duty towing for cars, trucks, motorcycles and AWD vehicles in Eugene, OR.
+24/7 light-duty towing in Eugene, Springfield and Lane County for cars, SUVs, vans and pickups up to 1-ton. Flatbeds, and the price before we hook up.
 
-For everyday vehicles, a flatbed is the safest way to move them. Puddle Jumper runs clean, modern flatbeds that keep all four wheels off the road, so your vehicle arrives in the same condition it left — no added miles, no drivetrain strain.
+Puddle Jumper runs 24/7 light-duty towing in Eugene, Springfield and Lane County for cars, SUVs, vans and pickups up to 1-ton. A real person answers dispatch, and you get the price before we hook up.
 
-## What we tow
+For everyday vehicles, a flatbed is the safest way to move them. Ours keep all four wheels off the road, so your vehicle arrives in the same condition it left, with no added miles and no drivetrain strain.
 
-- Cars, pickups and SUVs
+## What counts as light-duty towing?
+
+Light-duty towing covers the vehicles most people drive. If yours is on this list, it is a light-duty tow:
+
+- Cars, SUVs, crossovers and minivans
+- Pickups up to 1-ton
+- Cargo and passenger vans
 - Motorcycles, with the right straps and chocks
-- All-wheel-drive and low-clearance vehicles
-- Accident and breakdown recovery
+- All-wheel-drive, electric and low-clearance vehicles, carried on a flatbed
+
+Semis, buses, motorhomes and other big vehicles need a [heavy-duty tow truck](https://puddlejumpertowing.com/heavy-duty-towing/). Not sure which one you need? Tell dispatch what you are driving and we will send the right truck.
+
+## When people call us for a light-duty tow
+
+- The car won’t start, or quit on the road
+- A crash left it undriveable
+- It slid off the road or got stuck in a ditch
+- It needs to get to a repair shop, a dealer or home
+
+If a jump start, a lockout visit, fuel or a spare tire would fix it, ask for [roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/) instead and skip the tow.
 
 ## Why flatbed over a hook
 
 All-wheel-drive, low-clearance and specialty vehicles can be damaged by a traditional wheel-lift tow. A flatbed carries the whole vehicle, which is why it is our default for anything that needs to arrive perfect. A real person answers dispatch 24/7, and we quote the price before we load.
+
+## Real jobs with everyday vehicles
+
+- **Car off a wooded highway:** our flatbed crew recovered a silver hatchback from the roadside ditch.
+- **Work van over the Highway 58 embankment:** a van loaded with tools went about 80 feet down the slope in Pleasant Hill. With that much weight on a hill that steep, we sent a heavy wrecker. [See the Pleasant Hill job](https://puddlejumpertowing.com/service-area/pleasant-hill/).
+- **Jeep at the bottom of a reservoir:** we recovered a submerged 2009 Jeep from the base of a dam. [Read the full story](https://puddlejumpertowing.com/pushing-limits-recovering-submerged-2009-jeep-eugene-rotator-recovery/).
+
+![Puddle Jumper flatbed crew recovering a silver hatchback from the side of a wooded Oregon highway](https://puddlejumpertowing.com/wp-content/uploads/2026/12/Pacific-highway-recovery.jpg)
+*Recovering a car on a wooded highway.*
 
 ## More towing services
 
@@ -52,6 +77,14 @@ We work with all insurance companies on accident tows, and we are a local roadsi
 - [5 Reasons Why This Junk Car Must Go](https://puddlejumpertowing.com/veneta-junk-car-removal-5-reasons-why-this-junk-car-must-go/)
 
 ## Frequently asked questions
+
+### What is light-duty towing?
+
+Light-duty towing is for everyday vehicles: cars, SUVs, vans, motorcycles and pickups up to 1-ton. Semis, buses, motorhomes and other big vehicles need a heavy-duty tow truck, which we also run.
+
+### Do you have light-duty tow trucks near me?
+
+If you are in Eugene, Springfield or elsewhere in Lane County, yes. Our trucks run 24/7 from the yard at 34007 Old Willamette Hwy S in Eugene. Call (541) 746-5566 with your location and dispatch will give you an ETA.
 
 ### Can I book a tow online?
 
