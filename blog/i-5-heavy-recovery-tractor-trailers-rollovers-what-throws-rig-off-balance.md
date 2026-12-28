@@ -2,7 +2,7 @@
 title: "Tractor-Trailer Rollovers: What Throws a Rig Off Balance"
 description: "Every time we respond to a rollover, we see the same thing: one miscalculation, one curve too fast, one brake tap in the wrong place, and a fully loaded…"
 url: "https://puddlejumpertowing.com/i-5-heavy-recovery-tractor-trailers-rollovers-what-throws-rig-off-balance/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-27"
 ---
 
 # Tractor-Trailer Rollovers: What Throws a Rig Off Balance
@@ -76,3 +76,5 @@ We bring in the right rigs, use recovery straps, rotators, and cribbing blocks, 
 Every I-5 heavy recovery has its own variables: slope, load weight, damage, and vehicle position. Our [I-5 heavy recovery](https://puddlejumpertowing.com/heavy-duty-towing/) team plans before we pull, because guessing doesn’t cut it in heavy recovery. We’ve done this enough times to know what works.
 
 **Related service:** [Heavy Recovery & Winch-Outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
+
+**Need a tractor-trailer towed?** See [tractor-trailer towing and recovery](https://puddlejumpertowing.com/heavy-duty-towing/#tractor-trailer-towing) or call (541) 746-5566, 24/7.

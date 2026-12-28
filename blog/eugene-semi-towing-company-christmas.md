@@ -2,7 +2,7 @@
 title: "Eugene Semi Towing Company Rescues Christmas | Puddle Jumper"
 description: "Oregon has the honor of providing Christmas trees to the entire country during the Yuletide season. So when a truck loaded with trees needs semi towing…"
 url: "https://puddlejumpertowing.com/eugene-semi-towing-company-christmas/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-27"
 ---
 
 # Eugene Semi Towing Company Rescues Christmas
@@ -44,3 +44,5 @@ The semi towing team calculated the static weight of the tractor and trailer. Th
 A 12-ton wrecker provided working light. The 14-ton wrecker anchored the trailer down on the uphill side to prevent roll over while the 85-ton wrecker held the unit upright at multiple points while also winching it out of the hole.
 
 The semi towing company inspected the unit once back on the road and found very minimal damage from the off-roading experience. The truck and trailer were fully operational post-recovery and able to drive away from the scene to continue on to North Carolina.
+
+**Need a semi towed?** See [semi truck towing in Eugene](https://puddlejumpertowing.com/heavy-duty-towing/#semi-truck-towing) or call (541) 746-5566, 24/7.

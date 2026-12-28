@@ -2,7 +2,7 @@
 title: "Tractor Trailer Towing Company Saves Thanksgiving"
 description: "“Where is the meat?!” Thanksgiving is only a few days away and turkey is in hot demand for everyone’s dinner table. But when the turkey gets stranded up…"
 url: "https://puddlejumpertowing.com/tractor-trailer-towing-company-thanksgiving/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-27"
 ---
 
 # Tractor Trailer Towing Company Saves Thanksgiving
@@ -36,3 +36,5 @@ When we first arrived, the customer wanted the truck and trailer combination tow
 First, the tractor trailer towing company pulled the truck and trailer up a hill about 800 feet to a wider spot and dropped the trailer. Next, the tractor trailer towing team towed the truck back to a repair facility. Our support truck operator brought the turkey truck driver down the mountain to grab a rental truck. The trailer was hooked up to the new tractor which allowed the turkeys to get back on the road within an hour and a half.
 
 With our well-maintained fleet and ingenuity, Thanksgiving dinner was rescued. Great work to our tractor trailer towing team!
+
+**Need a tractor-trailer towed?** See [tractor-trailer towing and recovery](https://puddlejumpertowing.com/heavy-duty-towing/#tractor-trailer-towing) or call (541) 746-5566, 24/7.

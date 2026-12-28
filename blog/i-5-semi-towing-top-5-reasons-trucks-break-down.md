@@ -2,7 +2,7 @@
 title: "Top 5 Reasons Trucks Break Down  | Puddle Jumper"
 description: "We spend a lot of time out on the road helping drivers deal with unexpected issues, and I-5 semi towing is something we handle often. Highways keep…"
 url: "https://puddlejumpertowing.com/i-5-semi-towing-top-5-reasons-trucks-break-down/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-27"
 ---
 
 # Top 5 Reasons Trucks Break Down
@@ -74,3 +74,5 @@ Driving habits have a direct impact on how long parts last. Hard braking, rapid 
 ### What should a driver do immediately after a breakdown?
 
 The first step is to move the truck to a safe location if possible. Turning on hazard lights alerts other drivers. After that, contacting a towing service and staying with the vehicle helps keep the situation under control.
+
+**Need a semi towed?** See [semi truck towing in Eugene](https://puddlejumpertowing.com/heavy-duty-towing/#semi-truck-towing) or call (541) 746-5566, 24/7.

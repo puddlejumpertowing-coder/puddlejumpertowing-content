@@ -2,7 +2,7 @@
 title: "The Guide for the Perfect Christmas Gift for Truckers"
 description: "Truckers spend a lot of time on the road, especially along routes like I-5. While most folks are cozy at home unwrapping gifts, truck drivers are out…"
 url: "https://puddlejumpertowing.com/i-5-semi-towing-guide-perfect-christmas-gift-truckers/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-27"
 ---
 
 # The Guide for the Perfect Christmas Gift for Truckers
@@ -88,3 +88,5 @@ A mix of both is ideal. Practical gifts make the job easier, while fun items add
 ### What’s a good last-minute gift for a trucker?
 
 Digital gifts like audiobook subscriptions or streaming services are great last-minute options that don’t require shipping.
+
+**Need a semi towed?** See [semi truck towing in Eugene](https://puddlejumpertowing.com/heavy-duty-towing/#semi-truck-towing) or call (541) 746-5566, 24/7.

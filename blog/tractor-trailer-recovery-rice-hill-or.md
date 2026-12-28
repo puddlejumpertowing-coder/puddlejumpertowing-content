@@ -2,7 +2,7 @@
 title: "Tractor Trailer Recovery in Rice Hill, OR | Puddle Jumper"
 description: "In Rice Hill, Oregon, a routine drive took a dramatic turn when a driver’s attempt to avoid a deer led to a perilous situation. Their truck, hauling two…"
 url: "https://puddlejumpertowing.com/tractor-trailer-recovery-rice-hill-or/"
-last_updated: "2026-12-10"
+last_updated: "2026-12-27"
 ---
 
 # Tractor Trailer Recovery in Rice Hill, OR
@@ -34,3 +34,5 @@ The dedicated team of eight professionals worked tirelessly to retrieve the unit
 The second trailer, although battered, was deemed salvageable and was carefully hauled by the wrecker. After 19 hours of unwavering effort, the units were successfully retrieved, but the extensive damage left them beyond repair.
 
 [Tractor-trailer recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/) is a testament to teamwork and expertise, and Puddle Jumper Towing, in collaboration with two local partner towing companies, showcased their prowess in this demanding field. For those in need of reliable tractor-trailer recovery services in Rice Hill, Oregon, Puddle Jumper Towing is always ready to answer the call with professionalism and dedication.
+
+**Need a tractor-trailer towed?** See [tractor-trailer towing and recovery](https://puddlejumpertowing.com/heavy-duty-towing/#tractor-trailer-towing) or call (541) 746-5566, 24/7.
