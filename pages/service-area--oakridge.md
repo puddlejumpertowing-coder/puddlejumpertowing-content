@@ -2,7 +2,7 @@
 title: "Oakridge Towing: 24/7 Tow Truck & Recovery | Puddle Jumper"
 description: "24/7 tow truck, snow winch-outs and heavy recovery in Oakridge, OR, and along Highway 58 to Willamette Pass. You get the price before we hook up."
 url: "https://puddlejumpertowing.com/service-area/oakridge/"
-last_updated: "2026-12-28"
+last_updated: "2026-12-29"
 ---
 
 # Oakridge Towing: 24/7 Tow Truck & Recovery
@@ -20,6 +20,19 @@ For a car, SUV, van or pickup, you can [see your price and book online](https://
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Light-duty towing and roadside help in Oakridge
+
+Most calls are for everyday cars and pickups, and we come to Oakridge for those too. Some problems can be fixed where you are, so tell dispatch what happened and we'll send the right truck.
+
+- **Car and pickup towing:** [light-duty and flatbed tows](https://puddlejumpertowing.com/services/towing-services/) to a shop, your home or down to Eugene and Springfield
+- **Jump starts:** if the battery won't take a jump, we can tow the car
+- **Lockouts:** we can usually get you back in without damage
+- **Flat tires:** we change it if you have a good spare, or tow you to a tire shop if you don't
+- **Fuel delivery:** enough gas or diesel to reach the nearest station
+- **Snow and ditch winch-outs:** for cars, SUVs and pickups that slid off the road
+
+More about our [roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/).
 
 ## Closest semi dealers to Oakridge
 
