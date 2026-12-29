@@ -2,7 +2,7 @@
 title: "Inside a Mountain Recovery on Highway 58 Near Oakridge"
 description: "On a very cold November morning, we got the call about an Oakridge semi recovery that had gone bad in a hurry. The driver came around a curve on Highway…"
 url: "https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-29"
 ---
 
 # Inside a Mountain Recovery on Highway 58 Near Oakridge
@@ -56,7 +56,7 @@ The first days we worked the scene, temperatures were around 12 degrees. Cables 
 
 ## How Puddle Jumper Handled This Oakridge Semi Recovery
 
-We see this kind of call every winter between Oakridge and Willamette Pass. One storm, one patch of black ice, and a semi ends up over the side of Highway 58. This [Oakridge semi recovery](https://puddlejumpertowing.com/service-area/springfield/) worked because we had time to plan it, a road closure from ODOT, and enough room to get four trucks on the mountain before the trailer slid any farther. But everything went well. We were glad to count on our training and the support of ODOT as well as our amazing colleagues from the other towing company. KVAL 13 was on site to cover the story. Read [KVAL’s full news segment on the recovery](https://kval.com/news/local/drone-offers-birds-eye-view-of-effort-to-recover-wreck-of-semi-truck-off-oregon-hwy-58).
+We see this kind of call every winter between Oakridge and Willamette Pass. One storm, one patch of black ice, and a semi ends up over the side of Highway 58. This [Oakridge semi recovery](https://puddlejumpertowing.com/service-area/oakridge/) worked because we had time to plan it, a road closure from ODOT, and enough room to get four trucks on the mountain before the trailer slid any farther. But everything went well. We were glad to count on our training and the support of ODOT as well as our amazing colleagues from the other towing company. KVAL 13 was on site to cover the story. Read [KVAL’s full news segment on the recovery](https://kval.com/news/local/drone-offers-birds-eye-view-of-effort-to-recover-wreck-of-semi-truck-off-oregon-hwy-58).
 
 All pictures courtesy of KVAL 13 / ODOT.
 
