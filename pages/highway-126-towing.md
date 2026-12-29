@@ -2,7 +2,7 @@
 title: "Highway 126 Towing: McKenzie River to the Coast"
 description: "24/7 towing and recovery on Highway 126, from McKenzie Bridge and Springfield west to Florence."
 url: "https://puddlejumpertowing.com/highway-126-towing/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Highway 126 Towing: McKenzie River to the Coast
@@ -62,6 +62,15 @@ Calling from the road? Give dispatch the nearest mile marker or crossroad, which
 ## A real Highway 126 job: garbage truck in Veneta
 
 A 50,000 lb Peterbilt garbage truck lost a rear axle at a yard in Veneta, and another towing company called us for help. Our crew winched it onto a specialized heavy trailer and hauled it to a repair shop a few miles away. Read the full story.
+
+## Wrecked semi trailer near Vida, March 2018
+
+On March 1, 2018, we spent the afternoon and evening near Vida with a semi trailer that had buckled along its side. Freight was moved out of the trailer by hand and stacked on pallets, and we were still there after 9:30 that night.
+
+![Heavy wrecker lifting a badly damaged white semi trailer near Vida, Oregon, on the Highway 126 corridor](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-vida-highway-126-wrecked-semi-trailer.jpg)
+*Holding up the damaged trailer near Vida, March 2018.*
+
+Damaged trailers and shifted loads are part of our [heavy recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/) work.
 
 ## Blown tire on a truck or trailer?
 

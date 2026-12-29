@@ -2,7 +2,7 @@
 title: "Willamette Pass Towing & Snow Recovery | Puddle Jumper"
 description: "24/7 towing, snow winch-outs and commercial chain installs on Willamette Pass and Highway 58, from Oakridge over the summit to Crescent Lake Junction."
 url: "https://puddlejumpertowing.com/willamette-pass-towing/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Willamette Pass Towing & Snow Recovery
@@ -43,6 +43,13 @@ The crew makes the scene safe, checks how the vehicle is sitting and picks solid
 ## Snow chains for commercial trucks
 
 We deliver, sell and install chains for commercial vehicles on Highway 58. Give dispatch your tire size and location when you call. Before you head up, check chain requirements and road conditions on [ODOT TripCheck](https://www.tripcheck.com/).
+
+## Tank truck over the snowy shoulder, December 2017
+
+On December 14, 2017, a tank truck went off Highway 58 just west of Willamette Pass and came to rest against the trees. Our heavy wrecker was part of the recovery, with an incident response crew directing traffic around the scene.
+
+![Puddle Jumper heavy wrecker on Highway 58 near Willamette Pass as crews recover a tank truck from the snowy shoulder](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-willamette-pass-tank-truck-recovery.jpg)
+*Highway 58 near Willamette Pass, December 14, 2017.*
 
 ## Winter jobs we have worked
 

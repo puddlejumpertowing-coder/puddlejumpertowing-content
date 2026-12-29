@@ -13,6 +13,15 @@ Coburg sits just north of Eugene at I-5 exit 199, a hub for truck stops, commerc
 
 From a fleet truck that needs a tow to a loaded trailer that has gone down, we run heavy wreckers, lowboys and a 50-ton rotator through the Coburg corridor around the clock.
 
+## A fire tanker on the hook in Coburg
+
+In January 2017 we brought this fire tanker into Coburg behind one of our heavy wreckers. That is a common trip for us, because so many truck shops are right here off I-5.
+
+![Puddle Jumper heavy wrecker with a yellow fire tanker on the hook in Coburg, Oregon](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-coburg-fire-tanker-heavy-tow.jpg)
+*Fire tanker in Coburg, January 2017.*
+
+Need a work truck, bus or emergency vehicle moved? See [heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/).
+
 ## What we do here
 
 - [Light-duty & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)

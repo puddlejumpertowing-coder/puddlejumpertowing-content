@@ -21,6 +21,13 @@ A delivery driver got his semi and flatbed trailer stuck in soft, wet ground on 
 *The forklift on our winch line in December 2026.*
 Stuck off the road near Creswell? See [heavy recovery and winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/) or call (541) 746-5566, 24/7.
 
+## Semi off I-5 at Creswell, May 2017
+
+This semi ended up on the wrong side of the concrete barrier on I-5 at Creswell, down in the soft ground beside a bridge. We had a wrecker on the shoulder and winch lines run to the truck while freeway traffic kept moving past.
+
+![White semi and trailer off I-5 behind a concrete barrier near Creswell, Oregon, with a Puddle Jumper wrecker on the shoulder](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-creswell-i-5-semi-behind-barrier-recovery.jpg)
+*I-5 at Creswell, May 3, 2017.*
+
 ## What we do here
 
 - [Light-duty & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)

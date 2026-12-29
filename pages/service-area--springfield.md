@@ -13,6 +13,15 @@ Springfield is minutes from our yard, just across the river, and we run it every
 
 Springfield sees a real mix of calls: fleet and commercial traffic off I-5, flatbed tows for everyday vehicles, and the occasional heavy recovery when a loaded truck goes down. We are set up for all of it, 24/7, with a price quoted before we roll.
 
+## A 4 a.m. winch-out in Springfield
+
+At 4:12 in the morning on November 11, 2023, our crew was in Springfield pulling a lifted pickup out of a roadside ditch. We used a heavy wrecker so the line could pull up and out, not just drag the truck along the bank.
+
+![Heavy wrecker winching a white pickup out of a ditch at night in Springfield, Oregon](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-springfield-pickup-ditch-winch-out-night.jpg)
+*Winching the pickup back up to the road, November 2023.*
+
+Someone answers our phone at that hour every night of the year. See [24/7 emergency towing](https://puddlejumpertowing.com/emergency-towing/).
+
 ## What we do here
 
 - [Light-duty & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)

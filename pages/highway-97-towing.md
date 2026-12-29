@@ -2,7 +2,7 @@
 title: "Highway 97 Towing & Heavy Recovery | Puddle Jumper"
 description: "24/7 towing and recovery on US 97 in Oregon, from La Pine south to Chiloquin."
 url: "https://puddlejumpertowing.com/highway-97-towing/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Highway 97 Towing & Heavy Recovery
@@ -41,6 +41,15 @@ Calling from the road? Tell dispatch the nearest mile marker, which direction yo
 ## A real Highway 97 job: car hauler stuck in the snow
 
 A trucker followed his GPS off the highway between Chiloquin and Chemult during a winter storm and ended up about 50 feet off an old dirt road in the snow. Two of our operators drove 90 miles through 40 mph gusts and miles of ice with a 50-ton heavy wrecker and a support truck. They set the outriggers, rigged a side pull and had the empty car hauler out in 30 minutes. The truck drove away under its own power. Read the full story.
+
+## Thanksgiving night in Chemult
+
+At 10 p.m. on Thanksgiving 2018, our heavy wrecker and support truck were in Chemult with a semi in the snow. Breakdowns do not wait for the holiday to end, so we do not either.
+
+![Semi in a snowy lot at night with a red heavy wrecker in Chemult, Oregon, on Highway 97](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-chemult-highway-97-semi-snow-night.jpg)
+*Chemult, Thanksgiving night, November 22, 2018.*
+
+See [heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/) for what we can move on Highway 97.
 
 ## What we handle on Highway 97
 

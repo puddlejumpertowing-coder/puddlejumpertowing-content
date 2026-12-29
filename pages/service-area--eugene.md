@@ -2,7 +2,7 @@
 title: "Tow Truck in Eugene, OR: 24/7 Towing | Puddle Jumper"
 description: "24/7 towing and heavy recovery in Eugene, OR — the only local crew running a 50-ton rotator."
 url: "https://puddlejumpertowing.com/service-area/eugene/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-28"
 ---
 
 # Towing & Heavy Recovery in Eugene, OR
@@ -12,6 +12,15 @@ last_updated: "2026-12-24"
 Puddle Jumper is based right here in Eugene, off Old Willamette Highway, and it is the city we know best. We cover all of it — downtown and the University of Oregon campus, west Eugene, the Gateway and Beltline interchanges, and the I-5 corridor that runs the east edge of town. A real person answers dispatch 24 hours a day, and we quote a price before we roll.
 
 We are also the local crew equipped for the heavy stuff. Over the years we have towed passenger buses, loaded semis and motorhomes, moved shipping containers for the military, and pulled a fully submerged Jeep out of the water with our rotator. If it is too big or too stuck for a standard wrecker, Eugene calls us.
+
+## Lifting a wheel loader north of Eugene
+
+In January 2026 we rigged this Volvo wheel loader for a lift just north of Eugene. Slings and a spreader bar keep the straps off the cab and the weight level.
+
+![Volvo wheel loader rigged with blue slings and a spreader bar for a lift north of Eugene, Oregon](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-eugene-wheel-loader-rotator-lift.jpg)
+*Rigged and ready to lift, January 2026.*
+
+Got something heavy that has to be picked up, not dragged? That is a job for the [mobile rotator](https://puddlejumpertowing.com/mobile-crane-service/).
 
 ## What we do here
 

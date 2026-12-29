@@ -13,6 +13,15 @@ Dexter sits on Highway 58 at Dexter Reservoir, a popular spot for boating and re
 
 Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
 
+## Our heavy wrecker at Dexter Reservoir
+
+Dexter jobs are not always on the highway. In March 2018 we had a heavy wrecker down at the Dexter Reservoir boat ramp, working at the edge of the water.
+
+![Red Puddle Jumper heavy wrecker at the Dexter Reservoir boat ramp in Dexter, Oregon](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-dexter-reservoir-heavy-wrecker-boat-ramp.jpg)
+*At the Dexter Reservoir boat ramp, March 2018.*
+
+Vehicle, trailer or boat stuck at the ramp? Call and tell dispatch how far in it is. Our [heavy recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/) crew also handles water recoveries.
+
 ## What we do here
 
 - [Light-duty & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)

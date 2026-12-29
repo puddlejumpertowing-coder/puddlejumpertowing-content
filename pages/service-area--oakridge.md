@@ -47,6 +47,18 @@ Stuck higher up? See [Willamette Pass towing and snow recovery](https://puddleju
 
 **Log truck rollover on Forest Road 21.** The truck tipped over on a sharp curve above Hills Creek Reservoir, close to a steep drop. We used our rotator and three winches to lift and turn it upright without parking near the edge. [Read about the log truck recovery](https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/).
 
+## Semi off Highway 58 in the snow, March 2017
+
+Just after midnight on March 6, 2017, our crew was east of Oakridge with a semi and trailer off the side of a snow-covered Highway 58. We had winch lines on the trailer and heavy wreckers set up on packed snow, with cones and flaggers protecting the lane.
+
+![Semi trailer off the road in the snow at night with winch lines attached, Highway 58 east of Oakridge, Oregon](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-oakridge-highway-58-snow-semi-recovery.jpg)
+*Winch lines on the trailer, a few minutes after midnight.*
+
+![Two heavy wreckers working a snowy night recovery on Highway 58 east of Oakridge, Oregon](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-oakridge-highway-58-heavy-wreckers-snow.jpg)
+*Heavy wreckers on scene about half an hour later.*
+
+This is why we plan every winter call around ice, slope and traffic. Read more about [heavy recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/).
+
 ## What to do if you break down near Oakridge
 
 1. Pull as far off the road as you safely can and turn on your hazard lights.

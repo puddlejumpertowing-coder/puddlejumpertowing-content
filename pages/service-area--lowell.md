@@ -13,6 +13,15 @@ Lowell sits above Lookout Point Lake just off Highway 58, known for its covered 
 
 Running Highway 58? See our [Highway 58 towing and heavy recovery](https://puddlejumpertowing.com/highway-58-towing/) page for the whole corridor, from I-5 to Willamette Pass.
 
+## A job near Lowell: clearing a burned truck from Highway 58
+
+In May 2018 we helped clear what was left of a burned truck and its trailer from Highway 58 along Lookout Point Reservoir, just up the road from Lowell. An excavator loaded the wreckage onto a lowboy trailer while flaggers kept the open lane moving.
+
+![Excavator loading burned truck wreckage onto a trailer on Highway 58 near Lowell, Oregon](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-lowell-highway-58-burned-truck-cleanup.jpg)
+*Loading the wreckage along Lookout Point Reservoir, May 2018.*
+
+We handle the cleanup end of a wreck as well as the tow. See [heavy recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/).
+
 ## What we do here
 
 - [Light-duty & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)

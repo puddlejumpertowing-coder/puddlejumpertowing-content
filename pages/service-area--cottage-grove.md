@@ -15,6 +15,15 @@ Heavy wrecks are a big part of our work on this stretch of I-5. When a semi roll
 
 Whether it is a car that quit on I-5 or a loaded semi that needs a heavy wrecker, Puddle Jumper runs the Cottage Grove corridor 24/7, and we give you a price before we hook up.
 
+## A tank truck tow in Cottage Grove
+
+Not every heavy call is a wreck. In May 2017 we towed this older International tank truck in Cottage Grove with one of our heavy wreckers.
+
+![Puddle Jumper heavy wrecker towing a red International tank truck in Cottage Grove, Oregon](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-cottage-grove-tank-truck-tow.jpg)
+*Tank truck on the hook in Cottage Grove, May 2017.*
+
+Older work truck that will not start? We tow those too. See [heavy-duty towing](https://puddlejumpertowing.com/heavy-duty-towing/).
+
 ## What we do here
 
 - [Light-duty & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)

@@ -11,6 +11,15 @@ last_updated: "2026-12-28"
 
 Need a tow in Westfir, Oregon? Puddle Jumper Towing covers Westfir and the forest roads around it 24 hours a day, for cars, pickups, RVs, log trucks and equipment. Call [(541) 746-5566](tel:+15417465566) and you get the price before we hook up.
 
+## A Highway 58 job near Westfir: semi off the road at dawn
+
+On February 21, 2018, before sunrise, our crew worked a semi that had gone off the snowy edge of Highway 58 between Lowell and Westfir. It was leaning into the trees with traffic still using the road.
+
+![Red semi leaning off a snowy Highway 58 at dawn between Lowell and Westfir, Oregon, with heavy wreckers on scene](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-westfir-highway-58-semi-snow-recovery.jpg)
+*Highway 58 between Lowell and Westfir, 6:34 a.m., February 2018.*
+
+If your truck is off the road, stay clear of it and call. Our [heavy recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/) crew will work out how to bring it back safely.
+
 ## What we do here
 
 - [Light-duty & flatbed towing](https://puddlejumpertowing.com/services/towing-services/)

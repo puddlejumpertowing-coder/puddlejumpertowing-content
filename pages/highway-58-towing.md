@@ -39,6 +39,15 @@ From I-5 up through the valley towns and the mountain stretch over the Willamett
 - [Mobile diesel repair](https://puddlejumpertowing.com/services/roadside-assistance/), when the truck can be fixed where it sits
 - Cars, SUVs and pickups: [flatbed towing](https://puddlejumpertowing.com/services/towing-services/), winch-outs and [roadside help](https://puddlejumpertowing.com/services/roadside-assistance/)
 
+## Burned motorhome between Oakridge and the pass
+
+In June 2018 a motorhome burned on Highway 58 between Oakridge and Willamette Pass. We were there that evening with a heavy wrecker and a flat trailer to get what was left off the highway.
+
+![Burned motorhome on Highway 58 between Oakridge and Willamette Pass with a heavy wrecker behind it](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-highway-58-burned-motorhome-recovery.jpg)
+*Highway 58 between Oakridge and the pass, June 15, 2018.*
+
+Coach still in one piece? See [RV and motorhome towing](https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/).
+
 ## Semi repair is at our end of Highway 58
 
 There are no semi dealers along Highway 58 between Goshen and the pass. On the west side, the closest are in Springfield and Coburg: Freightliner, Western Star, Kenworth, Peterbilt, Volvo and Mack. We're based at that end too, so we can recover the truck and take it to the shop you choose. Our [semi truck towing](https://puddlejumpertowing.com/heavy-duty-towing/#semi-truck-towing) page covers what to tell dispatch.
