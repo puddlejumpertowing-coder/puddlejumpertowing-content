@@ -2,7 +2,7 @@
 title: "Towing & Roadside Assistance in Veneta, OR | Puddle Jumper"
 description: "24/7 towing and roadside assistance for Veneta, Fern Ridge and the Highway 126 west corridor."
 url: "https://puddlejumpertowing.com/service-area/veneta/"
-last_updated: "2026-12-28"
+last_updated: "2026-12-29"
 ---
 
 # Towing & Roadside Assistance in Veneta, OR
@@ -20,6 +20,15 @@ From a jump start or a tire change to a full tow or heavy recovery, Puddle Jumpe
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## A real Veneta job: garbage truck with a broken axle
+
+A 50,000 lb Peterbilt garbage truck lost a rear axle at a yard in Veneta, and another local towing company called us in to move it. One of our crew ran the winch while the other steered the truck up onto our VersaMAXX trailer.
+
+![Green garbage truck loaded on Puddle Jumper's heavy trailer after an axle failure in Veneta, Oregon](https://puddlejumpertowing.com/wp-content/uploads/2026/12/puddle-jumper-veneta-garbage-truck-on-trailer.jpg)
+*The garbage truck loaded on our trailer.*
+
+We strapped it down and hauled it to a repair shop a few miles away. Loading, securing and delivering it took about 4 hours and 45 minutes. [Read the full story](https://puddlejumpertowing.com/disabled-garbage-truck-towing/).
 
 ## Where to take a semi from Veneta
 
