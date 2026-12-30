@@ -2,14 +2,14 @@
 title: "Tow Truck in Eugene, OR: 24/7 Towing | Puddle Jumper"
 description: "24/7 towing and heavy recovery in Eugene, OR — the only local crew running a 50-ton rotator."
 url: "https://puddlejumpertowing.com/service-area/eugene/"
-last_updated: "2026-12-28"
+last_updated: "2026-12-29"
 ---
 
 # Towing & Heavy Recovery in Eugene, OR
 
 24/7 towing and heavy recovery in Eugene, OR — the only local crew running a 50-ton rotator.
 
-Puddle Jumper is based right here in Eugene, off Old Willamette Highway, and it is the city we know best. We cover all of it — downtown and the University of Oregon campus, west Eugene, the Gateway and Beltline interchanges, and the I-5 corridor that runs the east edge of town. A real person answers dispatch 24 hours a day, and we quote a price before we roll.
+Puddle Jumper is a family-run towing company in Eugene, based off Old Willamette Highway, and it is the city we know best. We cover all of it — downtown and the University of Oregon campus, west Eugene, the Gateway and Beltline interchanges, and the I-5 corridor that runs the east edge of town. A real person answers dispatch 24 hours a day, and we quote a price before we roll.
 
 We are also the local crew equipped for the heavy stuff. Over the years we have towed passenger buses, loaded semis and motorhomes, moved shipping containers for the military, and pulled a fully submerged Jeep out of the water with our rotator. If it is too big or too stuck for a standard wrecker, Eugene calls us.
 
@@ -21,6 +21,14 @@ In January 2026 we rigged this Volvo wheel loader for a lift just north of Eugen
 *Rigged and ready to lift, January 2026.*
 
 Got something heavy that has to be picked up, not dragged? That is a job for the [mobile rotator](https://puddlejumpertowing.com/mobile-crane-service/).
+
+## Towing in Santa Clara, River Road and Bethel
+
+We tow all over north and west Eugene. In Santa Clara and along River Road, call us for a car that won’t start in the driveway, a flat tire on the way to Beltline, or an RV or trailer that has to be moved.
+
+In Bethel, we cover Highway 99, Barger Drive, Royal Avenue and the neighborhoods around them. We can send a flatbed for a car or a heavy wrecker for a box truck or semi.
+
+When you call, give us the nearest cross streets, like River Road and Irving Road. You can also [book a tow online](https://puddlejumpertowing.com/book-a-tow/) for most cars, SUVs, vans and pickups.
 
 ## What we do here
 
