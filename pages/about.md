@@ -2,7 +2,7 @@
 title: "About Puddle Jumper Towing: Serving Lane County Since 2001"
 description: "Serving Lane County since 2001. Owners Michael and Micky Clement, WreckMaster 8/9R certified, and a fleet with a 50-ton rotator, heavy wreckers and lowboys."
 url: "https://puddlejumpertowing.com/about/"
-last_updated: "2026-12-21"
+last_updated: "2026-12-29"
 ---
 
 # About Puddle Jumper
@@ -37,7 +37,7 @@ Whatever you are driving and wherever you are, we quote you a price before we ro
 
 ## Company facts
 
-- **Owners:** Michael and Micky Clement, father and son. Puddle Jumper has served Lane County since 2001.
+- **Owners:** Michael and Micky Clement, father and son, since 2011. Puddle Jumper has served Lane County since 2001.
 - **Address:** 34007 Old Willamette Hwy S, Eugene, OR 97405
 - **Phone:** (541) 746-5566
 - **Hours:** Towing and dispatch 24 hours a day, 7 days a week. Yard and vehicle release Monday to Friday, 9am to 5pm; after-hours release is available for a $100 gate fee.

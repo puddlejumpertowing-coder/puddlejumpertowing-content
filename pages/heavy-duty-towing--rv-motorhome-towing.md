@@ -2,7 +2,7 @@
 title: "RV & Motorhome Towing in Eugene, Up to 45 ft | Puddle Jumper"
 description: "24/7 RV and motorhome towing in Eugene, Springfield and Lane County. Class A, B and C coaches up to 45 feet, heavy wreckers, and a price before we hook up."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/"
-last_updated: "2026-12-19"
+last_updated: "2026-12-29"
 ---
 
 # RV & Motorhome Towing
@@ -53,7 +53,7 @@ If it is safe to do so, retract slide-outs and raise leveling jacks before the t
 ## Why RV owners call Puddle Jumper
 
 - Heavy wreckers sized for motorhomes, not light-duty trucks stretched past their limit
-- Father-and-son owned since 2011, serving Lane County since 2001
+- Serving Lane County since 2001, owned by father and son Michael and Micky Clement since 2011
 - Operators trained to set each coach up for the tow the right way for its chassis
 - A real person answers 24/7, and you get the price before we hook up
 

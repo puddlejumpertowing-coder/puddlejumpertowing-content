@@ -2,7 +2,7 @@
 title: "Towing FAQ: Payment, Insurance & ID | Puddle Jumper"
 description: "Answers on payment, insurance, ID, pricing, service area and what to have ready when you call Puddle Jumper Towing in Eugene, OR, 24/7."
 url: "https://puddlejumpertowing.com/faq/"
-last_updated: "2026-12-20"
+last_updated: "2026-12-29"
 ---
 
 # Towing Questions & Answers
@@ -95,7 +95,7 @@ Yes. Flatbeds are our default for cars, AWD and low-clearance vehicles, so the v
 
 ### Do you tow electric vehicles?
 
-Yes. We store electric vehicles only after an accident.
+Yes, we tow electric vehicles. We only store them at our yard after an accident.
 
 ### Do you handle permits for oversize equipment moves?
 
