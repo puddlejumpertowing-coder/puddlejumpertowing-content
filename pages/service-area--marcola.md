@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Marcola, OR | Puddle Jumper"
 description: "Towing, roadside help and heavy recovery in Marcola and the Mohawk Valley, dispatched 24/7 from our Eugene yard."
 url: "https://puddlejumpertowing.com/service-area/marcola/"
-last_updated: "2026-12-28"
+last_updated: "2026-12-31"
 ---
 
 # Towing & Recovery in Marcola, OR
@@ -23,10 +23,19 @@ Marcola sits northeast of Springfield up Marcola Road in the Mohawk Valley, logg
 
 The Mohawk Valley leads straight down to Springfield, where there's a Peterbilt dealer, with more truck dealers up the road in Coburg. If your truck quits near Marcola, we can have it at one of those shops with a short [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/).
 
+## Covered bridges and heavy tow trucks
+
+Two side roads near Marcola cross one-lane covered bridges with low weight limits. The Earnest Bridge on Paschelke Road is posted at 9 tons, and the Wendling Bridge on Wendling Road at 10 tons. A heavy wrecker weighs far more than that. If your vehicle is on the other side of one, say so when you call and we’ll plan another way in.
+
+## Finding you in the Mohawk Valley
+
+Marcola Road is the main way in from Springfield. Give dispatch the nearest cross street or house number, and tell us if you’re on a gravel or logging road. If the vehicle is off the road or down a bank, ask for a [winch-out or recovery](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/).
+
 ## Guides on this topic
 
 - [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
 - [Winter Driving Tips: How to Stay Safe in the Snow and Ice](https://puddlejumpertowing.com/winter-driving-tips/)
+- [Heavy Recovery in the Mountains](https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/)
 
 ## Frequently asked questions
 

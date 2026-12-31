@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Florence, OR | Puddle Jumper"
 description: "24/7 towing and long-distance recovery along the Highway 126 corridor to Florence."
 url: "https://puddlejumpertowing.com/service-area/florence/"
-last_updated: "2026-12-28"
+last_updated: "2026-12-31"
 ---
 
 # Towing & Recovery in Florence, OR
@@ -24,6 +24,14 @@ Whether you need a flatbed from the dunes area or a heavy recovery on the coast 
 ## Getting a semi from Florence to a dealer
 
 When a semi on the coast needs dealer work, Highway 126 leads inland from Florence to the Freightliner, Kenworth, Peterbilt, Volvo and Mack dealers in Coburg and Springfield. We make that [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) and deliver to the shop you or your fleet manager choose.
+
+## Hauling back over the Coast Range
+
+Highway 126 is the direct road from Florence to Eugene. It follows the Siuslaw River to Mapleton, then goes through the Knowles Creek Tunnel. Loads over 14 feet tall and 10 feet wide have to stop traffic and go through the tunnel at 10 mph, so give us the height and width early if you’re moving a boat or a machine.
+
+## Motorhomes, trailers and boats
+
+If your trip to the coast ends with a breakdown, we tow [motorhomes up to 45 feet](https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/). Tell dispatch the length, whether you’re towing a car or trailer behind it, and which campground or street you’re on.
 
 ## Guides on this topic
 

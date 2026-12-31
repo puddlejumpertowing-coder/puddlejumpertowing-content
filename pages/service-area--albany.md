@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Albany, OR | Puddle Jumper"
 description: "24/7 heavy towing and recovery serving Albany and the north I-5 / Highway 99E corridor."
 url: "https://puddlejumpertowing.com/service-area/albany/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-31"
 ---
 
 # Towing & Heavy Recovery in Albany, OR
@@ -18,6 +18,16 @@ Albany sits north of Eugene where I-5 and Highway 99E run through Linn County, a
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## A real job nearby: a loaded log truck in Lebanon
+
+On December 16, 2026, our heavy wrecker picked up a log truck in Lebanon, southeast of Albany on Highway 20. The truck still had its full load of logs when we lifted the front end.
+
+## Telling us where you are in Albany
+
+Albany has two main freeway exits: 233 for Highway 20 and 234 for Highway 99E. Exit 228, for Highway 34, is just south of town. If you’re stopped on I-5, give dispatch the last milepost sign you passed and whether you’re headed north or south. In town, a cross street or business name works.
+
+Moving something tall? Northbound loads over 14 feet can’t use the ramp from Highway 99E to I-5 and have to go around on Highway 20. Tell us the loaded height when you call about an [equipment move](https://puddlejumpertowing.com/heavy-duty-towing/heavy-equipment-transport/).
 
 ## Guides on this topic
 

@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Mapleton, OR | Puddle Jumper"
 description: "24/7 towing and long-distance recovery for Mapleton on the Highway 126 coast route."
 url: "https://puddlejumpertowing.com/service-area/mapleton/"
-last_updated: "2026-12-28"
+last_updated: "2026-12-31"
 ---
 
 # Towing & Recovery in Mapleton, OR
@@ -22,6 +22,16 @@ Mapleton sits on Highway 126 along the Siuslaw River, the midpoint between Eugen
 ## Semi repair from Mapleton
 
 There's no semi dealer in Mapleton. The closest ones are inland on Highway 126, in Coburg and Springfield, and that's the end we run from. If your truck is loaded, mention it when you call so we send the right [heavy-duty tow](https://puddlejumpertowing.com/heavy-duty-towing/) wrecker.
+
+## Highway 126 or Highway 36?
+
+Two highways meet in Mapleton. Highway 126 runs between Florence and Eugene. Highway 36 heads northeast through Swisshome and Triangle Lake toward Junction City. Tell dispatch which one you’re on, which way you were headed and the last milepost you passed.
+
+## Breaking down near the tunnel
+
+The Knowles Creek Tunnel is about five miles east of Mapleton, near milepost 20 on Highway 126, and there’s little room to pull over inside. If your vehicle will still roll, get clear of the tunnel before you stop. If you’re blocking a lane, call 911 first, then call us.
+
+Loads over 14 feet tall and 10 feet wide have to go through at 10 mph with traffic stopped. We need those measurements before an [equipment move](https://puddlejumpertowing.com/heavy-duty-towing/heavy-equipment-transport/) on this road.
 
 ## Guides on this topic
 

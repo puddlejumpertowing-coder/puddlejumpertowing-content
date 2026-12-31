@@ -1,8 +1,8 @@
 ---
-title: "Bus Towing in Eugene, OR: Tour, Charter & School | Puddle Jumper"
+title: "Bus Towing in Eugene, OR: Tour & School Bus | Puddle Jumper"
 description: "24/7 bus towing in Eugene, Springfield and Lane County: tour buses, charter coaches, school buses and shuttles up to 45 feet."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/bus-towing/"
-last_updated: "2026-12-21"
+last_updated: "2026-12-31"
 ---
 
 # Bus Towing in Eugene, OR

@@ -2,7 +2,7 @@
 title: "Heavy-Duty & Semi Towing in Eugene, OR | Puddle Jumper"
 description: "24/7 heavy-duty towing in Eugene, OR for semis, tractor-trailers, buses and RVs. WreckMaster-certified operators, up to 150,000 lb."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/"
-last_updated: "2026-12-21"
+last_updated: "2026-12-31"
 ---
 
 # Heavy-Duty & Semi Truck Towing
@@ -28,6 +28,8 @@ When the vehicle is too big for a standard wrecker, Puddle Jumper is the crew La
 We tow semi trucks 24/7, loaded or empty: day cabs, sleepers, box trucks and straight trucks. Our 50-ton, 35-ton and 15-ton wreckers let us match the truck to the weight, and we can take the tractor to the repair shop or dealer you choose. If the tractor is wrecked and won’t steer or roll, the [50-ton rotator](https://puddlejumpertowing.com/mobile-crane-service/) can lift it onto a trailer.
 
 **A real job:** a loaded semi blew its transmission in the snow near Crescent Lake Junction, at mile marker 56 on Highway 58, with 2,000 Thanksgiving turkeys on board. We pulled the truck and trailer 800 feet uphill to a wider spot, dropped the trailer and towed the tractor to Eugene. We also drove the trucker down for a rental truck, and the turkeys were moving again in an hour and a half. [Read the full story](https://puddlejumpertowing.com/tractor-trailer-towing-company-thanksgiving/).
+
+**Another one, from December 2026:** we picked up a loaded log truck in Lebanon. The logs came off at the yard while the truck was still on our wrecker.
 
 ## Tractor-trailer towing and recovery
 
@@ -55,7 +57,7 @@ Snow, slush and black ice bring the hardest weeks of the year on I-5 and the pas
 
 ## Highway incidents
 
-We work alongside Oregon State Police and ODOT to clear highway incidents quickly and safely. Co-owner Michael Clement trains responders in ODOT’s Traffic Incident Management program. In 2025 the crew recovered an overturned semi on Highway 58 near Dexter Lake and had the highway reopened in under two hours.
+We work alongside Oregon State Police and ODOT to clear highway incidents quickly and safely. Co-owner Michael Clement trains responders in ODOT’s Traffic Incident Management program. In 2025 the crew recovered an overturned semi on Highway 58 near Dexter Lake and had the highway reopened in under two hours. Read how we helped clear [an overturned car at milepost 185 on I-5](https://puddlejumpertowing.com/every-second-counts-multi-team-i-5-traffic-incident-management-response/).
 
 ## Insurance
 
@@ -117,7 +119,7 @@ Yes — a real person answers dispatch 24/7. Give us the mile marker and directi
 
 ### How far do you go for a heavy-duty tow?
 
-Beyond Eugene, Springfield and Lane County, heavy-duty crews run Highway 97 from La Pine south to Chiloquin, and I-5 south to Roseburg. We work within Oregon only. Long runs are priced on distance and quoted by phone before we roll: call [(541) 746-5566](tel:+15417465566).
+Beyond Eugene, Springfield and Lane County, heavy-duty crews run I-5 north to Albany, Highway 20 through Lebanon, Highway 97 from La Pine south to Chiloquin, and I-5 south to Roseburg. We work within Oregon only. Long runs are priced on distance and quoted by phone before we roll: call [(541) 746-5566](tel:+15417465566).
 
 ### Do you give a price before towing?
 
@@ -130,3 +132,7 @@ Yes. We work with all insurance companies on accident tows and recoveries. Cover
 ### Do you install snow chains on commercial trucks?
 
 Yes. In winter we deliver, sell and install snow chains for commercial vehicles. Call dispatch at (541) 746-5566.
+
+### Can you haul heavy equipment too?
+
+Yes. We move loaders, excavators, dozers, skid steers and other machines on lowboy trailers, and we can recover a machine that is stuck or dead first. Call (541) 746-5566 with the make, the model, and the pickup and drop-off spots.

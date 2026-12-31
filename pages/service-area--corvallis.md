@@ -2,7 +2,7 @@
 title: "Towing & Recovery in Corvallis, OR | Puddle Jumper"
 description: "24/7 towing and recovery serving Corvallis and the Highway 99W / Highway 34 corridor."
 url: "https://puddlejumpertowing.com/service-area/corvallis/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-31"
 ---
 
 # Towing & Recovery in Corvallis, OR
@@ -18,6 +18,19 @@ Corvallis sits west of I-5 in Benton County, home to Oregon State University and
 - [Heavy recovery & winch-outs](https://puddlejumpertowing.com/heavy-duty-towing/heavy-duty-recovery/)
 - [Mobile rotator service](https://puddlejumpertowing.com/mobile-crane-service/)
 - [Roadside assistance](https://puddlejumpertowing.com/services/roadside-assistance/)
+
+## Two routes from Corvallis to Eugene
+
+There are two ways to tow a vehicle from Corvallis to Eugene. Highway 99W goes south through Monroe and Junction City. Highway 34 goes east to I-5 at exit 228, then it’s freeway the rest of the way. Which one we take depends on the vehicle and where it’s being dropped off.
+
+## What to tell dispatch in Corvallis
+
+- On or near campus: the closest building and street
+- In a parking garage: the clearance posted at the entrance, so we send a truck that fits
+- On Highway 99W, 34 or 20: your direction of travel and the last milepost
+- Where the vehicle is going, whether that’s a shop in Corvallis or one in Eugene
+
+Driving something bigger? We also tow [motorhomes up to 45 feet](https://puddlejumpertowing.com/heavy-duty-towing/rv-motorhome-towing/) and [semis and buses](https://puddlejumpertowing.com/heavy-duty-towing/).
 
 ## Guides on this topic
 
