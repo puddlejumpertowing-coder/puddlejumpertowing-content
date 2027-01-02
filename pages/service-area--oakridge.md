@@ -2,7 +2,7 @@
 title: "Oakridge Towing: 24/7 Tow Truck & Recovery | Puddle Jumper"
 description: "24/7 tow truck, snow winch-outs and heavy recovery in Oakridge, OR, and along Highway 58 to Willamette Pass. You get the price before we hook up."
 url: "https://puddlejumpertowing.com/service-area/oakridge/"
-last_updated: "2026-12-29"
+last_updated: "2027-01-01"
 ---
 
 # Oakridge Towing: 24/7 Tow Truck & Recovery
@@ -81,6 +81,7 @@ This is why we plan every winter call around ice, slope and traffic. Read more a
 
 ## Guides on this topic
 
+- [Slid Off Highway 58 in the Snow? What to Do and Who to Call](https://puddlejumpertowing.com/slid-off-highway-58-snow/)
 - [Inside a Mountain Recovery on Highway 58 Near Oakridge](https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/)
 - [Heavy Recovery in the Mountains](https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/)
 - [Jackknifed Semi-Truck Recovery on Hwy 58](https://puddlejumpertowing.com/jackknifed-semi-truck-recovery-on-hwy-58/)

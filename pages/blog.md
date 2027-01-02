@@ -2,13 +2,14 @@
 title: "Towing & Recovery Blog | Puddle Jumper Towing, Eugene"
 description: "Towing and heavy recovery stories, guides and Lane County road advice from Puddle Jumper Towing & Recovery in Eugene, Oregon."
 url: "https://puddlejumpertowing.com/blog/"
-last_updated: "2026-12-09"
+last_updated: "2027-01-01"
 ---
 
 # From the blog
 
 Towing and recovery tips, pricing and local know-how for drivers across Eugene and Lane County.
 
+- [Slid Off Highway 58 in the Snow? What to Do and Who to Call](https://puddlejumpertowing.com/slid-off-highway-58-snow/): Slid off Highway 58 near Oakridge or Willamette Pass? How to stay safe, who to call, what to tell dispatch, and what happens if you leave your car.
 - [Heavy Recovery vs. Standard Towing: Which Do You Need?](https://puddlejumpertowing.com/heavy-recovery-vs-towing/): The difference between a routine tow and a recovery job — and when it takes a rotator.
 - [Broke Down on I-5 Near Eugene? What to Do While You Wait](https://puddlejumpertowing.com/broke-down-i5-what-to-do/): Stay-safe steps if your vehicle quits on the highway, and how to help your tow truck reach you faster.
 - [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/): What affects towing prices in Eugene — distance, vehicle class and winching — and why we quote before we hook up.

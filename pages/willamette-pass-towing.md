@@ -2,7 +2,7 @@
 title: "Willamette Pass Towing & Snow Recovery | Puddle Jumper"
 description: "24/7 towing, snow winch-outs and commercial chain installs on Willamette Pass and Highway 58, from Oakridge over the summit to Crescent Lake Junction."
 url: "https://puddlejumpertowing.com/willamette-pass-towing/"
-last_updated: "2026-12-28"
+last_updated: "2027-01-01"
 ---
 
 # Willamette Pass Towing & Snow Recovery
@@ -56,6 +56,10 @@ On December 14, 2017, a tank truck went off Highway 58 just west of Willamette P
 **2,000 turkeys at Crescent Lake Junction.** Days before Thanksgiving 2022, a loaded semi lost its transmission in snow and ice near milepost 56. We pulled it uphill to a wider spot, dropped the trailer and got the turkeys back on the road within an hour and a half. [Read the turkey story](https://puddlejumpertowing.com/tractor-trailer-towing-company-thanksgiving/).
 
 **Semi over the guardrail near Oakridge.** A driver hit black ice and went down the embankment. We unloaded the trailer over two days, then brought the truck up with four heavy trucks. [Read how we recovered it](https://puddlejumpertowing.com/how-we-pulled-semi-back-up-mountain-oakridge-semi-recovery/).
+
+## Guides on this topic
+
+- [Slid Off Highway 58 in the Snow? What to Do and Who to Call](https://puddlejumpertowing.com/slid-off-highway-58-snow/)
 
 ## Frequently asked questions
 
