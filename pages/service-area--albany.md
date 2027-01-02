@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Albany, OR | Puddle Jumper"
 description: "24/7 heavy towing and recovery serving Albany and the north I-5 / Highway 99E corridor."
 url: "https://puddlejumpertowing.com/service-area/albany/"
-last_updated: "2026-12-31"
+last_updated: "2027-01-01"
 ---
 
 # Towing & Heavy Recovery in Albany, OR
@@ -31,6 +31,7 @@ Moving something tall? Northbound loads over 14 feet can’t use the ramp from H
 
 ## Guides on this topic
 
+- [Loaded Log Truck Tow in Lebanon, Oregon](https://puddlejumpertowing.com/lebanon-oregon-log-truck-towing/)
 - [Top 5 Reasons Trucks Break Down](https://puddlejumpertowing.com/i-5-semi-towing-top-5-reasons-trucks-break-down/)
 - [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
 - [Heavy Recovery vs. Standard Towing: Which Do You Need?](https://puddlejumpertowing.com/heavy-recovery-vs-towing/)

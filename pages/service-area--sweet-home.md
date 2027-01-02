@@ -2,7 +2,7 @@
 title: "Towing & Heavy Recovery in Sweet Home, OR | Puddle Jumper"
 description: "24/7 towing and heavy recovery for Sweet Home and the Highway 20 corridor."
 url: "https://puddlejumpertowing.com/service-area/sweet-home/"
-last_updated: "2026-12-31"
+last_updated: "2027-01-01"
 ---
 
 # Towing & Heavy Recovery in Sweet Home, OR
@@ -35,6 +35,7 @@ From Sweet Home, Highway 228 runs west through Brownsville to I-5 at exit 216. F
 
 ## Guides on this topic
 
+- [Loaded Log Truck Tow in Lebanon, Oregon](https://puddlejumpertowing.com/lebanon-oregon-log-truck-towing/)
 - [How Much Does a Tow Cost in Eugene, Oregon?](https://puddlejumpertowing.com/tow-cost-eugene/)
 - [Winter Driving Tips: How to Stay Safe in the Snow and Ice](https://puddlejumpertowing.com/winter-driving-tips/)
 - [Heavy Recovery in the Mountains](https://puddlejumpertowing.com/oakridge-heavy-recovery-mountains-log-truck-rollover/)

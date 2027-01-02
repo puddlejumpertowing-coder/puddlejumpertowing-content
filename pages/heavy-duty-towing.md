@@ -2,7 +2,7 @@
 title: "Heavy-Duty & Semi Towing in Eugene, OR | Puddle Jumper"
 description: "24/7 heavy-duty towing in Eugene, OR for semis, tractor-trailers, buses and RVs. WreckMaster-certified operators, up to 150,000 lb."
 url: "https://puddlejumpertowing.com/heavy-duty-towing/"
-last_updated: "2026-12-31"
+last_updated: "2027-01-01"
 ---
 
 # Heavy-Duty & Semi Truck Towing
@@ -91,6 +91,7 @@ Not every breakdown needs a tow. Our crew also does mobile diesel repair, so som
 
 ## Guides on this topic
 
+- [Loaded Log Truck Tow in Lebanon, Oregon](https://puddlejumpertowing.com/lebanon-oregon-log-truck-towing/)
 - [Heavy Recovery vs. Standard Towing: Which Do You Need?](https://puddlejumpertowing.com/heavy-recovery-vs-towing/)
 - [Know Your Limits: Towing Capacity Explained](https://puddlejumpertowing.com/i-5-heavy-towing-know-your-limits-towing-capacity-explained/)
 - [Big Wheels, Bigger Challenges: Towing Passenger Buses](https://puddlejumpertowing.com/big-wheels-bigger-challenges-towing-passenger-buses-eugene-bus-towing/)

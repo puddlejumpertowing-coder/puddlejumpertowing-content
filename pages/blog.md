@@ -9,6 +9,8 @@ last_updated: "2027-01-01"
 
 Towing and recovery tips, pricing and local know-how for drivers across Eugene and Lane County.
 
+- [Semi, Trailer and Forklift Stuck in the Mud Near Creswell](https://puddlejumpertowing.com/semi-trailer-forklift-stuck-mud-creswell/): A semi, a flatbed trailer and a forklift all got stuck in the mud near Creswell, Oregon. How we winched them out, and what to do if you get stuck.
+- [Loaded Log Truck Tow in Lebanon, Oregon](https://puddlejumpertowing.com/lebanon-oregon-log-truck-towing/): Our heavy wrecker towed a loaded log truck in Lebanon, Oregon. See the photos, and what to tell dispatch if your truck breaks down with a load on.
 - [Slid Off Highway 58 in the Snow? What to Do and Who to Call](https://puddlejumpertowing.com/slid-off-highway-58-snow/): Slid off Highway 58 near Oakridge or Willamette Pass? How to stay safe, who to call, what to tell dispatch, and what happens if you leave your car.
 - [Heavy Recovery vs. Standard Towing: Which Do You Need?](https://puddlejumpertowing.com/heavy-recovery-vs-towing/): The difference between a routine tow and a recovery job — and when it takes a rotator.
 - [Broke Down on I-5 Near Eugene? What to Do While You Wait](https://puddlejumpertowing.com/broke-down-i5-what-to-do/): Stay-safe steps if your vehicle quits on the highway, and how to help your tow truck reach you faster.
