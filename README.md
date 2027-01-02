@@ -66,6 +66,8 @@ Each file has YAML frontmatter (title, description, canonical URL, last updated)
 
 | File | Post |
 | --- | --- |
+| `blog/semi-trailer-forklift-stuck-mud-creswell.md` | https://puddlejumpertowing.com/semi-trailer-forklift-stuck-mud-creswell/ |
+| `blog/lebanon-oregon-log-truck-towing.md` | https://puddlejumpertowing.com/lebanon-oregon-log-truck-towing/ |
 | `blog/slid-off-highway-58-snow.md` | https://puddlejumpertowing.com/slid-off-highway-58-snow/ |
 | `blog/tow-cost-eugene.md` | https://puddlejumpertowing.com/tow-cost-eugene/ |
 | `blog/broke-down-i5-what-to-do.md` | https://puddlejumpertowing.com/broke-down-i5-what-to-do/ |
